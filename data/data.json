@@ -1,0 +1,1585 @@
+{
+ "asOf": "2026-11-30T06:45:00-05:00",
+ "asOfLabel": "Mon Nov 30, 2026, 6:45 a.m. ET",
+ "congress": "119th Congress, 2nd Session",
+ "weeks": {
+  "2026-11-30": {
+   "houseNote": "Mon: meets at noon (morning hour), 2:00 p.m. (legislative business); votes postponed until 6:30 p.m. Tue-Wed: 10:00 a.m. / noon. Thu: 9:00 a.m.; last votes expected no later than 3:00 p.m. Additional items are possible.",
+   "senateNote": "Mon: convenes 3:00 p.m.; vote at about 5:30 p.m. on the Reardon nomination. The Senate schedule for Tue-Fri was not posted at the data time.",
+   "houseSrc": "https://www.majorityleader.gov/schedule/weekly-schedule.htm",
+   "senateSrc": "https://www.dailypress.senate.gov/",
+   "items": [
+    {
+     "id": "hr2332",
+     "ch": "House",
+     "num": "H.R. 2332",
+     "day": "Mon",
+     "proc": "Suspension",
+     "title": "SHARE Act of 2026, as amended",
+     "plain": "FBI background checks for workers who use multi-state license compacts",
+     "official": "SHARE Act of 2026",
+     "sp": [
+      "Tracey Mann",
+      "R",
+      "KS-1"
+     ],
+     "co": {
+      "D": 8,
+      "R": 21,
+      "I": 0
+     },
+     "cbo": [],
+     "what": [
+      "Some states join compacts. A compact lets a worker with a license in one member state work in the other member states.",
+      "This bill tells the FBI to give criminal history records to state licensing boards. The boards use the records to check applicants who want a compact license.",
+      "The boards may not share the records with the compact commission, other state offices, other licensing boards, or the public.",
+      "The boards may tell the commission that a check is complete and whether the result was satisfactory."
+     ],
+     "steps": {
+      "Introduced": "2025-03-25",
+      "Committee": "2025-03-25",
+      "Reported": "2026-09-28"
+     },
+     "note": "Education and Workforce Committee vote: 33-0 (2026-06-25).",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2332.xml",
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/2332/text"
+    },
+    {
+     "id": "s3296",
+     "ch": "House",
+     "num": "S. 3296",
+     "day": "Mon",
+     "proc": "Suspension",
+     "title": "Improving Access to Workers' Compensation for Injured Federal Workers Act of 2025",
+     "plain": "Let physician assistants and nurse practitioners treat injured federal workers under workers' comp",
+     "official": "A bill to amend chapter 81 of title 5, United States Code, to cover, for purposes of workers' compensation under that chapter, services by physician assistants and nurse practitioners provided to injured Federal workers, and for other purposes.",
+     "officialNote": "Paraphrased from the official title in the GovInfo record; exact wording not confirmed.",
+     "sp": [
+      "Susan Collins",
+      "R",
+      "ME"
+     ],
+     "co": {
+      "D": 5,
+      "R": 1,
+      "I": 0
+     },
+     "cbo": [
+      {
+       "t": "CBO cost estimate, S. 3296",
+       "d": "2026-08-25",
+       "u": "https://www.cbo.gov/publication/62726"
+      }
+     ],
+     "what": [
+      "Federal workers hurt on the job can get workers' compensation for medical care.",
+      "This bill would let that coverage include care from physician assistants and nurse practitioners.",
+      "No CRS summary was available. This text comes from the official title only."
+     ],
+     "steps": {
+      "Introduced": "2025-12-02",
+      "Committee": "2025-12-02",
+      "Reported": "2026-08-06"
+     },
+     "warn": "The GovInfo record does not show Senate passage. The House schedule lists this Senate bill. Senate action is not verified.",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3296.xml",
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/3296/text"
+    },
+    {
+     "id": "hr4624",
+     "ch": "House",
+     "num": "H.R. 4624 (Senate amendment)",
+     "day": "Mon",
+     "proc": "Suspension",
+     "motion": "Motion to concur in the Senate amendment",
+     "title": "Muhammad Ali American Boxing Revival Act of 2026",
+     "plain": "New private boxing leagues, with health and safety rules for boxers",
+     "official": "Muhammad Ali American Boxing Revival Act of 2026",
+     "sp": [
+      "Brian Jack",
+      "R",
+      "GA-3"
+     ],
+     "co": {
+      "D": 8,
+      "R": 5,
+      "I": 0
+     },
+     "cbo": [
+      {
+       "t": "CBO cost estimate, H.R. 4624 (as reported by House committee, not the Senate version)",
+       "d": "2026-03-19",
+       "u": "https://www.cbo.gov/publication/62239"
+      }
+     ],
+     "what": [
+      "Private Unified Boxing Organizations (UBOs) could set up matches with boxers they sign. State boxing commissions still oversee matches.",
+      "A UBO must run drug testing before matches, give extra physical exams to boxers age 40 and older, and have at least two ambulances at each match.",
+      "A UBO must let its boxers use its training and rehabilitation facilities.",
+      "All professional boxers get wider required health insurance and a minimum pay level.",
+      "State commissions must set drug-testing steps for title matches and random tests at other matches."
+     ],
+     "steps": {
+      "Introduced": "2025-07-23",
+      "Committee": "2025-07-23",
+      "Reported": "2026-02-25",
+      "Floor vote (first chamber)": "2026-03-24",
+      "Second chamber": "2026-11-19"
+     },
+     "current": "Conference / ping-pong",
+     "note": "House passed by voice vote (2026-03-24). Senate passed with an amendment by unanimous consent (2026-11-19). The House now votes on the Senate changes.",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4624.xml",
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/4624/text"
+    },
+    {
+     "id": "s921",
+     "ch": "House",
+     "num": "S. 921",
+     "day": "Mon",
+     "proc": "Suspension",
+     "title": "Tyler's Law, as amended",
+     "plain": "Federal guidance on fentanyl testing in emergency rooms",
+     "official": "Tyler's Law",
+     "sp": [
+      "Jim Banks",
+      "R",
+      "IN"
+     ],
+     "co": {
+      "D": 7,
+      "R": 6,
+      "I": 0
+     },
+     "cbo": [
+      {
+       "t": "CBO cost estimate, S. 921 (as passed by the Senate)",
+       "d": "2026-04-08",
+       "u": "https://www.cbo.gov/publication/62303"
+      }
+     ],
+     "what": [
+      "The Department of Health and Human Services (HHS) must issue guidance.",
+      "The guidance covers whether hospital emergency rooms should test overdose patients for fentanyl as a routine step.",
+      "No CRS summary was available. This text comes from the official title only."
+     ],
+     "steps": {
+      "Introduced": "2025-03-10",
+      "Committee": "2025-03-10",
+      "Reported": "2026-01-28",
+      "Floor vote (first chamber)": "2026-03-23"
+     },
+     "current": "Second chamber",
+     "note": "Senate passed with an amendment by unanimous consent (2026-03-23).",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s921.xml",
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/921/text"
+    },
+    {
+     "id": "s1157",
+     "ch": "House",
+     "num": "S. 1157",
+     "day": "Mon",
+     "proc": "Suspension",
+     "title": "Women and Lung Cancer Research and Preventive Services Act of 2025",
+     "plain": "Federal review of lung cancer research and screening for women",
+     "official": "Women and Lung Cancer Research and Preventive Services Act of 2025",
+     "sp": [
+      "Tina Smith",
+      "D",
+      "MN"
+     ],
+     "co": {
+      "D": 5,
+      "R": 2,
+      "I": 0
+     },
+     "cbo": [],
+     "what": [
+      "HHS must lead a review across federal agencies of lung cancer research, prevention, diagnosis, and treatment.",
+      "The review focuses on women and some other groups, such as people age 50 to 80 with a smoking history.",
+      "It must find gaps in research and check current screening methods, including the need for more public awareness.",
+      "HHS must report its findings, its changes, and its recommendations to Congress."
+     ],
+     "steps": {
+      "Introduced": "2025-03-26",
+      "Committee": "2025-03-26",
+      "Reported": "2026-01-28",
+      "Floor vote (first chamber)": "2026-06-08"
+     },
+     "current": "Second chamber",
+     "note": "Senate passed with an amendment by unanimous consent (2026-06-08).",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1157.xml",
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/1157/text"
+    },
+    {
+     "id": "s494",
+     "ch": "House",
+     "num": "S. 494",
+     "day": "Mon",
+     "proc": "Suspension",
+     "title": "National Plan for Epilepsy Act",
+     "plain": "Federal review and update of epilepsy programs",
+     "official": "National Plan for Epilepsy Act",
+     "sp": [
+      "Eric Schmitt",
+      "R",
+      "MO"
+     ],
+     "co": {
+      "D": 19,
+      "R": 8,
+      "I": 0
+     },
+     "cbo": [],
+     "what": [
+      "HHS must review and update federal work on epilepsy research, prevention, diagnosis, and treatment.",
+      "HHS must meet regularly with other agencies and outside groups to get input.",
+      "HHS must report its findings, including recommended changes to current programs.",
+      "The Senate-passed version has no end date. The first version had a December 31, 2035 end date."
+     ],
+     "steps": {
+      "Introduced": "2025-02-10",
+      "Committee": "2025-02-10",
+      "Reported": "2026-07-28",
+      "Floor vote (first chamber)": "2026-08-04"
+     },
+     "current": "Second chamber",
+     "note": "Senate passed with an amendment by unanimous consent (2026-08-04).",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s494.xml",
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/494/text"
+    },
+    {
+     "id": "hr1669",
+     "ch": "House",
+     "num": "H.R. 1669",
+     "day": "Mon",
+     "proc": "Suspension",
+     "title": "To amend the Public Health Service Act to reauthorize the Stop, Observe, Ask, and Respond to Health and Wellness Training Program, as amended",
+     "plain": "Extend a program that trains health workers to spot human trafficking",
+     "official": "To amend the Public Health Service Act to reauthorize the Stop, Observe, Ask, and Respond to Health and Wellness Training Program",
+     "sp": [
+      "Steve Cohen",
+      "D",
+      "TN-9"
+     ],
+     "co": {
+      "D": 0,
+      "R": 1,
+      "I": 0
+     },
+     "cbo": [
+      {
+       "t": "CBO cost estimate, H.R. 1669 (as ordered reported 2025-04-29)",
+       "d": "2025-07-29",
+       "u": "https://www.cbo.gov/publication/61602"
+      }
+     ],
+     "what": [
+      "The SOAR program trains health care and social service workers.",
+      "It teaches them to recognize and help people who are, or may become, victims of human trafficking.",
+      "This bill extends the program through fiscal year 2028.",
+      "CRS notes that its summary used draft text. The reported bill may differ."
+     ],
+     "steps": {
+      "Introduced": "2025-02-27",
+      "Committee": "2025-02-27",
+      "Reported": "2025-11-18"
+     },
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1669.xml",
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/1669/text"
+    },
+    {
+     "id": "hr1520",
+     "ch": "House",
+     "num": "H.R. 1520 (Senate amendment)",
+     "day": "Mon",
+     "proc": "Suspension",
+     "motion": "Motion to concur in the Senate amendment",
+     "title": "Charlotte Woodward Organ Transplant Discrimination Prevention Act",
+     "plain": "No denial of organ transplants only because of a disability",
+     "official": "Charlotte Woodward Organ Transplant Discrimination Prevention Act",
+     "sp": [
+      "Kat Cammack",
+      "R",
+      "FL-3"
+     ],
+     "co": {
+      "D": 13,
+      "R": 15,
+      "I": 0
+     },
+     "cbo": [],
+     "what": [
+      "Health providers and organ-matching groups may not deny or limit a transplant only because a person has a disability.",
+      "A disability may count only if a doctor finds, after an individual exam, that it is medically significant to the transplant.",
+      "A disability is not medically significant if the person has enough support to meet the transplant's care needs.",
+      "Complaints go to the HHS Office for Civil Rights for fast review."
+     ],
+     "steps": {
+      "Introduced": "2025-02-24",
+      "Committee": "2025-02-24",
+      "Reported": "2025-06-12",
+      "Floor vote (first chamber)": "2025-06-23"
+     },
+     "current": "Second chamber",
+     "warn": "The House schedule lists a Senate amendment. The GovInfo record shows no Senate passage. Senate action is not verified. The summary describes the House-passed version.",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1520.xml",
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/1520/text"
+    },
+    {
+     "id": "s4394",
+     "ch": "House",
+     "num": "S. 4394",
+     "day": "Mon",
+     "proc": "Suspension",
+     "title": "Promoting Police Leadership Act",
+     "plain": "Police leadership (details not available)",
+     "official": "Promoting Police Leadership Act",
+     "sp": [
+      "John Cornyn",
+      "R",
+      "TX"
+     ],
+     "co": {
+      "D": 9,
+      "R": 5,
+      "I": 0
+     },
+     "cbo": [],
+     "what": [
+      "No CRS summary or bill text was available at the data time.",
+      "The full text link below gives the exact contents."
+     ],
+     "steps": {
+      "Introduced": "2026-04-27",
+      "Committee": "2026-04-27",
+      "Reported": "2026-05-19",
+      "Floor vote (first chamber)": "2026-06-10"
+     },
+     "current": "Second chamber",
+     "note": "Senate passed with an amendment by voice vote (2026-06-10).",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4394.xml",
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/4394/text"
+    },
+    {
+     "id": "hr3100",
+     "ch": "House",
+     "num": "H.R. 3100",
+     "day": "Mon",
+     "proc": "Suspension",
+     "title": "CHILD Act of 2026, as amended",
+     "plain": "Background checks on contractors and licensed caregivers who serve vulnerable people",
+     "official": "To amend the National Child Protection Act of 1993 (official title begins with these words)",
+     "sp": [
+      "Russell Fry",
+      "R",
+      "SC-7"
+     ],
+     "co": {
+      "D": 1,
+      "R": 3,
+      "I": 0
+     },
+     "cbo": [],
+     "what": [
+      "Some groups serve children, older adults, or people with disabilities.",
+      "This bill lets those groups ask for background checks on their contractors.",
+      "It also covers people the groups license or certify to give care.",
+      "No CRS summary was available. This text comes from the official title only."
+     ],
+     "steps": {
+      "Introduced": "2025-04-30",
+      "Committee": "2025-04-30"
+     },
+     "note": "Judiciary Committee ordered reported, 23-0 (2026-07-15). Formal report filing not shown.",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3100.xml",
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/3100/text"
+    },
+    {
+     "id": "s4850",
+     "ch": "House",
+     "num": "S. 4850",
+     "day": "Mon",
+     "proc": "Suspension",
+     "title": "Diversity Jurisdiction Inflation Adjustment Act",
+     "plain": "Adjust a federal court dollar limit for inflation",
+     "official": "A bill to amend title 28, United States Code, to adjust jurisdictional thresholds for inflation (paraphrase of official title)",
+     "sp": [
+      "John Kennedy",
+      "R",
+      "LA"
+     ],
+     "co": {
+      "D": 3,
+      "R": 1,
+      "I": 0
+     },
+     "cbo": [],
+     "what": [
+      "Federal courts can hear some lawsuits between people from different states. This is called diversity jurisdiction.",
+      "The amount in dispute must be more than a set dollar amount. Current law sets it above $75,000.",
+      "This bill would adjust jurisdictional dollar thresholds for inflation.",
+      "No CRS summary was available. The method and timing of the adjustment were not verified."
+     ],
+     "lawSrc": "https://www.law.cornell.edu/uscode/text/28/1332",
+     "steps": {
+      "Introduced": "2026-06-22",
+      "Committee": "2026-06-22",
+      "Floor vote (first chamber)": "2026-08-07"
+     },
+     "current": "Second chamber",
+     "note": "Committee discharged; Senate passed without amendment by unanimous consent (2026-08-07).",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4850.xml",
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/4850/text"
+    },
+    {
+     "id": "s4631",
+     "ch": "House",
+     "num": "S. 4631",
+     "day": "Mon",
+     "proc": "Suspension",
+     "title": "Expanding Whistleblower Protections for Contractors Act of 2026, as amended",
+     "plain": "More protection for contractor workers who refuse to break the law",
+     "official": "Expanding Whistleblower Protections for Contractors Act of 2026",
+     "sp": [
+      "Gary Peters",
+      "D",
+      "MI"
+     ],
+     "co": {
+      "D": 0,
+      "R": 1,
+      "I": 0
+     },
+     "cbo": [],
+     "what": [
+      "Workers for federal contractors and grant holders have whistleblower protection.",
+      "This bill adds protection when a worker refuses an order that would break a law, rule, or regulation tied to the contract or grant.",
+      "It covers state, local, and tribal workers at those contractors, and bans waiving these rights in arbitration agreements signed before a dispute.",
+      "Federal officials may not ask a contractor to punish a protected worker. Agencies may propose discipline for officials who do."
+     ],
+     "steps": {
+      "Introduced": "2026-05-21",
+      "Floor vote (first chamber)": "2026-05-21"
+     },
+     "current": "Second chamber",
+     "note": "Senate passed without amendment by unanimous consent the day it was introduced (2026-05-21). CRS notes its summary used House draft text.",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4631.xml",
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/4631/text"
+    },
+    {
+     "id": "hr9503",
+     "ch": "House",
+     "num": "H.R. 9503",
+     "day": "Tue-Thu",
+     "proc": "Suspension",
+     "title": "Officer Leslie Coffelt U.S. Secret Service Police Act of 2026, as amended",
+     "plain": "Secret Service police (details not available)",
+     "official": "Officer Leslie Coffelt U.S. Secret Service Police Act of 2026",
+     "sp": [
+      "John Rutherford",
+      "R",
+      "FL-5"
+     ],
+     "co": {
+      "D": 2,
+      "R": 1,
+      "I": 0
+     },
+     "cbo": [],
+     "what": [
+      "No CRS summary or bill text was available at the data time.",
+      "The full text link below gives the exact contents."
+     ],
+     "steps": {
+      "Introduced": "2026-06-29",
+      "Committee": "2026-06-29"
+     },
+     "note": "Judiciary Committee ordered reported by voice vote (2026-09-16).",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9503.xml",
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/9503/text"
+    },
+    {
+     "id": "s162",
+     "ch": "House",
+     "num": "S. 162",
+     "day": "Tue-Thu",
+     "proc": "Suspension",
+     "title": "Recruiting Families Using Data Act of 2025",
+     "plain": "Better planning to find and keep foster and adoptive families",
+     "official": "Recruiting Families Using Data Act of 2025",
+     "sp": [
+      "Chuck Grassley",
+      "R",
+      "IA"
+     ],
+     "co": {
+      "D": 3,
+      "R": 1,
+      "I": 0
+     },
+     "cbo": [],
+     "what": [
+      "Each state child welfare plan must include a family partnership plan.",
+      "The plan must aim for more stable foster placements, more placements with relatives, and better matches between families and children's needs.",
+      "The federal Children's Bureau must add state data on foster and adoptive families to its yearly report, plus a summary of recruiting and parenting challenges.",
+      "The Senate changed the effective dates. The new dates were not verified."
+     ],
+     "steps": {
+      "Introduced": "2025-01-21",
+      "Committee": "2025-01-21",
+      "Floor vote (first chamber)": "2026-06-11"
+     },
+     "current": "Second chamber",
+     "note": "Committee discharged; Senate passed with an amendment by unanimous consent (2026-06-11).",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s162.xml",
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/162/text"
+    },
+    {
+     "id": "hr3514",
+     "ch": "House",
+     "num": "H.R. 3514",
+     "day": "Tue-Thu",
+     "proc": "Suspension",
+     "title": "Improving Seniors' Timely Access to Care Act of 2025, as amended",
+     "plain": "Rules for prior approval in Medicare Advantage plans",
+     "official": "To amend title XVIII of the Social Security Act to establish requirements with respect to the use of prior authorization under Medicare Advantage plans (paraphrase of official purpose)",
+     "sp": [
+      "Mike Kelly",
+      "R",
+      "PA-16"
+     ],
+     "co": null,
+     "coNote": "Not verified. The record lists 73 original cosponsors (49 D, 24 R) plus later cosponsors.",
+     "cbo": [],
+     "what": [
+      "Medicare Advantage plans often require prior authorization. That means the plan must approve some care before it pays.",
+      "This bill sets requirements for how these plans use prior authorization.",
+      "The CRS summary was not retrieved. Details are not verified."
+     ],
+     "steps": {
+      "Introduced": "2025-05-20",
+      "Committee": "2025-05-20"
+     },
+     "note": "Ways and Means ordered reported, 42-0 (2026-07-15). Formal report filing not shown.",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3514.xml",
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/3514/text"
+    },
+    {
+     "id": "s645",
+     "ch": "House",
+     "num": "S. 645",
+     "day": "Tue-Thu",
+     "proc": "Suspension",
+     "title": "North Platte Canteen Congressional Gold Medal Act",
+     "plain": "Gold medal for the WWII North Platte Canteen volunteers",
+     "official": "North Platte Canteen Congressional Gold Medal Act",
+     "sp": [
+      "Deb Fischer",
+      "R",
+      "NE"
+     ],
+     "co": {
+      "D": 27,
+      "R": 48,
+      "I": 1
+     },
+     "cbo": [],
+     "what": [
+      "Congress would award a Congressional Gold Medal.",
+      "The medal honors the people and towns that gave money and help to the North Platte Canteen in Nebraska in World War II.",
+      "The honored period runs from December 25, 1941, to April 1, 1946."
+     ],
+     "steps": {
+      "Introduced": "2025-02-20",
+      "Committee": "2025-02-20",
+      "Floor vote (first chamber)": "2026-06-08"
+     },
+     "current": "Second chamber",
+     "note": "Committee discharged; Senate passed without amendment by unanimous consent (2026-06-08).",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s645.xml",
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/645/text"
+    },
+    {
+     "id": "hr4382",
+     "ch": "House",
+     "num": "H.R. 4382",
+     "day": "Tue-Thu",
+     "proc": "Suspension",
+     "title": "America's Olympic and Paralympic Games Commemorative Coins Act",
+     "plain": "Special coins for the Olympic and Paralympic Games",
+     "official": "America's Olympic and Paralympic Games Commemorative Coins Act",
+     "sp": [
+      "Brad Sherman",
+      "D",
+      "CA-32"
+     ],
+     "co": null,
+     "coNote": "Not verified. The source record was cut off.",
+     "cbo": [],
+     "what": [
+      "The U.S. Mint would make special commemorative coins for the Olympic and Paralympic Games.",
+      "Coin types, amounts, dates, and surcharges were not verified. Use the full text link."
+     ],
+     "steps": {
+      "Introduced": "2025-07-14",
+      "Committee": "2025-07-14"
+     },
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4382.xml",
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/4382/text"
+    },
+    {
+     "id": "hr1628",
+     "ch": "House",
+     "num": "H.R. 1628",
+     "day": "Tue-Thu",
+     "proc": "Suspension",
+     "title": "761st Tank Battalion Congressional Gold Medal Act, as amended",
+     "plain": "Gold medal for the WWII 761st Tank Battalion",
+     "official": "761st Tank Battalion Congressional Gold Medal Act",
+     "sp": [
+      "Gary Palmer",
+      "R",
+      "AL-6"
+     ],
+     "co": null,
+     "coNote": "Not verified. The source record was cut off.",
+     "cbo": [],
+     "what": [
+      "Congress would award a Congressional Gold Medal to the 761st Tank Battalion.",
+      "Details of the amended bill were not verified. Use the full text link."
+     ],
+     "steps": {
+      "Introduced": "2025-02-26",
+      "Committee": "2025-02-26"
+     },
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1628.xml",
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/1628/text"
+    },
+    {
+     "id": "hr4449",
+     "ch": "House",
+     "num": "H.R. 4449",
+     "day": "Tue-Thu",
+     "proc": "Suspension",
+     "title": "Advocating for Small Business Act, as amended",
+     "plain": "Small-business offices inside the SEC",
+     "official": "Advocating for Small Business Act",
+     "sp": [
+      "Vicente Gonzalez",
+      "D",
+      "TX-34"
+     ],
+     "co": {
+      "D": 0,
+      "R": 2,
+      "I": 0
+     },
+     "cbo": [],
+     "what": [
+      "The Securities and Exchange Commission (SEC) must create an Office of Small Business in three of its divisions.",
+      "The divisions are Corporation Finance, Investment Management, and Trading and Markets.",
+      "The offices must work with the SEC's existing small-business advocate on rules about raising capital.",
+      "CRS notes its summary used draft text."
+     ],
+     "steps": {
+      "Introduced": "2025-07-16",
+      "Committee": "2025-07-16",
+      "Reported": "2025-09-08"
+     },
+     "note": "Financial Services Committee vote: 50-4 (2025-07-22).",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4449.xml",
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/4449/text"
+    },
+    {
+     "id": "hr2347",
+     "ch": "House",
+     "num": "H.R. 2347 (Senate amendment)",
+     "day": "Tue-Thu",
+     "proc": "Rule",
+     "motion": "Consideration of the Senate amendment",
+     "rule": "Rule not yet published at the data time.",
+     "title": "Bipartisan American Affordability and Jobs Act of 2026",
+     "plain": "Faster federal permits for energy and other projects, plus a tax change",
+     "official": "Bipartisan American Affordability and Jobs Act of 2026 (first introduced as the Survivor Justice Tax Prevention Act)",
+     "sp": [
+      "Lloyd Smucker",
+      "R",
+      "PA-11"
+     ],
+     "co": {
+      "D": 2,
+      "R": 1,
+      "I": 0
+     },
+     "coNote": "Cosponsors of the original House bill. The Senate text came from S. 5653.",
+     "cbo": [
+      {
+       "t": "CBO cost estimate, H.R. 2347 as reported (original tax bill)",
+       "d": "2026-04-24",
+       "u": "https://www.cbo.gov/publication/62383"
+      },
+      {
+       "t": "CBO preliminary estimate, Senate substitute (BAAJA)",
+       "d": "2026-11-13",
+       "u": "https://www.cbo.gov/publication/62908"
+      }
+     ],
+     "what": [
+      "The Senate replaced this House tax bill with a large permitting bill. Permitting is how agencies approve projects.",
+      "It narrows reviews under the National Environmental Policy Act and the Clean Water Act, and shortens endangered-species timelines.",
+      "It gives FERC more power over some interstate power-line permits and tells FERC to protect ratepayers from large users such as data centers.",
+      "It removes federal permits for onshore oil and gas drilling on nonfederal land.",
+      "It keeps the original tax change: damages from lawsuits about sexual acts or contact are not taxed as income."
+     ],
+     "steps": {
+      "Introduced": "2025-03-25",
+      "Committee": "2025-03-25",
+      "Reported": "2026-04-09",
+      "Floor vote (first chamber)": "2026-04-27",
+      "Second chamber": "2026-11-19"
+     },
+     "current": "Conference / ping-pong",
+     "note": "House passed the original bill by voice vote (2026-04-27). Senate passed its version 62-33 (2026-11-19, Roll Call 270).",
+     "prior": [
+      "s1192-270"
+     ],
+     "sides": {
+      "for": {
+       "who": "Sen. Brian Schatz (D-HI), voted Yea",
+       "text": "Said permitting delays raise the cost of electricity, housing, and public transit, and said he would vote to pass it.",
+       "q": "drive up costs and stall projects",
+       "src": "https://mauinow.com/?p=542847",
+       "srcLabel": "Statement as reported by Maui Now, 2026-11-10 (secondary)"
+      },
+      "against": {
+       "who": "Sen. Mazie Hirono (D-HI), voted Nay",
+       "text": "Said permitting reform can bring cleaner, cheaper energy, but must not weaken protections or ties with Indigenous communities.",
+       "q": "without weakening environmental protections",
+       "src": "https://mauinow.com/?p=542847",
+       "srcLabel": "Statement as reported by Maui Now, 2026-11-10 (secondary)"
+      }
+     },
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2347.xml",
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/2347/text"
+    },
+    {
+     "id": "hr11142",
+     "ch": "House",
+     "num": "H.R. 11142",
+     "day": "Tue-Thu",
+     "proc": "Rule",
+     "rule": "Rule not yet published at the data time.",
+     "title": "Stop Insider Trading Act",
+     "plain": "Ban on stock buying by Members of Congress and their families",
+     "official": "Stop Insider Trading Act",
+     "sp": [
+      "Bryan Steil",
+      "R",
+      "WI-1"
+     ],
+     "co": {
+      "D": 0,
+      "R": 0,
+      "I": 0
+     },
+     "cbo": [],
+     "what": [
+      "Members of Congress, their spouses, and their dependent children may not buy covered stocks. Widely held funds and some trusts are exempt.",
+      "Before a sale, they must file a notice 7 to 14 days ahead with the House Clerk or Senate Secretary. The notice is posted online.",
+      "The penalty is the greater of $2,000 or 10% of the trade value, plus any net gain in a set period. Stock bought in violation must be sold.",
+      "The penalty may not be paid with campaign money or official office funds."
+     ],
+     "steps": {
+      "Introduced": "2026-11-24",
+      "Committee": "2026-11-24"
+     },
+     "note": "Introduced 2026-11-24 and referred to House Administration. No committee report is shown.",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11142.xml",
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/11142/text"
+    },
+    {
+     "id": "hr3495",
+     "ch": "House",
+     "num": "H.R. 3495",
+     "day": "Tue-Thu",
+     "proc": "Rule",
+     "rule": "H. Res. 1665 (reported 2026-11-17): closed rule; 1 hour of debate; one motion to recommit. No amendments allowed.",
+     "title": "Direct Seller and Real Estate Agent Harmonization Act",
+     "plain": "Treat real estate agents and direct sellers as non-employees under federal wage law",
+     "official": "Direct Seller and Real Estate Agent Harmonization Act",
+     "sp": [
+      "Kevin Kiley",
+      "R",
+      "CA-3"
+     ],
+     "spNote": "Party shown as R in this record. Another GovInfo record (H.R. 1628) lists Rep. Kiley as I. Not resolved.",
+     "co": {
+      "D": 11,
+      "R": 20,
+      "I": 0
+     },
+     "cbo": [
+      {
+       "t": "CBO cost estimate, H.R. 3495",
+       "d": "2026-02-03",
+       "u": "https://www.cbo.gov/publication/62060"
+      }
+     ],
+     "what": [
+      "The Fair Labor Standards Act sets minimum wage and overtime rules for employees.",
+      "This bill removes real estate agents and direct sellers of consumer products from the Act's definition of employee.",
+      "Workers who stay employees still get at least the federal minimum wage and, in general, overtime after 40 hours a week."
+     ],
+     "steps": {
+      "Introduced": "2025-05-19",
+      "Committee": "2025-05-19",
+      "Reported": "2026-02-11",
+      "Rule (House)": "2026-11-17"
+     },
+     "note": "Education and Workforce Committee vote: 19-16 (2025-09-17). Supplemental report H. Rept. 119-494, Part II (2026-09-08).",
+     "sides": null,
+     "sidesNote": "Committee vote was close (19-16). Documented supporter and opponent statements were not collected for this edition. H. Rept. 119-494 is the committee report.",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3495.xml",
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/3495/text"
+    },
+    {
+     "id": "hr5267",
+     "ch": "House",
+     "num": "H.R. 5267",
+     "day": "Tue-Thu",
+     "proc": "Rule",
+     "rule": "H. Res. 1665 (reported 2026-11-17): closed rule; 1 hour of debate; one motion to recommit. No amendments allowed.",
+     "title": "American Franchise Act",
+     "plain": "Limit when a franchise company counts as a joint employer of franchise workers",
+     "official": "To preserve the franchise business model.",
+     "sp": [
+      "Kevin Hern",
+      "R",
+      "OK-1"
+     ],
+     "co": {
+      "D": 17,
+      "R": 141,
+      "I": 0
+     },
+     "coNote": "Counts include 2 Delegates (R).",
+     "cbo": [
+      {
+       "t": "CBO cost estimate, H.R. 5267",
+       "d": "2026-10-07",
+       "u": "https://www.cbo.gov/publication/62842"
+      }
+     ],
+     "what": [
+      "A franchisor (for example, a restaurant brand) licenses its business model to local owners called franchisees.",
+      "Under this bill, the franchisor is a joint employer of the franchisee's workers only if it regularly uses direct and immediate control over their pay or conditions, such as hiring or firing.",
+      "This applies under the National Labor Relations Act and the Fair Labor Standards Act.",
+      "Setting a franchisee's business hours does not alone show that control."
+     ],
+     "steps": {
+      "Introduced": "2025-09-10",
+      "Committee": "2025-09-10",
+      "Reported": "2026-09-08",
+      "Rule (House)": "2026-11-17"
+     },
+     "note": "Education and Workforce Committee vote: 18-15 (2026-07-21).",
+     "sides": null,
+     "sidesNote": "Committee vote was close (18-15). Documented supporter and opponent statements were not collected for this edition. H. Rept. 119-802 is the committee report.",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5267.xml",
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/5267/text"
+    },
+    {
+     "id": "pn1272-13",
+     "ch": "Senate",
+     "num": "PN1272-13",
+     "nom": true,
+     "day": "Mon",
+     "time": "about 5:30 p.m.",
+     "proc": "Nomination",
+     "motion": "Confirmation",
+     "title": "Kyle Frederick Reardon, to be U.S. District Judge, District of Alaska",
+     "plain": "Vote to confirm a federal trial judge for Alaska",
+     "what": [
+      "The President nominates federal judges. The Senate must confirm them.",
+      "The Senate already voted to end debate (cloture), 55-31, on 2026-11-20.",
+      "The confirmation vote needs a simple majority of senators voting."
+     ],
+     "steps": {
+      "Cloture": "2026-11-20"
+     },
+     "tally": "Cloture: 55-31 (Roll Call 275)",
+     "prior": [
+      "s1192-275"
+     ],
+     "src": "https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm"
+    },
+    {
+     "id": "pn1272-3",
+     "ch": "Senate",
+     "num": "PN1272-3",
+     "nom": true,
+     "day": "TBD",
+     "proc": "Nomination",
+     "motion": "Confirmation",
+     "title": "Daniel Lewis Ballou, to be U.S. District Judge, Eastern District of Kentucky",
+     "plain": "Vote to confirm a federal trial judge for eastern Kentucky",
+     "what": [
+      "The Senate voted to end debate (cloture), 48-36, on 2026-11-20 (Roll Call 276).",
+      "A confirmation vote is next. The time was not set at the data time."
+     ],
+     "steps": {
+      "Cloture": "2026-11-20"
+     },
+     "tally": "Cloture: 48-36 (Roll Call 276)",
+     "src": "https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm"
+    },
+    {
+     "id": "pn1272-7",
+     "ch": "Senate",
+     "num": "PN1272-7",
+     "nom": true,
+     "day": "TBD",
+     "proc": "Nomination",
+     "motion": "Confirmation",
+     "title": "Robert E. Long, Jr., to be U.S. District Judge, Middle District of Florida",
+     "plain": "Vote to confirm a federal trial judge for central Florida",
+     "what": [
+      "The Senate voted to end debate (cloture), 47-35, on 2026-11-20 (Roll Call 277).",
+      "A confirmation vote is next. The time was not set at the data time."
+     ],
+     "steps": {
+      "Cloture": "2026-11-20"
+     },
+     "tally": "Cloture: 47-35 (Roll Call 277)",
+     "src": "https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm"
+    },
+    {
+     "id": "pn1272-8",
+     "ch": "Senate",
+     "num": "PN1272-8",
+     "nom": true,
+     "day": "TBD",
+     "proc": "Nomination",
+     "motion": "Confirmation",
+     "title": "Peter M. Mansfield, to be U.S. District Judge, Eastern District of Louisiana",
+     "plain": "Vote to confirm a federal trial judge for eastern Louisiana",
+     "what": [
+      "The Senate voted to end debate (cloture), 48-31, on 2026-11-20 (Roll Call 278).",
+      "A confirmation vote is next. The time was not set at the data time."
+     ],
+     "steps": {
+      "Cloture": "2026-11-20"
+     },
+     "tally": "Cloture: 48-31 (Roll Call 278)",
+     "src": "https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm"
+    },
+    {
+     "id": "pn1272-10",
+     "ch": "Senate",
+     "num": "PN1272-10",
+     "nom": true,
+     "day": "TBD",
+     "proc": "Nomination",
+     "motion": "Confirmation",
+     "title": "Jesus A. Osete, to be U.S. District Judge, Western District of Missouri",
+     "plain": "Vote to confirm a federal trial judge for western Missouri",
+     "what": [
+      "The Senate voted to end debate (cloture), 45-33, on 2026-11-20 (Roll Call 279).",
+      "A confirmation vote is next. The time was not set at the data time."
+     ],
+     "steps": {
+      "Cloture": "2026-11-20"
+     },
+     "tally": "Cloture: 45-33 (Roll Call 279)",
+     "src": "https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm"
+    }
+   ]
+  }
+ },
+ "votes": {
+  "s1192-270": {
+   "ch": "Senate",
+   "num": "Roll Call 270",
+   "date": "2026-11-19",
+   "time": "9:30 p.m.",
+   "q": "On Passage of the Bill, as amended: H.R. 2347",
+   "type": "Passage",
+   "threshold": "Simple majority (1/2)",
+   "result": "Passed",
+   "tally": [
+    62,
+    33,
+    0,
+    5
+   ],
+   "item": "hr2347",
+   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00270.xml",
+   "legis": "H.R. 2347"
+  },
+  "s1192-275": {
+   "ch": "Senate",
+   "num": "Roll Call 275",
+   "date": "2026-11-20",
+   "time": "3:38 p.m.",
+   "q": "On the Cloture Motion: Kyle Frederick Reardon, U.S. District Judge, D. Alaska",
+   "type": "Cloture (nomination)",
+   "threshold": "Simple majority (1/2) for nominations",
+   "result": "Agreed to",
+   "tally": [
+    55,
+    31,
+    0,
+    14
+   ],
+   "item": "pn1272-13",
+   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00275.xml",
+   "legis": "PN1272-13"
+  }
+ },
+ "reasons": {
+  "s1192-270|Rounds|SD": {
+   "kind": "secondary",
+   "text": "No official statement found. KOTA (secondary) reported that Sen. Rounds said on social media that he opposed the bill to preserve property rights (about the 2026-11-10 procedural vote).",
+   "src": "https://www.dakotanewsnow.com/2026/11/11/rounds-lone-republican-oppose-permitting-bill/"
+  },
+  "s1192-270|Schatz|HI": {
+   "kind": "statement",
+   "text": "Released statement, as reported by Maui Now (secondary): \"Permitting delays drive up costs and stall projects\" and he would vote to pass it.",
+   "src": "https://mauinow.com/?p=542847"
+  },
+  "s1192-270|Heinrich|NM": {
+   "kind": "role",
+   "text": "Documented role, not a stated reason for this vote: a lead Senate author of the bill text (with Sens. Capito, Lee, and Whitehouse).",
+   "src": "https://www.capito.senate.gov/news/press-releases/capito-lee-whitehouse-and-heinrich-introduce-bipartisan-american-affordability-and-jobs-act-of-2026"
+  },
+  "s1192-270|Whitehouse|RI": {
+   "kind": "role",
+   "text": "Documented role, not a stated reason for this vote: a lead Senate author of the bill text (with Sens. Capito, Lee, and Heinrich).",
+   "src": "https://www.capito.senate.gov/news/press-releases/capito-lee-whitehouse-and-heinrich-introduce-bipartisan-american-affordability-and-jobs-act-of-2026"
+  }
+ },
+ "unverified": [
+  "No House or Senate roll call votes for this week existed at the data time. Results show as Pending.",
+  "S. 3296 and the Senate amendment to H.R. 1520: the House schedule lists them, but GovInfo records show no Senate passage. Senate action not verified.",
+  "Cosponsor counts for H.R. 3514, H.R. 4382, and H.R. 1628: source records were cut off.",
+  "Rep. Kevin Kiley's party: R in the H.R. 3495 record, I in the H.R. 1628 cosponsor record.",
+  "No CRS summary was available for S. 3296, S. 921, S. 4394, H.R. 3100, S. 4850, H.R. 9503, H.R. 4382, H.R. 1628, or H.R. 3514. Summaries for these use the official title only.",
+  "Effective dates and affected groups were not checked against full bill text for any item.",
+  "CBO dollar amounts were not restated. Only links to the estimates are given.",
+  "Rules for H.R. 2347 (Senate amendment) and H.R. 11142 were not published at the data time.",
+  "Senate floor schedule for Tuesday to Friday was not posted at the data time.",
+  "Nomination dates before cloture (nomination, committee, report) were not retrieved.",
+  "Supporter and opponent statements for H.R. 2347 come from a news report of released statements (Maui Now), not from the senators' own websites.",
+  "Reasons for crossing party lines were searched for Sens. Rounds, Hawley, and Schatz on Roll Call 270 only. Other members were not searched for this edition.",
+  "Congress.gov pages could not be opened by the research tools. Congress.gov text links follow the standard URL pattern and were not opened.",
+  "House member lookup by district is not available until a House roll call is loaded."
+ ],
+ "meta": {
+  "houseLastRoll": null,
+  "houseYear": 2026
+ },
+ "rosters": {
+  "senate": [
+   [
+    "Alsobrooks",
+    "D",
+    "MD"
+   ],
+   [
+    "Armstrong",
+    "R",
+    "OK"
+   ],
+   [
+    "Baldwin",
+    "D",
+    "WI"
+   ],
+   [
+    "Banks",
+    "R",
+    "IN"
+   ],
+   [
+    "Barrasso",
+    "R",
+    "WY"
+   ],
+   [
+    "Bennet",
+    "D",
+    "CO"
+   ],
+   [
+    "Blackburn",
+    "R",
+    "TN"
+   ],
+   [
+    "Blumenthal",
+    "D",
+    "CT"
+   ],
+   [
+    "Blunt Rochester",
+    "D",
+    "DE"
+   ],
+   [
+    "Booker",
+    "D",
+    "NJ"
+   ],
+   [
+    "Boozman",
+    "R",
+    "AR"
+   ],
+   [
+    "Britt",
+    "R",
+    "AL"
+   ],
+   [
+    "Budd",
+    "R",
+    "NC"
+   ],
+   [
+    "Cantwell",
+    "D",
+    "WA"
+   ],
+   [
+    "Capito",
+    "R",
+    "WV"
+   ],
+   [
+    "Cassidy",
+    "R",
+    "LA"
+   ],
+   [
+    "Collins",
+    "R",
+    "ME"
+   ],
+   [
+    "Coons",
+    "D",
+    "DE"
+   ],
+   [
+    "Cornyn",
+    "R",
+    "TX"
+   ],
+   [
+    "Cortez Masto",
+    "D",
+    "NV"
+   ],
+   [
+    "Cotton",
+    "R",
+    "AR"
+   ],
+   [
+    "Cramer",
+    "R",
+    "ND"
+   ],
+   [
+    "Crapo",
+    "R",
+    "ID"
+   ],
+   [
+    "Cruz",
+    "R",
+    "TX"
+   ],
+   [
+    "Curtis",
+    "R",
+    "UT"
+   ],
+   [
+    "Daines",
+    "R",
+    "MT"
+   ],
+   [
+    "Duckworth",
+    "D",
+    "IL"
+   ],
+   [
+    "Durbin",
+    "D",
+    "IL"
+   ],
+   [
+    "Ernst",
+    "R",
+    "IA"
+   ],
+   [
+    "Fetterman",
+    "D",
+    "PA"
+   ],
+   [
+    "Fischer",
+    "R",
+    "NE"
+   ],
+   [
+    "Gallego",
+    "D",
+    "AZ"
+   ],
+   [
+    "Gillibrand",
+    "D",
+    "NY"
+   ],
+   [
+    "Graham",
+    "R",
+    "SC"
+   ],
+   [
+    "Grassley",
+    "R",
+    "IA"
+   ],
+   [
+    "Hagerty",
+    "R",
+    "TN"
+   ],
+   [
+    "Hassan",
+    "D",
+    "NH"
+   ],
+   [
+    "Hawley",
+    "R",
+    "MO"
+   ],
+   [
+    "Heinrich",
+    "D",
+    "NM"
+   ],
+   [
+    "Hickenlooper",
+    "D",
+    "CO"
+   ],
+   [
+    "Hirono",
+    "D",
+    "HI"
+   ],
+   [
+    "Hoeven",
+    "R",
+    "ND"
+   ],
+   [
+    "Husted",
+    "R",
+    "OH"
+   ],
+   [
+    "Hyde-Smith",
+    "R",
+    "MS"
+   ],
+   [
+    "Johnson",
+    "R",
+    "WI"
+   ],
+   [
+    "Justice",
+    "R",
+    "WV"
+   ],
+   [
+    "Kaine",
+    "D",
+    "VA"
+   ],
+   [
+    "Kelly",
+    "D",
+    "AZ"
+   ],
+   [
+    "Kennedy",
+    "R",
+    "LA"
+   ],
+   [
+    "Kim",
+    "D",
+    "NJ"
+   ],
+   [
+    "King",
+    "I",
+    "ME"
+   ],
+   [
+    "Klobuchar",
+    "D",
+    "MN"
+   ],
+   [
+    "Lankford",
+    "R",
+    "OK"
+   ],
+   [
+    "Lee",
+    "R",
+    "UT"
+   ],
+   [
+    "Lujan",
+    "D",
+    "NM"
+   ],
+   [
+    "Lummis",
+    "R",
+    "WY"
+   ],
+   [
+    "Markey",
+    "D",
+    "MA"
+   ],
+   [
+    "Marshall",
+    "R",
+    "KS"
+   ],
+   [
+    "McConnell",
+    "R",
+    "KY"
+   ],
+   [
+    "McCormick",
+    "R",
+    "PA"
+   ],
+   [
+    "Merkley",
+    "D",
+    "OR"
+   ],
+   [
+    "Moody",
+    "R",
+    "FL"
+   ],
+   [
+    "Moran",
+    "R",
+    "KS"
+   ],
+   [
+    "Moreno",
+    "R",
+    "OH"
+   ],
+   [
+    "Murkowski",
+    "R",
+    "AK"
+   ],
+   [
+    "Murphy",
+    "D",
+    "CT"
+   ],
+   [
+    "Murray",
+    "D",
+    "WA"
+   ],
+   [
+    "Ossoff",
+    "D",
+    "GA"
+   ],
+   [
+    "Padilla",
+    "D",
+    "CA"
+   ],
+   [
+    "Paul",
+    "R",
+    "KY"
+   ],
+   [
+    "Peters",
+    "D",
+    "MI"
+   ],
+   [
+    "Reed",
+    "D",
+    "RI"
+   ],
+   [
+    "Ricketts",
+    "R",
+    "NE"
+   ],
+   [
+    "Risch",
+    "R",
+    "ID"
+   ],
+   [
+    "Rosen",
+    "D",
+    "NV"
+   ],
+   [
+    "Rounds",
+    "R",
+    "SD"
+   ],
+   [
+    "Sanders",
+    "I",
+    "VT"
+   ],
+   [
+    "Schatz",
+    "D",
+    "HI"
+   ],
+   [
+    "Schiff",
+    "D",
+    "CA"
+   ],
+   [
+    "Schmitt",
+    "R",
+    "MO"
+   ],
+   [
+    "Schumer",
+    "D",
+    "NY"
+   ],
+   [
+    "Scott",
+    "R",
+    "FL"
+   ],
+   [
+    "Scott",
+    "R",
+    "SC"
+   ],
+   [
+    "Shaheen",
+    "D",
+    "NH"
+   ],
+   [
+    "Sheehy",
+    "R",
+    "MT"
+   ],
+   [
+    "Slotkin",
+    "D",
+    "MI"
+   ],
+   [
+    "Smith",
+    "D",
+    "MN"
+   ],
+   [
+    "Sullivan",
+    "R",
+    "AK"
+   ],
+   [
+    "Thune",
+    "R",
+    "SD"
+   ],
+   [
+    "Tillis",
+    "R",
+    "NC"
+   ],
+   [
+    "Tuberville",
+    "R",
+    "AL"
+   ],
+   [
+    "Van Hollen",
+    "D",
+    "MD"
+   ],
+   [
+    "Warner",
+    "D",
+    "VA"
+   ],
+   [
+    "Warnock",
+    "D",
+    "GA"
+   ],
+   [
+    "Warren",
+    "D",
+    "MA"
+   ],
+   [
+    "Welch",
+    "D",
+    "VT"
+   ],
+   [
+    "Whitehouse",
+    "D",
+    "RI"
+   ],
+   [
+    "Wicker",
+    "R",
+    "MS"
+   ],
+   [
+    "Wyden",
+    "D",
+    "OR"
+   ],
+   [
+    "Young",
+    "R",
+    "IN"
+   ]
+  ]
+ }
+}

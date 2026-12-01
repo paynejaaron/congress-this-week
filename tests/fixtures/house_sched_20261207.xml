@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<floorschedule congress-num="119" week-date="2026-12-07" create-date="2026-12-04" orig-publish-date="2026-12-04" update-date="2026-12-07">
+ <current-status/><language>en</language><copyright/>
+ <publish-dates><publish-date date="2026-12-04"/></publish-dates>
+ <category type="Items that may be considered under suspension of the rules" sort-order="1">
+  <floor-items>
+   <floor-item id="1" add-date="2026-12-04" remove-date="" sort-order="1" publish-date="2026-12-04">
+    <legis-num>H.R. 5000</legis-num><floor-text>Example Parks Act, as amended</floor-text><files><file doc-url="x" doc-type="pdf" add-date="" sort-order="1" publish-date=""/></files>
+   </floor-item>
+   <floor-item id="2" add-date="2026-12-04" remove-date="2026-12-06" sort-order="2" publish-date="2026-12-04">
+    <legis-num>S. 77</legis-num><floor-text>Removed Item Act</floor-text><files/>
+   </floor-item>
+   <floor-item id="3" add-date="2026-12-04" remove-date="" sort-order="3" publish-date="2026-12-04">
+    <legis-num>Senate Amendment to H.R. 4624</legis-num><floor-text>Muhammad Ali American Boxing Revival Act of 2026</floor-text><files/>
+   </floor-item>
+  </floor-items>
+ </category>
+ <category type="Items that may be considered pursuant to a rule" sort-order="2">
+  <floor-items>
+   <floor-item id="4" add-date="2026-12-04" remove-date="" sort-order="1" publish-date="2026-12-04">
+    <legis-num>H.R. 6001</legis-num><floor-text>Example Rule Bill Act (Subject to a Rule)</floor-text><files/>
+   </floor-item>
+  </floor-items>
+ </category>
+</floorschedule>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><roll_call_vote><congress>119</congress><session>2</session><congress_year>2026</congress_year>
+<vote_number>290</vote_number><vote_date>December 8, 2026,  05:31 PM</vote_date><modify_date>x</modify_date>
+<vote_question_text>On the Nomination PN1272-13</vote_question_text><vote_document_text>Kyle Frederick Reardon, of Alaska, to be United States District Judge for the District of Alaska</vote_document_text>
+<vote_result_text>Nomination Confirmed (2-1)</vote_result_text><question>On the Nomination</question>
+<vote_title>On the Nomination: Kyle Frederick Reardon</vote_title><majority_requirement>1/2</majority_requirement><vote_result>Nomination Confirmed</vote_result>
+<document><document_congress>119</document_congress><document_type>PN</document_type><document_number>1272-13</document_number><document_name>PN1272-13</document_name><document_title>x</document_title><document_short_title/></document>
+<count><yeas>2</yeas><nays>1</nays><present/><absent>0</absent></count><tie_breaker><by_whom/><tie_breaker_vote/></tie_breaker>
+<members>
+<member><member_full>Alsobrooks (D-MD)</member_full><last_name>Alsobrooks</last_name><first_name>Angela</first_name><party>D</party><state>MD</state><vote_cast>Nay</vote_cast><lis_member_id>S428</lis_member_id></member>
+<member><member_full>Armstrong (R-OK)</member_full><last_name>Armstrong</last_name><first_name>Alan</first_name><party>R</party><state>OK</state><vote_cast>Yea</vote_cast><lis_member_id>S440</lis_member_id></member>
+<member><member_full>Collins (R-ME)</member_full><last_name>Collins</last_name><first_name>Susan</first_name><party>R</party><state>ME</state><vote_cast>Yea</vote_cast><lis_member_id>S252</lis_member_id></member>
+</members></roll_call_vote>

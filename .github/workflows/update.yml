@@ -1,0 +1,72 @@
+name: Update and publish
+
+on:
+  schedule:
+    # GitHub cron uses UTC. 12:13 UTC = 7:13 a.m. ET (EST); 04:13 UTC Tue-Sat = 11:13 p.m. ET Mon-Fri (EST).
+    # During daylight time each run is one hour later in ET.
+    - cron: "13 12 * * 1-5"
+    - cron: "13 4 * * 2-6"
+  workflow_dispatch:
+    inputs:
+      monday:
+        description: "Monday of the week to load (YYYY-MM-DD). Leave blank for the current week."
+        required: false
+  push:
+    branches: [main]
+    paths: ["site/**", "data/**", "scripts/build.py"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update-and-publish
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Pull official data
+        if: github.event_name != 'push'
+        env:
+          CONGRESS_API_KEY: ${{ secrets.CONGRESS_API_KEY }}
+        run: python scripts/update_week.py ${{ github.event.inputs.monday }}
+
+      - name: Commit data changes
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "congress-this-week-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "Data refresh $(TZ=America/New_York date '+%Y-%m-%d %H:%M %Z')"
+          git push
+
+      - name: Build site
+        run: python scripts/build.py
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

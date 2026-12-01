@@ -1,0 +1,5 @@
+<?xml version="1.0"?><MemberData><members>
+<member><statedistrict>NC01</statedistrict><member-info><official-name>Alma Adams</official-name><firstname>Alma</firstname><lastname>Adams</lastname><bioguideID>A000001</bioguideID><party>D</party><state postal-code="NC"/><district>1st</district></member-info></member>
+<member><statedistrict>TX02</statedistrict><member-info><official-name>Bob Baker</official-name><bioguideID>B000002</bioguideID><party>R</party></member-info></member>
+<member><statedistrict>AK00</statedistrict><member-info><official-name>Vacant</official-name><bioguideID/><party/></member-info></member>
+</members></MemberData>

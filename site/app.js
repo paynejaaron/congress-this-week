@@ -1,0 +1,274 @@
+{
+let D=JSON.parse(document.getElementById('data').textContent);
+let M=JSON.parse(document.getElementById('members').textContent);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const view=$('view'),hero=$('hero');
+const PN={D:'Democrat',R:'Republican',I:'Independent'};
+const pty=p=>`<span class="pty p${esc(p)}" title="${esc(PN[p]||p)}" aria-label="${esc(PN[p]||p)}">${esc(p)}</span>`;
+const VN={Y:'Yea',N:'Nay',P:'Present',NV:'Not Voting'};
+const MONTHS=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const DAYN=['Mon','Tue','Wed','Thu','Fri'],DAYF=['Monday','Tuesday','Wednesday','Thursday','Friday'];
+const fmt=iso=>{if(!iso)return'';const[y,m,d]=iso.split('-').map(Number);return `${MONTHS[m-1]} ${d}, ${y}`};
+const isoD=dt=>dt.toISOString().slice(0,10);
+const sr='position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)';
+
+/* ---------- state derived from data + today's date (Eastern Time) ---------- */
+let dow,monday,friday,dates,wk,W,isCurrent,items,byId,weekVotes;
+function compute(){
+  const p=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
+  const g=t=>+p.find(x=>x.type===t).value;
+  const today=new Date(Date.UTC(g('year'),g('month')-1,g('day')));
+  dow=(today.getUTCDay()+6)%7;
+  monday=new Date(today);monday.setUTCDate(monday.getUTCDate()-dow);
+  dates=[0,1,2,3,4].map(i=>{const x=new Date(monday);x.setUTCDate(x.getUTCDate()+i);return x});friday=dates[4];
+  const key=isoD(monday),loaded=Object.keys(D.weeks).sort();
+  wk=D.weeks[key]?key:loaded.filter(k=>k<=key).pop()||loaded[loaded.length-1];
+  W=D.weeks[wk];isCurrent=wk===key;items=W.items;
+  byId=Object.fromEntries(items.map(i=>[i.id,i]));
+  const s=isCurrent?key:wk,e=new Date(Date.UTC(+s.slice(0,4),+s.slice(5,7)-1,+s.slice(8,10)+6));
+  weekVotes=Object.entries(D.votes).filter(([k,v])=>v.date>=s&&v.date<=isoD(e)).sort((a,b)=>(b[1].date+b[1].time).localeCompare(a[1].date+a[1].time));
+}
+compute();
+const ui={day:null,ch:'All',q:''};
+
+const status=i=>i.result||'Pending';
+const stc=s=>s==='Pending'?'pend':/Pass|Agreed|Confirm/.test(s)?'pass':'fail';
+const st=s=>`<span class="st ${stc(s)}">${esc(s)}</span>`;
+const chip=c=>`<span class="chip ${c==='House'?'house':'senate'}">${esc(c)}</span>`;
+const thr=i=>i.proc==='Suspension'?'Two-thirds majority':'Simple majority';
+const stale=()=>isCurrent?'':`<div class="notice" role="status"><b>Heads up.</b> This week's data is not loaded yet. Showing the week of ${esc(fmt(wk))}, the latest on file.</div>`;
+const maybe=(i,k)=>(i.day==='Tue-Thu'&&k>=1&&k<=3)||(i.ch==='House'&&i.day==='TBD');
+const dayOf=i=>{const k=DAYN.indexOf(i.day);return k>=0?k:null};
+const dayLabel=i=>i.day==='TBD'?'day not set':i.day==='Tue-Thu'?'Tue–Thu, day not set':DAYF[DAYN.indexOf(i.day)]||i.day;
+const procLabel=i=>i.nom?'Nomination':i.proc==='Suspension'?'Fast track':i.proc==='Rule'?'Under a rule':i.proc||'Floor vote';
+const vlink=k=>{const v=D.votes[k];return v?`<a class="card" style="box-shadow:none;margin-bottom:10px" href="#vote-${esc(k)}"><div class="row">${chip(v.ch)}${st(v.result)}<span class="num">${esc(v.num)}</span></div><h3>${esc(v.q)}</h3><div class="meta">${esc(fmt(v.date))} · ${v.tally[0]}–${v.tally[1]} · ${esc(v.type)}</div></a>`:''};
+
+/* ---------- views ---------- */
+function heroHTML(){
+  const H=items.filter(i=>i.ch==='House').length,S=items.length-H;
+  const range=`${MONTHS[monday.getUTCMonth()]} ${monday.getUTCDate()} – ${MONTHS[friday.getUTCMonth()]} ${friday.getUTCDate()}, ${friday.getUTCFullYear()}`;
+  const dayBtns=dates.map((dt,k)=>{const n=items.filter(i=>dayOf(i)===k).length,m=items.filter(i=>dayOf(i)!==k&&maybe(i,k)).length;const isT=isCurrent&&k===dow;
+    return `<button type="button" data-day="${k}" aria-pressed="${ui.day===k}"><small>${DAYF[k]}</small><strong>${MONTHS[dt.getUTCMonth()]} ${dt.getUTCDate()}</strong><small>${n?n+' scheduled':m?m+' possible':'Nothing set'}</small>${isT?'<span class="today">Today</span>':''}</button>`}).join('');
+  return `<div class="wrap"><span class="eyebrow"><span class="dot" aria-hidden="true"></span>${esc(D.congress)} · Updated ${esc(D.asOfLabel)}</span>
+  <h1>${range}</h1><p>What the House and Senate are voting on this week, explained in plain English.</p>
+  <div class="stats"><div class="stat"><b>${items.length}</b><span>Items on the floor</span></div><div class="stat"><b>${H}</b><span>House</span></div><div class="stat"><b>${S}</b><span>Senate</span></div><div class="stat"><b>${weekVotes.length}</b><span>Recorded votes so far</span></div></div>
+  <div class="days" role="group" aria-label="Filter by day">${dayBtns}</div></div>`;
+}
+
+function card(i){
+  return `<a class="card" href="#item-${esc(i.id)}"><div class="row">${chip(i.ch)}${st(status(i))}<span class="num">${esc(i.num.replace(' (Senate amendment)',''))}</span></div>
+  <h3>${esc(i.plain)}</h3>
+  <div class="meta"><span>${esc(procLabel(i))}</span><span aria-hidden="true">·</span><span>Needs ${esc(thr(i).toLowerCase())}</span>${i.time?`<span aria-hidden="true">·</span><span>${esc(i.time)}</span>`:''}${/Senate amendment/.test(i.num)?'<span aria-hidden="true">·</span><span>Senate changes</span>':''}${i.draft?'<span aria-hidden="true">·</span><span>Plain-English version pending</span>':''}</div></a>`;
+}
+
+function weekView(){
+  const f=items.filter(i=>(ui.ch==='All'||i.ch===ui.ch)&&(ui.day===null||dayOf(i)===ui.day||(dayOf(i)===null&&maybe(i,ui.day)))&&(!ui.q||(i.plain+' '+i.num+' '+i.title).toLowerCase().includes(ui.q)));
+  const groups=[];
+  if(ui.day!==null){const lbl=`${DAYF[ui.day]}, ${MONTHS[dates[ui.day].getUTCMonth()]} ${dates[ui.day].getUTCDate()}`;const a=f.filter(i=>dayOf(i)===ui.day),b=f.filter(i=>dayOf(i)!==ui.day);if(a.length)groups.push([lbl,a]);if(b.length)groups.push([`Could come up ${DAYF[ui.day]} · day not set`,b])}
+  else{
+    DAYN.forEach((d,k)=>{const g=f.filter(i=>dayOf(i)===k);if(g.length)groups.push([`${DAYF[k]}${isCurrent&&k===dow?' · Today':''}`,g])});
+    const later=f.filter(i=>dayOf(i)===null);
+    if(later.length)groups.push(['Later this week · day not set yet',later]);
+  }
+  let h=stale()+`<div class="bar2"><div class="seg" role="group" aria-label="Chamber">${['All','House','Senate'].map(c=>`<button type="button" data-ch="${c}" aria-pressed="${ui.ch===c}">${c}</button>`).join('')}</div>
+  <label class="search"><span style="${sr}">Search bills</span><input id="q" type="search" placeholder="Search bills and nominations" value="${esc(ui.q)}" autocomplete="off"></label></div>`;
+  if(!f.length)h+=`<div class="empty">Nothing matches these filters.</div>`;
+  h+=groups.map(([t,g])=>`<div class="grp"><h2>${esc(t)}</h2><span>${g.length} item${g.length>1?'s':''}</span></div><div class="cards">${g.map(card).join('')}</div>`).join('');
+  if(W.houseNote||W.senateNote)h+=`<div class="panel" style="margin-top:28px"><h2>Floor hours</h2>${W.houseNote?`<p><b>House.</b> ${esc(W.houseNote)} <a href="${esc(W.houseSrc)}">Source</a></p>`:''}${W.senateNote?`<p style="margin-bottom:0"><b>Senate.</b> ${esc(W.senateNote)} <a href="${esc(W.senateSrc)}">Source</a></p>`:''}</div>`;
+  return h;
+}
+
+const BILLSTEPS=['Introduced','Committee','Reported','Rule (House)','Floor vote (first chamber)','Second chamber','Conference / ping-pong','Enrolled','President','Veto override','Public law'];
+const SHORT={'Floor vote (first chamber)':'First chamber','Second chamber':'Second chamber','Conference / ping-pong':'Final agreement','Rule (House)':'House rule'};
+const NOMSTEPS=['Nominated','Committee','Reported','Cloture','Confirmation'];
+function tracker(i){
+  const steps=i.nom?NOMSTEPS:BILLSTEPS,done=i.steps||{};
+  let cur=i.current;
+  if(!cur){if(i.nom)cur=i.result?null:'Confirmation';else{const last=Math.max(...steps.map((s,k)=>done[s]?k:-1));cur=steps[last+1];if(cur==='Rule (House)'&&i.proc==='Suspension')cur='Floor vote (first chamber)'}}
+  const curK=cur?steps.indexOf(cur):steps.length;
+  return `<div class="stepwrap"><ol class="stepper" style="--n:${steps.length}" aria-label="Where this item is">`+steps.map((s,k)=>{
+    const d=done[s];let cls=d||k<curK?'done':k===curK?'now':'';let note=d?fmt(d):k===curK?'Now':k<curK?(i.nom?'Date not verified':'Done'):'';
+    if(s==='Rule (House)'&&i.proc==='Suspension'&&!d){cls='skip';note='Not used'}
+    if(s==='Veto override'&&!d){cls='skip';note='Only if vetoed'}
+    return `<li class="${cls}"${k===curK?' aria-current="step"':''}><i aria-hidden="true"></i><b>${esc(SHORT[s]||s)}</b>${esc(note)}</li>`}).join('')+`</ol></div>`;
+}
+
+function nextStep(i){
+  if(i.result)return `<p><b>This week:</b> ${esc(i.result)}${i.tally?` (${esc(i.tally)})`:''}.</p><p>${i.nom?(i.result==='Confirmed'?'The President signs a commission. Then the nominee can take office.':'The nomination does not move forward unless the Senate acts again.'):stc(i.result)==='pass'?(/Senate amendment/.test(i.num)?'If both chambers have now passed the same text, the bill is enrolled and sent to the President.':i.ch==='House'&&/^S\./.test(i.num)?'If the House passed the Senate text with no changes, the bill goes to the President. If the House changed it, the Senate must vote again.':`The bill goes to the ${i.ch==='House'?'Senate':'House'}, which must pass the same text.`):'The item does not move forward this week unless the chamber acts again.'}</p><p class="fine">The tracker updates after Congress.gov records the action. This site does not predict outcomes.</p>`;
+  if(i.nom)return `<p>The Senate votes on confirmation${i.time?' '+esc(dayLabel(i))+' at '+esc(i.time):'. The time is not set yet'}. It needs a simple majority. If confirmed, the President signs a commission and the nominee can take office.</p>`;
+  const sa=/Senate amendment/.test(i.num),sBill=/^S\./.test(i.num);
+  const who=sa?'If the House agrees to the Senate changes, both chambers have passed the same text. It then goes to the President. If the House changes it again, it goes back to the Senate.':sBill?'The Senate already passed it. If the House passes it with no changes, it goes to the President. If the House changes it, the Senate must vote again.':i.ch==='House'?'If the House passes it, it goes to the Senate. The Senate must pass the same text before it goes to the President.':'If the Senate passes it, it goes to the House. The House must pass the same text before it goes to the President.';
+  return `<p><b>Next:</b> ${esc(i.ch)} floor vote, ${esc(dayLabel(i))}${i.day==='Mon'&&i.ch==='House'?', after 6:30 p.m':''}. It needs a ${esc(thr(i).toLowerCase())}.</p><p><b>Then:</b> ${esc(who)}</p><p class="fine">Effective dates and affected groups are not checked against bill text. This site does not predict outcomes.</p>`;
+}
+
+function itemView(id){
+  const i=byId[id];if(!i)return `<div class="empty">Item not found. <a href="#week">Back to this week</a></div>`;
+  const k=items.indexOf(i),prev=items[k-1],next=items[k+1];
+  const vs=[...(i.votes||[]),...(i.prior||[])].filter(v=>D.votes[v]);
+  let h=`<nav class="crumb" aria-label="Breadcrumb"><a href="#week">This week</a> / ${esc(i.num)} <span class="fine">(${k+1} of ${items.length})</span></nav>
+  <div class="ihead"><div class="row" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">${chip(i.ch)}${st(status(i))}<span class="chip">${esc(i.nom?'Nomination':i.proc==='Suspension'?'Fast track (suspension)':procLabel(i))}</span><span class="chip">Needs ${esc(thr(i).toLowerCase())}</span>${i.draft?'<span class="chip draft">Plain-English version pending</span>':''}</div>
+  <h1>${esc(i.plain)}</h1><p class="sub">${esc(i.num)} · ${esc(i.title)}</p></div>`;
+  if(i.warn)h+=`<div class="notice"><b>Not verified.</b> ${esc(i.warn)}</div>`;
+  h+=`<div class="layout"><div>`;
+  h+=`<section class="panel"><h2>What it does</h2><ol class="what">${(i.what||[]).map(s=>`<li>${esc(s)}</li>`).join('')}</ol><p class="fine" style="margin:0">${i.whatFromCRS?'Official Congressional Research Service summary text. Not yet rewritten in plain English.':'Editorial summary, not legal text. Based on the Congressional Research Service summary where one exists.'}${i.lawSrc?` Current-law source: <a href="${esc(i.lawSrc)}">28 U.S.C. 1332</a>.`:''}</p></section>`;
+  h+=`<section class="panel"><h2>Where it stands</h2>${tracker(i)}</section>`;
+  h+=`<section class="panel"><h2>What happens next</h2>${nextStep(i)}</section>`;
+  if(i.official)h+=`<section class="panel"><h2>Official title, in plain English</h2><div class="compare"><div><h4>Official wording</h4><p class="legal" style="margin:0">${esc(i.official)}</p></div><div><h4>Plain English (editorial)</h4><p style="margin:0">${esc(i.plain)}</p></div></div></section>`;
+  if(i.sides)h+=`<section class="panel"><h2>The main arguments</h2><p class="fine">One documented statement from each side, equal length.</p><div class="sides">${[['Supports','for'],['Opposes','against']].map(([l,s])=>`<div><h4>${l}: ${esc(i.sides[s].who)}</h4><p style="margin:0">${esc(i.sides[s].text)}</p><blockquote>“${esc(i.sides[s].q)}”</blockquote><a class="fine" href="${esc(i.sides[s].src)}">${esc(i.sides[s].srcLabel)}</a></div>`).join('')}</div></section>`;
+  else if(i.sidesNote)h+=`<section class="panel"><h2>The main arguments</h2><p style="margin:0">${esc(i.sidesNote)}</p></section>`;
+  if(vs.length)h+=`<section class="panel"><h2>Recorded votes</h2>${vs.map(vlink).join('')}</section>`;
+  h+=`<nav class="pager" aria-label="Previous and next item">${prev?`<a href="#item-${esc(prev.id)}"><small>‹ Previous item</small><span>${esc(prev.plain)}</span></a>`:'<span style="flex:1"></span>'}${next?`<a class="next" href="#item-${esc(next.id)}"><small>Next item ›</small><span>${esc(next.plain)}</span></a>`:'<span style="flex:1"></span>'}</nav>`;
+  h+=`</div><aside class="side"><section class="panel facts"><h2>Key facts</h2><dl>`;
+  h+=`<dt>Status this week</dt><dd>${st(status(i))}${(i.votes||[]).length?'':' · no recorded vote yet'}</dd>`;
+  h+=`<dt>When</dt><dd>${esc(i.ch)} · ${esc(dayLabel(i))}${i.time?', '+esc(i.time):''}</dd>`;
+  h+=`<dt>Vote type</dt><dd>${esc(i.motion||(i.nom?'Confirmation':i.proc==='Suspension'?'Motion to suspend the rules and pass':'Passage'))}</dd>`;
+  if(i.rule)h+=`<dt>Rule</dt><dd>${esc(i.rule)}</dd>`;
+  if(i.tally)h+=`<dt>${i.result?'Tally':'Earlier tally'}</dt><dd>${esc(i.tally)}</dd>`;
+  if(i.sp)h+=`<dt>Sponsor</dt><dd>${pty(i.sp[1])} ${esc(i.sp[0])} (${esc(i.sp[1])}-${esc(i.sp[2])})${i.spNote?`<div class="fine">${esc(i.spNote)}</div>`:''}</dd>`;
+  if(i.sp)h+=`<dt>Cosponsors</dt><dd>${i.co?`${pty('D')} ${i.co.D} &nbsp; ${pty('R')} ${i.co.R} &nbsp; ${pty('I')} ${i.co.I}`:'Not verified'}${i.coNote?`<div class="fine">${esc(i.coNote)}</div>`:''}</dd>`;
+  if(!i.nom)h+=`<dt>CBO cost estimate</dt><dd>${(i.cbo||[]).length?i.cbo.map(c=>`<a href="${esc(c.u)}">${esc(c.t)}</a> <span class="fine">(${esc(fmt(c.d))})</span>`).join('<br>'):'None found in the bill record'}</dd>`;
+  if(i.note)h+=`<dt>From the record</dt><dd class="fine" style="font-size:14px">${esc(i.note)}</dd>`;
+  h+=`</dl></section><section class="panel links"><h2>Sources</h2>${i.text?`<a href="${esc(i.text)}">Full text on Congress.gov</a>`:''}${i.src?`<a href="${esc(i.src)}">${i.nom?'Senate roll call record':'Bill status record (GovInfo)'}</a>`:''}<a href="${esc(i.ch==='House'?(W.scheduleSrc||W.houseSrc):W.senateSrc)}">Floor schedule</a></section></aside></div>`;
+  return h;
+}
+
+function counts(v){const c={};for(const r of M[v]){const p=r[1],x=r[3];c[p]=c[p]||{Y:0,N:0,P:0,NV:0};c[p][x]++}return c}
+function partyLine(v){const c=counts(v);const maj=p=>c[p]?(c[p].Y>c[p].N?'Y':c[p].N>c[p].Y?'N':'tie'):null;const dM=maj('D'),rM=maj('R');
+  const pure=!!(c.D&&c.R&&(c.D.Y===0||c.D.N===0)&&(c.R.Y===0||c.R.N===0)&&dM!==rM);
+  const dev=M[v].filter(r=>(r[1]==='D'&&r[3]!==dM&&(r[3]==='Y'||r[3]==='N'))||(r[1]==='R'&&r[3]!==rM&&(r[3]==='Y'||r[3]==='N')));return{c,dM,rM,pure,dev}}
+const sbar=(c,lab)=>{const t=c.Y+c.N+c.P+c.NV;return `<div class="sbar" role="img" aria-label="${esc(lab)}: Yea ${c.Y}, Nay ${c.N}, Present ${c.P}, Not Voting ${c.NV}">${['Y','N','P','NV'].map(k=>c[k]?`<span class="b${k}" style="width:${c[k]/t*100}%"></span>`:'').join('')}</div>`};
+const legend=`<div class="legend"><span><i class="bY"></i>Yea</span><span><i class="bN"></i>Nay</span><span><i class="bP"></i>Present</span><span><i class="bNV"></i>Not Voting</span></div>`;
+const vcard=([k,v])=>`<a class="card" href="#vote-${esc(k)}"><div class="row">${chip(v.ch)}${st(v.result)}<span class="num">${esc(v.num)}</span></div><h3>${esc(v.q)}</h3>${M[k]?sbar(counts(k),v.num):''}<div class="meta">${esc(fmt(v.date))} · ${v.tally[0]} Yea · ${v.tally[1]} Nay · ${esc(v.type)}</div></a>`;
+
+function votesView(){
+  const states=[...new Set([...(D.rosters?.senate||[]),...(D.rosters?.house||[])].map(r=>r[2]))].sort();
+  const thisKeys=new Set(weekVotes.map(e=>e[0]));
+  const earlier=Object.entries(D.votes).filter(([k])=>!thisKeys.has(k));
+  let h=stale()+`<h1 style="font-size:clamp(28px,4vw,40px);margin-top:8px">Votes</h1>`;
+  h+=weekVotes.length?`<div class="grp"><h2>This week</h2><span>${weekVotes.length} recorded</span></div><div class="cards">${weekVotes.map(vcard).join('')}</div>`:`<div class="empty" style="text-align:left"><b style="color:var(--ink)">No recorded votes yet this week.</b><br>New roll calls appear here after the data updates. Voice votes and unanimous consent leave no individual record.</div>`;
+  if(earlier.length)h+=`<div class="grp"><h2>Earlier votes on this week's items</h2></div><div class="cards">${earlier.map(vcard).join('')}</div>`;
+  h+=`<section class="panel" style="margin-top:28px"><h2>Find my members</h2><div class="controls" style="grid-template-columns:minmax(0,1fr) minmax(0,1fr)"><label for="fms">State<select id="fms"><option value="">Choose a state</option>${states.map(s=>`<option>${esc(s)}</option>`).join('')}</select></label><label for="fmd">House district<select id="fmd" disabled><option value="">All districts</option></select></label></div><div id="fmsOut" aria-live="polite"></div>${D.rosters?.house?'':'<p class="fine" style="margin-bottom:0">House members appear after the first data refresh that loads the House roster.</p>'}</section>`;
+  return h;
+}
+
+function voteView(k){
+  const v=D.votes[k];if(!v)return `<div class="empty">Vote not found.</div>`;
+  if(!M[k])return `<div class="empty">The member list for this vote is not loaded.</div>`;
+  const pl=partyLine(k);const tot={Y:0,N:0,P:0,NV:0};for(const p in pl.c)for(const x in tot)tot[x]+=pl.c[p][x];
+  const ok=tot.Y===v.tally[0]&&tot.N===v.tally[1]&&tot.P===v.tally[2]&&tot.NV===v.tally[3];
+  const it=v.item&&byId[v.item];
+  let h=`<nav class="crumb" aria-label="Breadcrumb"><a href="#votes">Votes</a> / ${esc(v.ch)} ${esc(v.num)}</nav>`;
+  if(!weekVotes.some(e=>e[0]===k))h+=`<div class="notice">This vote took place before this week. It appears because the item is on this week's schedule.</div>`;
+  h+=`<div class="ihead"><div class="vhead"><div><div style="display:flex;gap:8px;flex-wrap:wrap">${chip(v.ch)}${st(v.result)}<span class="chip">${esc(v.type)}</span><span class="chip">Needs ${esc(String(v.threshold).toLowerCase())}</span></div><h1>${esc(v.q)}</h1><p class="sub">${esc(v.ch)} ${esc(v.num)} · ${esc(fmt(v.date))}, ${esc(v.time)} ET · <a href="${esc(v.src)}">Official record</a>${it?` · <a href="#item-${esc(it.id)}">About this item</a>`:''}</p></div><div class="big" aria-label="${v.tally[0]} Yea, ${v.tally[1]} Nay">${v.tally[0]}<span style="color:var(--mute)">–</span>${v.tally[1]}</div></div></div>`;
+  h+=`<section class="panel" style="margin-top:20px"><h2>By party</h2>${legend}${[['All members',tot],...['D','R','I'].filter(p=>pl.c[p]).map(p=>[PN[p]+'s',pl.c[p],p])].map(([l,c,p])=>`<div class="prow"><div>${p?pty(p)+' ':''}<b>${esc(l)}</b></div>${sbar(c,l)}<div class="fine" style="white-space:nowrap">${c.Y} Y · ${c.N} N${c.P?` · ${c.P} P`:''}${c.NV?` · ${c.NV} NV`:''}</div></div>`).join('')}<p class="fine" style="margin:10px 0 0">Total check against the official record (${v.tally.join('-')}): ${ok?'matches':'does not match'}.</p></section>`;
+  h+=`<section class="panel"><h2>Was it a party-line vote?</h2><p><span class="verdict">${pl.pure?'Yes, party-line':'No, not party-line'}</span></p><p>Test: every voting Democrat voted one way and every voting Republican voted the other way. Most Democrats voted <b>${VN[pl.dM]||'tie'}</b>. Most Republicans voted <b>${VN[pl.rM]||'tie'}</b>. Independents are shown separately and not tested.</p>`;
+  const ind=M[k].filter(m=>m[1]==='I');if(ind.length)h+=`<p class="fine">Independents: ${ind.map(m=>`${esc(m[0])} (${esc(m[2])}) ${esc(VN[m[3]])}`).join('; ')}.</p>`;
+  if(pl.dev.length)h+=`<h3 style="margin-top:20px">Voted against most of their party (${pl.dev.length})</h3><div class="tblwrap scroll"><table class="stack"><thead><tr><th>Member</th><th>Party</th><th>Vote</th><th>Documented reason</th></tr></thead><tbody>`+pl.dev.map(r=>{const re=D.reasons?.[`${k}|${r[0]}|${r[2]}`];return `<tr><td><b>${esc(r[0])}</b></td><td>${pty(r[1])} ${esc(r[2])}</td><td>${esc(VN[r[3]])}</td><td>${re?`${esc(re.text)} <a href="${esc(re.src)}">Source</a>`:'<span class="fine" style="font-size:14px">No public statement found in the sources checked.</span>'}</td></tr>`}).join('')+`</tbody></table></div>`;
+  h+=`</section><section class="panel"><h2>Every vote</h2><div class="controls"><label for="rq">Search name<input id="rq" type="search" autocomplete="off" placeholder="e.g. Collins"></label><label for="rp">Party<select id="rp"><option value="">All</option><option value="D">Democrat</option><option value="R">Republican</option><option value="I">Independent</option></select></label><label for="rs">State<select id="rs"><option value="">All</option>${[...new Set(M[k].map(m=>m[2]))].sort().map(s=>`<option>${esc(s)}</option>`).join('')}</select></label><label for="rv">Vote<select id="rv"><option value="">All</option><option value="Y">Yea</option><option value="N">Nay</option><option value="P">Present</option><option value="NV">Not Voting</option></select></label></div><p id="rcN" aria-live="polite" class="fine"></p><div class="tblwrap scroll"><table class="stack"><thead><tr><th>Member</th><th>Party</th><th>State</th><th>Vote</th></tr></thead><tbody id="rcB"></tbody></table></div></section>`;
+  const all=Object.keys(D.votes).sort((a,b)=>(D.votes[a].date+D.votes[a].time).localeCompare(D.votes[b].date+D.votes[b].time)),j=all.indexOf(k),pv=all[j-1],nx=all[j+1];
+  h+=`<nav class="pager" aria-label="Previous and next vote">${pv?`<a href="#vote-${esc(pv)}"><small>‹ Earlier vote</small><span>${esc(D.votes[pv].ch)} ${esc(D.votes[pv].num)}</span></a>`:'<span style="flex:1"></span>'}${nx?`<a class="next" href="#vote-${esc(nx)}"><small>Later vote ›</small><span>${esc(D.votes[nx].ch)} ${esc(D.votes[nx].num)}</span></a>`:'<span style="flex:1"></span>'}</nav>`;
+  return h;
+}
+
+/*GL*/
+function glossaryView(){return `<h1 style="font-size:clamp(28px,4vw,40px);margin-top:8px">Glossary</h1><p class="fine" style="font-size:15px">Plain English definitions are editorial. Where a term is legal wording, the plain version keeps its full meaning.</p><label style="display:block;max-width:420px;margin:16px 0"><span class="fine">Search terms</span><input id="gq" type="search" autocomplete="off" placeholder="e.g. cloture"></label><div class="glgrid" id="glg">${GL.map(([t,d])=>`<div class="term" data-t="${esc((t+' '+d).toLowerCase())}"><h3>${esc(t)}</h3><p>${esc(d)}</p></div>`).join('')}</div>`}
+
+function sourcesView(){
+  const S=new Map();const add=(u,l)=>{if(u&&!S.has(u))S.set(u,l)};
+  add(W.houseSrc,'House Majority Leader weekly schedule');if(W.scheduleSrc)add(W.scheduleSrc,`docs.house.gov floor schedule, week of ${fmt(wk)}`);add(W.senateSrc,'Senate floor schedule (Democrats daily press)');add('https://www.periodicalpress.senate.gov/','Senate Periodical Press Gallery floor log');add('https://clerk.house.gov/Votes','House Clerk roll call votes');add('https://www.senate.gov/legislative/votes_new.htm','Senate roll call votes');
+  for(const v of Object.values(D.votes))add(v.src,`${v.ch} ${v.num}, official record`);
+  for(const i of items){if(i.src)add(i.src,`${i.num}, status record`);for(const c of(i.cbo||[]))add(c.u,c.t);if(i.lawSrc)add(i.lawSrc,'28 U.S.C. 1332 (Cornell LII)');if(i.sides)add(i.sides.for.src,'Maui Now, Hawaii delegation statements (secondary)')}
+  for(const r of Object.values(D.reasons||{}))add(r.src,r.kind==='role'?'Senator press release':'News report (secondary)');
+  return `<h1 style="font-size:clamp(28px,4vw,40px);margin-top:8px">Sources</h1><p>Data as of ${esc(D.asOfLabel)}. Primary sources first. News is secondary and used only for context.</p>
+  <div class="layout"><section class="panel"><h2>${S.size} sources</h2><ol class="srcs">${[...S].map(([u,l])=>`<li><b>${esc(l)}</b><a href="${esc(u)}">${esc(u)}</a></li>`).join('')}</ol></section>
+  <aside><section class="panel"><h2>Not verified</h2><ol style="padding-left:1.2em;margin:0">${(D.unverified||[]).map(u=>`<li style="margin-bottom:8px">${esc(u)}</li>`).join('')}</ol></section>${(D.log||[]).length?`<section class="panel"><h2>Last update notes</h2><ol style="padding-left:1.2em;margin:0" class="fine">${D.log.map(u=>`<li>${esc(u)}</li>`).join('')}</ol></section>`:''}</aside></div>`;
+}
+
+/*ABOUT*/
+
+/* ---------- shell: left pane, toolbar, history, refresh ---------- */
+const ICON={week:'<path d="M4 6h16v14H4zM4 10h16M9 3v4M15 3v4"/>',votes:'<path d="M5 12l4 4 10-10"/>',glossary:'<path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h11"/>',sources:'<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>',about:'<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/>'};
+const svg=p=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
+const NAV=[['week','This week'],['votes','Votes'],['glossary','Glossary'],['sources','Sources'],['about','About']];
+function sideHTML(h,nav){
+  const grp=ch=>{const g=items.filter(i=>i.ch===ch);return g.length?`<h4>${ch} · ${g.length}</h4>`+g.map(i=>`<a href="#item-${esc(i.id)}"${h==='item-'+i.id?' aria-current="page"':''}><i class="${stc(status(i))}" aria-hidden="true"></i><span>${esc(i.plain)}<small>${esc(i.num.replace(' (Senate amendment)',''))} · ${esc(status(i))}</small></span></a>`).join(''):''};
+  return `<a class="brand" href="#week" aria-label="Congress This Week, home"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1d3fb8"/><path d="M16 6v3M11 15a5 5 0 0 1 10 0z" stroke="#fff" stroke-width="2" fill="#fff"/><path d="M8 17h16M10 17v7M14 17v7M18 17v7M22 17v7M7 25h18" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg><span>Congress This Week</span></a>
+  <nav aria-label="Main">${NAV.map(([k,l])=>`<a href="#${k}"${nav===k?' aria-current="page"':''}>${svg(ICON[k])}${l}</a>`).join('')}</nav>
+  <div class="sec"><span>On the floor</span><span>${items.length}</span></div>
+  <div class="list" id="sideList">${grp('House')}${grp('Senate')}</div>
+  <div class="sidefoot">Data as of ${esc(D.asOfLabel)}</div>`;
+}
+const TITLES={week:'This week',votes:'Votes',glossary:'Glossary',sources:'Sources',about:'About'};
+const hist={stack:[],pos:-1};
+function track(){const h=location.hash||'#week';if(hist.stack[hist.pos-1]===h)hist.pos--;else if(hist.stack[hist.pos+1]===h)hist.pos++;else if(hist.stack[hist.pos]!==h){hist.stack=hist.stack.slice(0,hist.pos+1);hist.stack.push(h);hist.pos++}
+  $('tbBack').disabled=hist.pos<=0;$('tbFwd').disabled=hist.pos>=hist.stack.length-1}
+
+const routes={week:weekView,votes:votesView,glossary:glossaryView,sources:sourcesView,about:()=>`<div class="panel prose" style="margin-top:8px">${aboutView()}</div>`};
+function render(keepFocus){
+  const h=(location.hash||'#week').slice(1);let html,nav='week',title;
+  if(h.startsWith('item-')){html=itemView(h.slice(5));const i=byId[h.slice(5)];title=i?i.num:'Item'}
+  else if(h.startsWith('vote-')){html=voteView(h.slice(5));nav='votes';const v=D.votes[h.slice(5)];title=v?`${v.ch} ${v.num}`:'Vote'}
+  else{nav=routes[h]?h:'week';html=routes[nav]();title=TITLES[nav]}
+  hero.hidden=!(nav==='week'&&!h.startsWith('item-'));
+  if(!hero.hidden)hero.innerHTML=heroHTML();
+  view.innerHTML=html;
+  const list=$('sideList'),sc=list?list.scrollTop:0;
+  $('sidenav').innerHTML=sideHTML(h,nav);$('sideList').scrollTop=sc;
+  $('tbTitle').textContent=title;document.title=`${title} · Congress This Week`;
+  $('stamp2').textContent='Data as of '+D.asOfLabel+'.';
+  wire(h);
+  if(!keepFocus){closeNav();if(location.hash&&location.hash!=='#week'){view.focus({preventScroll:true});scrollTo(0,0)}}
+}
+function wire(h){
+  hero.querySelectorAll('[data-day]').forEach(b=>b.addEventListener('click',()=>{const d=+b.dataset.day;ui.day=ui.day===d?null:d;render(true);hero.querySelector(`[data-day="${d}"]`).focus()}));
+  view.querySelectorAll('[data-ch]').forEach(b=>b.addEventListener('click',()=>{ui.ch=b.dataset.ch;render(true);view.querySelector(`[data-ch="${ui.ch}"]`).focus()}));
+  const q=$('q');if(q)q.addEventListener('input',()=>{ui.q=q.value.trim().toLowerCase();const pos=q.selectionStart;render(true);const n=$('q');n.focus();n.setSelectionRange(pos,pos)});
+  const gq=$('gq');if(gq)gq.addEventListener('input',()=>{const t=gq.value.trim().toLowerCase();document.querySelectorAll('#glg .term').forEach(e=>e.hidden=!!t&&!e.dataset.t.includes(t))});
+  if(h.startsWith('vote-')&&M[h.slice(5)])wireRC(h.slice(5));
+  const f=$('fms'),fd=$('fmd');
+  if(f){const draw=()=>{const s=f.value,out=$('fmsOut');if(!s){out.textContent='';fd.disabled=true;return}
+      const H=(D.rosters?.house||[]).filter(r=>r[2]===s);
+      const dists=[...new Set(H.map(r=>r[3]))].sort((a,b)=>(+a||0)-(+b||0));
+      if(fd.dataset.state!==s){fd.innerHTML='<option value="">All districts</option>'+dists.map(d=>`<option value="${esc(d)}">${d==='0'||d==='00'?'At large':'District '+esc(d)}</option>`).join('');fd.dataset.state=s}
+      fd.disabled=!dists.length;
+      const sen=(D.rosters?.senate||[]).filter(r=>r[2]===s),rep=H.filter(r=>!fd.value||r[3]===fd.value);
+      const ks=Object.keys(D.votes).sort((a,b)=>(D.votes[b].date+D.votes[b].time).localeCompare(D.votes[a].date+D.votes[a].time)).slice(0,6);
+      const voteOf=(r,ch)=>ks.filter(k=>D.votes[k].ch===ch&&M[k]).map(k=>{const m=M[k].find(x=>(r[4]&&x[4])?x[4]===r[4]:(x[0]===r[0]&&x[2]===s));return `<a href="#vote-${esc(k)}">${esc(D.votes[k].num)}</a>: ${m?esc(VN[m[3]]):'n/a'}`}).join(' · ')||'<span class="fine">No recorded votes on file</span>';
+      const row=(r,ch,role)=>`<tr><td><b>${esc(r[0])}</b></td><td>${pty(r[1])}</td><td>${esc(role)}</td><td>${voteOf(r,ch)}</td></tr>`;
+      out.innerHTML=`<div class="tblwrap scroll"><table class="stack"><thead><tr><th>Member</th><th>Party</th><th>Seat</th><th>Recent votes</th></tr></thead><tbody>${sen.map(r=>row(r,'Senate','Senator')).join('')}${rep.map(r=>row(r,'House',r[3]==='0'||r[3]==='00'?'Representative, at large':'Representative, District '+r[3])).join('')}</tbody></table></div>`};
+    f.addEventListener('change',draw);fd.addEventListener('change',draw)}
+}
+function wireRC(k){
+  const q=$('rq'),p=$('rp'),s=$('rs'),v=$('rv'),B=$('rcB'),N=$('rcN');
+  const draw=()=>{const t=q.value.trim().toLowerCase();const rows=M[k].filter(m=>(!t||m[0].toLowerCase().includes(t))&&(!p.value||m[1]===p.value)&&(!s.value||m[2]===s.value)&&(!v.value||m[3]===v.value));
+    B.innerHTML=rows.map(m=>`<tr><td><b>${esc(m[0])}</b></td><td>${pty(m[1])}</td><td>${esc(m[2])}</td><td><span class="st ${m[3]==='Y'?'pass':m[3]==='N'?'fail':'pend'}">${esc(VN[m[3]])}</span></td></tr>`).join('');N.textContent=`Showing ${rows.length} of ${M[k].length} members`};
+  [q,p,s,v].forEach(e=>e.addEventListener('input',draw));draw();
+}
+
+let toastT;
+function toast(msg){const t=$('toast');t.textContent=msg;t.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove('on'),4200)}
+async function refresh(){
+  const b=$('tbRefresh');if(b.getAttribute('aria-busy')==='true')return;
+  b.setAttribute('aria-busy','true');
+  const before=D.asOf;
+  try{
+    const bust='?t='+Date.now();
+    const [d,m]=await Promise.all(['data.json','members.json'].map(f=>fetch(f+bust,{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})));
+    D=d;M=m;compute();render(true);
+    toast(D.asOf!==before?`Updated. Data as of ${D.asOfLabel}.`:`Already current. Data as of ${D.asOfLabel}.`);
+  }catch(e){compute();render(true);toast(`Could not load newer data here. Showing data as of ${D.asOfLabel}.`)}
+  finally{b.setAttribute('aria-busy','false')}
+}
+function openNav(){$('sidenav').classList.add('open');$('scrim').classList.add('on');$('tbMenu').setAttribute('aria-expanded','true');$('sidenav').querySelector('a')?.focus()}
+function closeNav(){$('sidenav').classList.remove('open');$('scrim').classList.remove('on');$('tbMenu').setAttribute('aria-expanded','false')}
+$('tbMenu').addEventListener('click',()=>$('sidenav').classList.contains('open')?closeNav():openNav());
+$('scrim').addEventListener('click',closeNav);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('sidenav').classList.contains('open')){closeNav();$('tbMenu').focus()}});
+$('tbBack').addEventListener('click',()=>history.back());
+$('tbFwd').addEventListener('click',()=>history.forward());
+$('tbHome').addEventListener('click',()=>{ui.day=null;ui.ch='All';ui.q='';if((location.hash||'#week')==='#week')render();else location.hash='#week'});
+$('tbRefresh').addEventListener('click',refresh);
+window.addEventListener('hashchange',()=>{track();render()});
+track();render();
+}

@@ -1,6 +1,6 @@
 {
- "asOf": "2026-11-30T22:34-05:00",
- "asOfLabel": "Mon Nov 30, 2026, 10:34 p.m. ET",
+ "asOf": "2026-11-30T22:36-05:00",
+ "asOfLabel": "Mon Nov 30, 2026, 10:36 p.m. ET",
  "congress": "119th Congress, 2nd Session",
  "weeks": {
   "2026-11-30": {
@@ -359,7 +359,12 @@
      "current": "Second chamber",
      "note": "Senate passed with an amendment by voice vote (2026-06-10).",
      "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4394.xml",
-     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/4394/text"
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/4394/text",
+     "votes": [
+      "h2026-328"
+     ],
+     "result": "Passed",
+     "tally": "352-44, House Roll Call 328"
     },
     {
      "id": "hr3100",
@@ -394,7 +399,12 @@
      },
      "note": "Judiciary Committee ordered reported, 23-0 (2026-07-15). Formal report filing not shown.",
      "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3100.xml",
-     "text": "https://www.congress.gov/bill/119th-congress/house-bill/3100/text"
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/3100/text",
+     "votes": [
+      "h2026-329"
+     ],
+     "result": "Passed",
+     "tally": "390-1, House Roll Call 329"
     },
     {
      "id": "s4850",
@@ -1108,6 +1118,44 @@
    "docTitle": "Kyle Frederick Reardon, of Alaska, to be United States District Judge for the District of Alaska",
    "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00280.xml",
    "item": "pn1272-13"
+  },
+  "h2026-329": {
+   "ch": "House",
+   "num": "Roll Call 329",
+   "date": "2026-11-30",
+   "time": "7:11 PM",
+   "q": "On Motion to Suspend the Rules and Pass, as Amended: H R 3100",
+   "type": "Suspension",
+   "threshold": "Two-thirds (2/3)",
+   "result": "Passed",
+   "tally": [
+    390,
+    1,
+    0,
+    42
+   ],
+   "legis": "H R 3100",
+   "src": "https://clerk.house.gov/evs/2026/roll329.xml",
+   "item": "hr3100"
+  },
+  "h2026-328": {
+   "ch": "House",
+   "num": "Roll Call 328",
+   "date": "2026-11-30",
+   "time": "7:01 PM",
+   "q": "On Motion to Suspend the Rules and Pass: S 4394",
+   "type": "Suspension",
+   "threshold": "Two-thirds (2/3)",
+   "result": "Passed",
+   "tally": [
+    352,
+    44,
+    0,
+    37
+   ],
+   "legis": "S 4394",
+   "src": "https://clerk.house.gov/evs/2026/roll328.xml",
+   "item": "s4394"
   }
  },
  "reasons": {
@@ -1149,7 +1197,7 @@
   "House member lookup by district is not available until a House roll call is loaded."
  ],
  "meta": {
-  "houseLastRoll": 999,
+  "houseLastRoll": 329,
   "houseYear": 2026
  },
  "rosters": {
@@ -4731,7 +4779,5 @@
    ]
   ]
  },
- "log": [
-  "Vote fetch failed: 'NoneType' object has no attribute 'findtext'"
- ]
+ "log": []
 }

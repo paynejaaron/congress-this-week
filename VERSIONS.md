@@ -1,6 +1,6 @@
 # Versions and last-known good
 
-## Last-known good: **v1.3.0**
+## Last-known good: **v1.4.0**
 
 - If a change breaks the site, roll back to the last-known good version (see **How to roll back** below).
 - Each app change records the last-known good version from before the change.
@@ -17,7 +17,8 @@ Newest first.
 
 | Version | Date (ET) | Commit | Change | Checks | Last-known good before this change | Status |
 |---|---|---|---|---|---|---|
-| v1.3.0 | 2026-11-30 23:05 | `f6407e7` | Version log (`VERSIONS.md`), rollback workflow (by version number or commit ID), change rules (`CLAUDE.md`). Site unchanged. | Tests pass; rollback dry run to v1.2.0 passed (run 46572339782); unknown version refused (run 46572369311) | v1.2.0 | **Good (current)** |
+| v1.4.0 | 2026-11-30 23:15 | `51784de` | Site-wide search bar: bills, votes, members (name, state, district), glossary, pages. Runs in the browser. | Tests pass; deploy run 46572976463 passed; in a browser, checked bill-number, name, state, and term searches, keyboard use, result routing, and 390 px layout. Not checked on a real phone. | v1.3.0 | **Good (current)** |
+| v1.3.0 | 2026-11-30 23:05 | `f6407e7` | Version log (`VERSIONS.md`), rollback workflow (by version number or commit ID), change rules (`CLAUDE.md`). Site unchanged. | Tests pass; rollback dry run to v1.2.0 passed (run 46572339782); unknown version refused (run 46572369311) | v1.2.0 | Good |
 | v1.2.0 | 2026-11-30 22:43 | `932b0cd` | Installable, shareable app: manifest, icons, offline mode, Share button, link preview, `SITE_URL` variable | Tests pass; deploy run 46570609142 passed; offline, share, and 360 px layout checked in a browser. Not checked on a real phone. | v1.1.0 | Good |
 | v1.1.0 | 2026-11-30 22:36 | `1f7c666` | House vote times shown in the same style as Senate times | Tests pass; live run 46569793341 passed | v1.0.0 | Good |
 | v1.0.0 | 2026-11-30 22:35 | `fe0b1d9` | First fully working pipeline: House and Senate roll calls, member lists, Pages deploy | Tests pass; live run 46569650167 loaded 3 votes, all matched official totals | none | Good |

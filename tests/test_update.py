@@ -94,7 +94,9 @@ class Parsers(unittest.TestCase):
             if url.endswith("index.asp"):
                 return b"Roll Calls 300 Thru 310 Roll Calls 200 Thru 299"
             m = __import__("re").search(r"roll(\d+)\.xml", url)
-            return b"x" if m and 1 <= int(m.group(1)) <= last else None
+            if not m:
+                return None
+            return b"<rollcall-vote>" if 1 <= int(m.group(1)) <= last else b"<html>Page not found</html>"
         U.get = g
         self.assertEqual(U.house_latest_roll(2026, None), 314)
         self.assertEqual(U.house_latest_roll(2026, 120), 314)

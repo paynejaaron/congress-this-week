@@ -290,7 +290,10 @@ def house_latest_roll(year: int, last_known: int | None) -> int | None:
     """Find the newest House roll number for the year.
     Roll numbers run 1, 2, 3 ... with no gaps, so a search on rollNNN.xml finds the last one.
     The Clerk index page gives a starting hint when it can be read."""
-    exists = lambda n: n >= 1 and get(f"https://clerk.house.gov/evs/{year}/roll{n:03d}.xml") is not None
+    def exists(n: int) -> bool:
+        # The Clerk site can answer a missing roll with an HTML page, not a 404.
+        raw = get(f"https://clerk.house.gov/evs/{year}/roll{n:03d}.xml") if n >= 1 else None
+        return bool(raw) and b"<rollcall-vote" in raw[:2000]
     hint = last_known or 0
     try:
         idx = get(f"https://clerk.house.gov/evs/{year}/index.asp")
@@ -361,9 +364,13 @@ def house_votes(mon: dt.date, meta: dict) -> tuple[dict, dict]:
     votes, members, end = {}, {}, mon + dt.timedelta(days=6)
     for n in range(latest, 0, -1):
         raw = get(f"https://clerk.house.gov/evs/{year}/roll{n:03d}.xml")
-        if not raw:
+        if not raw or b"<rollcall-vote" not in raw[:2000]:
             continue
-        v, m = parse_house_roll(raw, year, n)
+        try:
+            v, m = parse_house_roll(raw, year, n)
+        except Exception as e:  # noqa: BLE001
+            log(f"House roll {n} could not be read: {e}")
+            continue
         d = dt.date.fromisoformat(v["date"])
         if d < mon:
             break

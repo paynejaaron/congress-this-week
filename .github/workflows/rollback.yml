@@ -1,6 +1,7 @@
 name: Roll back app
 
-# Restores the app code (site/, scripts/, tests/) from a version tag listed in VERSIONS.md.
+# Restores the app code (site/, scripts/, tests/) from a version in VERSIONS.md.
+# "version" can be a version number from the table (v1.2.0), a git tag, or a commit ID.
 # Keeps the current data/ so the site still shows this week's votes.
 # Workflow files are not rolled back (GitHub does not let workflows change workflow files).
 
@@ -8,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       version:
-        description: "Version tag to restore, for example v1.1.0 (see VERSIONS.md)"
+        description: "Version to restore: a version number from VERSIONS.md (v1.1.0) or a commit ID"
         required: true
       dry_run:
         description: "Check only. Do not commit or publish."
@@ -41,10 +42,24 @@ jobs:
 
       - name: Restore app files from the tag
         run: |
-          if ! git rev-parse --verify --quiet "refs/tags/${VERSION}" >/dev/null; then
-            echo "::error::Tag ${VERSION} not found. Valid tags:"; git tag --list 'v*'; exit 1
+          REF=""
+          if git rev-parse --verify --quiet "refs/tags/${VERSION}" >/dev/null; then
+            REF="${VERSION}"
+          else
+            # Look up the version number in the VERSIONS.md table: | vX.Y.Z | date | `commit` | ...
+            ROW=$(grep -E "^\| ${VERSION//./\\.} \|" VERSIONS.md || true)
+            STATUS=$(echo "$ROW" | awk -F'|' '{print $8}')
+            if [ -n "$ROW" ] && echo "$STATUS" | grep -q "Not good"; then
+              echo "::error::${VERSION} is marked Not good in VERSIONS.md."; exit 1
+            fi
+            REF=$(echo "$ROW" | grep -oE '`[0-9a-f]{7,40}`' | head -1 | tr -d '`')
+            if [ -z "$REF" ] && git rev-parse --verify --quiet "${VERSION}^{commit}" >/dev/null; then REF="${VERSION}"; fi
           fi
-          git checkout "${VERSION}" -- site scripts tests
+          if [ -z "$REF" ]; then
+            echo "::error::${VERSION} not found as a tag, a version in VERSIONS.md, or a commit."; exit 1
+          fi
+          echo "Restoring app files from ${REF}"
+          git checkout "${REF}" -- site scripts tests
           git status --short
 
       - name: Run tests

@@ -12,8 +12,8 @@ After the change:
 3. Commit and push. Confirm that the "Update and publish" run passes.
 4. Check the built page in a browser, and record what was checked.
 5. Add a row at the top of the table in `VERSIONS.md`. Fill in: the next version number (minor for features, patch for fixes), the date, the short commit hash, the change, the checks, the last-known good from step 1, and the status.
-6. If all checks passed: tag the commit (`git tag -a vX.Y.Z -m "..."`), push the tag, and update the "Last-known good" line.
-7. If a check failed: set the status to "Not good: do not restore". Leave the last-known good line unchanged. Do not tag the commit.
+6. If all checks passed: update the "Last-known good" line. The commit ID in the table identifies the version. Tagging is optional; push a tag only where the environment allows it.
+7. If a check failed: set the status to "Not good: do not restore". Leave the last-known good line unchanged.
 
 ## Editorial rules
 - Plain language: grade 8, sentences of 20 words or fewer, active voice.

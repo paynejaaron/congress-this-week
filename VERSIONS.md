@@ -9,6 +9,7 @@
   2. The workflow builds and deploys.
   3. The page is opened and checked.
 - Data refreshes (commits by `congress-this-week-bot`) are not versions. Rollbacks keep the current data.
+- Versions are identified by their commit ID in the table. Git tags are optional. You can add matching tags or releases on GitHub (**Releases → Draft a new release**) if you want them.
 
 ## Version log
 
@@ -28,15 +29,14 @@ Newest first.
 
 ### Option 1: From the GitHub website (no tools needed)
 1. Open **Actions → Roll back app → Run workflow**.
-2. In **Version**, type the tag to restore. Use the last-known good version unless you need an older one.
+2. In **Version**, type a version number from the table, such as `v1.2.0`, or a commit ID. Use the last-known good version unless you need an older one. The workflow refuses versions marked "Not good".
 3. Leave **Dry run** checked. Select **Run workflow**. Wait for a green check. This tests the old version and changes nothing.
 4. Run it again with **Dry run** unchecked. The workflow restores `site/`, `scripts/`, and `tests/` from that tag, commits, and republishes. The current week's data stays.
 5. Add a row to the table above with the rollback, the reason, and the new last-known good.
 
 ### Option 2: With git
 ```bash
-git fetch --tags
-git checkout v1.2.0 -- site scripts tests   # restore app code, keep current data
+git checkout 932b0cd -- site scripts tests   # commit ID of v1.2.0 from the table; keeps current data
 python3 -m unittest discover -s tests
 git commit -m "Roll back app code to v1.2.0" && git push
 ```

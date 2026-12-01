@@ -1,0 +1,92 @@
+name: Roll back app
+
+# Restores the app code (site/, scripts/, tests/) from a version tag listed in VERSIONS.md.
+# Keeps the current data/ so the site still shows this week's votes.
+# Workflow files are not rolled back (GitHub does not let workflows change workflow files).
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Version tag to restore, for example v1.1.0 (see VERSIONS.md)"
+        required: true
+      dry_run:
+        description: "Check only. Do not commit or publish."
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update-and-publish
+  cancel-in-progress: false
+
+jobs:
+  rollback:
+    runs-on: ubuntu-latest
+    env:
+      VERSION: ${{ inputs.version }}
+      DRY_RUN: ${{ inputs.dry_run }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Restore app files from the tag
+        run: |
+          if ! git rev-parse --verify --quiet "refs/tags/${VERSION}" >/dev/null; then
+            echo "::error::Tag ${VERSION} not found. Valid tags:"; git tag --list 'v*'; exit 1
+          fi
+          git checkout "${VERSION}" -- site scripts tests
+          git status --short
+
+      - name: Run tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Build site
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+        run: python scripts/build.py
+
+      - name: Commit the rollback
+        if: env.DRY_RUN != 'true'
+        run: |
+          git config user.name "congress-this-week-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site scripts tests
+          git diff --cached --quiet && { echo "Already at ${VERSION}. Nothing to commit."; exit 0; }
+          git commit -m "Roll back app code to ${VERSION}"
+          git push
+
+      - uses: actions/configure-pages@v5
+        if: env.DRY_RUN != 'true'
+
+      - uses: actions/upload-pages-artifact@v3
+        if: env.DRY_RUN != 'true'
+        with:
+          path: public
+
+      - name: Summary
+        run: |
+          {
+            echo "### Rollback to ${VERSION}"
+            if [ "${DRY_RUN}" = "true" ]; then echo "Dry run: tests and build passed. Nothing was committed or published."; else echo "App code restored and published. Add an entry to VERSIONS.md."; fi
+          } >> "$GITHUB_STEP_SUMMARY"
+
+  deploy:
+    needs: rollback
+    if: ${{ !inputs.dry_run }}
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

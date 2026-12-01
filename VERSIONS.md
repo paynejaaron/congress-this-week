@@ -1,0 +1,48 @@
+# Versions and last-known good
+
+## Last-known good: **v1.3.0**
+
+- If a change breaks the site, roll back to the last-known good version (see **How to roll back** below).
+- Each app change records the last-known good version from before the change.
+- A version becomes last-known good only after all checks pass:
+  1. Offline tests pass.
+  2. The workflow builds and deploys.
+  3. The page is opened and checked.
+- Data refreshes (commits by `congress-this-week-bot`) are not versions. Rollbacks keep the current data.
+
+## Version log
+
+Newest first.
+
+| Version | Date (ET) | Commit | Change | Checks | Last-known good before this change | Status |
+|---|---|---|---|---|---|---|
+| v1.3.0 | 2026-11-30 | (this commit) | Version log (`VERSIONS.md`), rollback workflow, change rules (`CLAUDE.md`) | Tests pass; rollback dry run to v1.2.0 passed | v1.2.0 | **Good (current)** |
+| v1.2.0 | 2026-11-30 22:43 | `932b0cd` | Installable, shareable app: manifest, icons, offline mode, Share button, link preview, `SITE_URL` variable | Tests pass; deploy run 46570609142 passed; offline, share, and 360 px layout checked in a browser. Not checked on a real phone. | v1.1.0 | Good |
+| v1.1.0 | 2026-11-30 22:36 | `1f7c666` | House vote times shown in the same style as Senate times | Tests pass; live run 46569793341 passed | v1.0.0 | Good |
+| v1.0.0 | 2026-11-30 22:35 | `fe0b1d9` | First fully working pipeline: House and Senate roll calls, member lists, Pages deploy | Tests pass; live run 46569650167 loaded 3 votes, all matched official totals | none | Good |
+| — | 2026-11-30 22:34 | `24dc71a` | Clerk HTML check | **Tests failed**; run 46569576205 stopped before any data change | (none yet) | Not good: do not restore |
+| — | 2026-11-30 22:33 | `49eceb3` | House roll search fix, first try | Run passed, but the roll search counted up to 999 and loaded no House votes | (none yet) | Not good: do not restore |
+| — | 2026-11-30 22:22 | `9ab6ebf` | Initial commit | Deploy passed; House roll calls not found | (none yet) | Not good: do not restore |
+
+## How to roll back
+
+### Option 1: From the GitHub website (no tools needed)
+1. Open **Actions → Roll back app → Run workflow**.
+2. In **Version**, type the tag to restore. Use the last-known good version unless you need an older one.
+3. Leave **Dry run** checked. Select **Run workflow**. Wait for a green check. This tests the old version and changes nothing.
+4. Run it again with **Dry run** unchecked. The workflow restores `site/`, `scripts/`, and `tests/` from that tag, commits, and republishes. The current week's data stays.
+5. Add a row to the table above with the rollback, the reason, and the new last-known good.
+
+### Option 2: With git
+```bash
+git fetch --tags
+git checkout v1.2.0 -- site scripts tests   # restore app code, keep current data
+python3 -m unittest discover -s tests
+git commit -m "Roll back app code to v1.2.0" && git push
+```
+The `push` starts the publish workflow.
+
+### What a rollback does not restore
+1. Workflow files in `.github/workflows/`. GitHub blocks workflows from changing these files. Restore them by hand with git if needed.
+2. Repository settings, secrets, and variables.
+3. Data. The current `data/` stays. To restore old data as well, use `git checkout <commit> -- data` with a data-refresh commit from the history.

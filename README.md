@@ -80,6 +80,10 @@ tests/       offline tests and sample source files
 .github/     scheduled workflow
 ```
 
+## Versions and rollback
+
+`VERSIONS.md` lists every app version, its checks, and the current last-known good version. To restore an earlier version, run **Actions → Roll back app** with the version tag, or see `VERSIONS.md` for the git steps. `CLAUDE.md` holds the rules for recording each change.
+
 ## Limits
 
 1. The Senate does not publish a machine-readable weekly schedule. Senate items appear when the Senate holds a roll call on them, or when a person adds them to `data.json`.

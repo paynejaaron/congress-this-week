@@ -30,7 +30,7 @@ function compute(){
   weekVotes=Object.entries(D.votes).filter(([k,v])=>v.date>=s&&v.date<=isoD(e)).sort((a,b)=>(b[1].date+b[1].time).localeCompare(a[1].date+a[1].time));
 }
 compute();
-const ui={day:null,ch:'All',q:''};
+const ui={day:null,ch:'All',q:'',gq:'',gHit:'',fms:''};
 
 const status=i=>i.result||'Pending';
 const stc=s=>s==='Pending'?'pend':/Pass|Agreed|Confirm/.test(s)?'pass':'fail';
@@ -172,7 +172,8 @@ function voteView(k){
 }
 
 /*GL*/
-function glossaryView(){return `<h1 style="font-size:clamp(28px,4vw,40px);margin-top:8px">Glossary</h1><p class="fine" style="font-size:15px">Plain English definitions are editorial. Where a term is legal wording, the plain version keeps its full meaning.</p><label style="display:block;max-width:420px;margin:16px 0"><span class="fine">Search terms</span><input id="gq" type="search" autocomplete="off" placeholder="e.g. cloture"></label><div class="glgrid" id="glg">${GL.map(([t,d])=>`<div class="term" data-t="${esc((t+' '+d).toLowerCase())}"><h3>${esc(t)}</h3><p>${esc(d)}</p></div>`).join('')}</div>`}
+function glossaryView(){return `<h1 style="font-size:clamp(28px,4vw,40px);margin-top:8px">Glossary</h1><p class="fine" style="font-size:15px">Plain English definitions are editorial. Where a term is legal wording, the plain version keeps its full meaning.</p><label style="display:block;max-width:420px;margin:16px 0"><span class="fine">Search terms</span><input id="gq" type="search" autocomplete="off" placeholder="e.g. cloture" value="${esc(ui.gq)}"></label><div class="glgrid" id="glg">${GL.map(([t,d])=>`<div class="term${ui.gHit===t?' hit':''}" id="term-${esc(slug(t))}" data-t="${esc((t+' '+d).toLowerCase())}"><h3>${esc(t)}</h3><p>${esc(d)}</p></div>`).join('')}</div>`}
+const slug=t=>t.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 
 function sourcesView(){
   const S=new Map();const add=(u,l)=>{if(u&&!S.has(u))S.set(u,l)};
@@ -224,7 +225,8 @@ function wire(h){
   hero.querySelectorAll('[data-day]').forEach(b=>b.addEventListener('click',()=>{const d=+b.dataset.day;ui.day=ui.day===d?null:d;render(true);hero.querySelector(`[data-day="${d}"]`).focus()}));
   view.querySelectorAll('[data-ch]').forEach(b=>b.addEventListener('click',()=>{ui.ch=b.dataset.ch;render(true);view.querySelector(`[data-ch="${ui.ch}"]`).focus()}));
   const q=$('q');if(q)q.addEventListener('input',()=>{ui.q=q.value.trim().toLowerCase();const pos=q.selectionStart;render(true);const n=$('q');n.focus();n.setSelectionRange(pos,pos)});
-  const gq=$('gq');if(gq)gq.addEventListener('input',()=>{const t=gq.value.trim().toLowerCase();document.querySelectorAll('#glg .term').forEach(e=>e.hidden=!!t&&!e.dataset.t.includes(t))});
+  const gq=$('gq');if(gq){const ap=()=>{const t=gq.value.trim().toLowerCase();ui.gq=gq.value;document.querySelectorAll('#glg .term').forEach(e=>e.hidden=!!t&&!e.dataset.t.includes(t))};gq.addEventListener('input',ap);ap();
+    if(ui.gHit){const el=document.getElementById('term-'+slug(ui.gHit));if(el)el.scrollIntoView({block:'center'});ui.gHit=''}}
   if(h.startsWith('vote-')&&M[h.slice(5)])wireRC(h.slice(5));
   const f=$('fms'),fd=$('fmd');
   if(f){const draw=()=>{const s=f.value,out=$('fmsOut');if(!s){out.textContent='';fd.disabled=true;return}
@@ -237,7 +239,8 @@ function wire(h){
       const voteOf=(r,ch)=>ks.filter(k=>D.votes[k].ch===ch&&M[k]).map(k=>{const m=M[k].find(x=>(r[4]&&x[4])?x[4]===r[4]:(x[0]===r[0]&&x[2]===s));return `<a href="#vote-${esc(k)}">${esc(D.votes[k].num)}</a>: ${m?esc(VN[m[3]]):'n/a'}`}).join(' · ')||'<span class="fine">No recorded votes on file</span>';
       const row=(r,ch,role)=>`<tr><td><b>${esc(r[0])}</b></td><td>${pty(r[1])}</td><td>${esc(role)}</td><td>${voteOf(r,ch)}</td></tr>`;
       out.innerHTML=`<div class="tblwrap scroll"><table class="stack"><thead><tr><th>Member</th><th>Party</th><th>Seat</th><th>Recent votes</th></tr></thead><tbody>${sen.map(r=>row(r,'Senate','Senator')).join('')}${rep.map(r=>row(r,'House',r[3]==='0'||r[3]==='00'?'Representative, at large':'Representative, District '+r[3])).join('')}</tbody></table></div>`};
-    f.addEventListener('change',draw);fd.addEventListener('change',draw)}
+    f.addEventListener('change',draw);fd.addEventListener('change',draw);
+    if(ui.fms){const [st,di]=ui.fms.split('|');ui.fms='';f.value=st;draw();if(di){fd.value=di;draw()}$('fmsOut').scrollIntoView({block:'center'})}}
 }
 function wireRC(k){
   const q=$('rq'),p=$('rp'),s=$('rs'),v=$('rv'),B=$('rcB'),N=$('rcN');
@@ -255,7 +258,7 @@ async function refresh(){
   try{
     const bust='?t='+Date.now();
     const [d,m]=await Promise.all(['data.json','members.json'].map(f=>fetch(f+bust,{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})));
-    D=d;M=m;compute();render(true);
+    D=d;M=m;compute();IDX=null;render(true);
     toast(D.asOf!==before?`Updated. Data as of ${D.asOfLabel}.`:`Already current. Data as of ${D.asOfLabel}.`);
   }catch(e){compute();render(true);toast(`Could not load newer data here. Showing data as of ${D.asOfLabel}.`)}
   finally{b.setAttribute('aria-busy','false')}
@@ -284,6 +287,76 @@ $('tbInstall').addEventListener('click',async()=>{if(!installEvt)return;installE
 window.addEventListener('appinstalled',()=>{$('tbInstall').hidden=true});
 if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost'))navigator.serviceWorker.register('sw.js').catch(()=>{});
 window.addEventListener('offline',()=>toast('You are offline. Showing the last data loaded.'));
+
+/* ---------- site search (runs in the browser; nothing is sent anywhere) ---------- */
+let IDX=null;
+const STN={"AL":"Alabama","AK":"Alaska","AZ":"Arizona","AR":"Arkansas","CA":"California","CO":"Colorado","CT":"Connecticut","DE":"Delaware","FL":"Florida","GA":"Georgia","HI":"Hawaii","ID":"Idaho","IL":"Illinois","IN":"Indiana","IA":"Iowa","KS":"Kansas","KY":"Kentucky","LA":"Louisiana","ME":"Maine","MD":"Maryland","MA":"Massachusetts","MI":"Michigan","MN":"Minnesota","MS":"Mississippi","MO":"Missouri","MT":"Montana","NE":"Nebraska","NV":"Nevada","NH":"New Hampshire","NJ":"New Jersey","NM":"New Mexico","NY":"New York","NC":"North Carolina","ND":"North Dakota","OH":"Ohio","OK":"Oklahoma","OR":"Oregon","PA":"Pennsylvania","RI":"Rhode Island","SC":"South Carolina","SD":"South Dakota","TN":"Tennessee","TX":"Texas","UT":"Utah","VT":"Vermont","VA":"Virginia","WA":"Washington","WV":"West Virginia","WI":"Wisconsin","WY":"Wyoming","DC":"District of Columbia","PR":"Puerto Rico","GU":"Guam","VI":"U.S. Virgin Islands","AS":"American Samoa","MP":"Northern Mariana Islands"};
+const norm=t=>String(t??'').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'');
+const squash=t=>norm(t).replace(/[^a-z0-9]/g,'');
+function buildIndex(){
+  const out=[];
+  const add=(o)=>{o.hay=norm([o.title,o.sub,o.extra].join(' '));o.sq=squash(o.title+' '+(o.num||''));out.push(o)};
+  for(const i of items)add({kind:'Bill',k:i.nom?'Nomination':i.ch,title:i.plain,sub:`${i.num} · ${status(i)}`,num:i.num,extra:[i.title,i.official,(i.what||[]).join(' '),i.sp?.[0],i.proc,i.note].join(' '),href:'#item-'+i.id,w:3});
+  for(const[k,v]of Object.entries(D.votes))add({kind:'Vote',k:v.ch+' vote',title:v.q,sub:`${v.ch} ${v.num} · ${fmt(v.date)} · ${v.result} ${v.tally[0]}-${v.tally[1]}`,num:v.num,extra:[v.type,v.legis].join(' '),href:'#vote-'+k,w:2});
+  const seen=new Set();
+  for(const r of(D.rosters?.senate||[])){const key='S'+r[0]+r[2];if(seen.has(key))continue;seen.add(key);add({kind:'Member',k:'Senator',title:`${r[0]} (${r[1]}-${r[2]})`,sub:`Senator from ${STN[r[2]]||r[2]} · ${PN[r[1]]||r[1]}`,extra:'senator senate '+r[2]+' '+(STN[r[2]]||''),go:{fms:r[2]},w:1})}
+  for(const r of(D.rosters?.house||[]))add({kind:'Member',k:'Representative',title:`${r[0]} (${r[1]}-${r[2]}${r[3]&&r[3]!=='0'?'-'+r[3]:''})`,sub:`Representative, ${STN[r[2]]||r[2]} ${r[3]==='0'||r[3]==='00'?'at large':'District '+r[3]} · ${PN[r[1]]||r[1]}`,extra:'representative house '+r[2]+' '+(STN[r[2]]||''),go:{fms:r[2]+'|'+r[3]},w:1});
+  for(const[t,d]of GL)add({kind:'Term',k:'Glossary',title:t,sub:d,go:{term:t},w:2});
+  for(const[k,l]of NAV)add({kind:'Page',k:'Page',title:l,sub:{week:"This week's floor schedule",votes:'Recorded votes and member lookup',glossary:'Plain-English definitions',sources:'Every source used, and what is not verified',about:'How this site works'}[k],href:'#'+k,w:1});
+  return out;
+}
+function runSearch(q){
+  const toks=norm(q).split(/\s+/).filter(Boolean);if(!toks.length)return[];
+  IDX=IDX||buildIndex();
+  const qs=squash(q);
+  const res=[];
+  for(const o of IDX){
+    const numHit=qs.length>=2&&/\d/.test(qs)&&o.sq.includes(qs);
+    if(!numHit&&!toks.every(t=>o.hay.includes(t)))continue;
+    const tl=norm(o.title);let sc=o.w+(numHit?(o.kind==='Bill'?30:8):0);
+    if(tl===norm(q).trim())sc+=10;for(const t of toks){if(tl.includes(t))sc+=3;if(new RegExp('\\b'+t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).test(tl))sc+=2;if(tl.startsWith(t))sc+=2}
+    res.push([sc,o]);
+  }
+  return res.sort((a,b)=>b[0]-a[0]).map(r=>(r[1].sc=r[0],r[1]));
+}
+function hl(text,q){
+  let h=esc(text);const toks=[...new Set(norm(q).split(/\s+/).filter(t=>t.length>1))].sort((a,b)=>b.length-a.length);
+  for(const t of toks){const rx=new RegExp('('+esc(t).replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','gi');h=h.replace(/(<[^>]*>)|([^<]+)/g,(m,tag,txt)=>tag?tag:txt.replace(rx,'<mark>$1</mark>'))}
+  return h;
+}
+const sb=$('sb'),sl=$('sbList');let sel=-1,shown=[];
+function openRes(o){
+  closeRes();sb.blur();
+  if(o.go?.term){ui.gq=o.go.term;ui.gHit=o.go.term;if(location.hash==='#glossary')render(true);else location.hash='#glossary';return}
+  if(o.go?.fms){ui.fms=o.go.fms;if(location.hash==='#votes')render(true);else location.hash='#votes';return}
+  if(location.hash===o.href)render();else location.hash=o.href;
+}
+function drawRes(){
+  const q=sb.value.trim();
+  if(!q){closeRes();return}
+  const all=runSearch(q),LIM={Bill:8,Vote:6,Member:6,Term:5,Page:3},groups={};
+  for(const o of all){(groups[o.kind]=groups[o.kind]||[]);if(groups[o.kind].length<LIM[o.kind])groups[o.kind].push(o)}
+  const base=['Bill','Vote','Member','Term','Page'];const order=base.filter(k=>groups[k]).sort((a,b)=>(groups[b][0].sc-groups[a][0].sc)||(base.indexOf(a)-base.indexOf(b)));const names={Bill:'Bills and nominations',Vote:'Votes',Member:'Members of Congress',Term:'Glossary',Page:'Pages'};
+  shown=order.flatMap(k=>groups[k]||[]);sel=shown.length?0:-1;
+  let n=-1;
+  sl.innerHTML=shown.length?order.filter(k=>groups[k]).map(k=>`<h5 aria-hidden="true">${names[k]}</h5>`+groups[k].map(o=>{n++;return `<div role="option" id="sbo-${n}" data-n="${n}" aria-selected="${n===sel}"><span class="k">${esc(o.k)}</span><span><b>${hl(o.title,q)}</b><small>${hl(o.sub,q)}</small></span></div>`}).join('')).join('')+`<div class="foot" aria-hidden="true">${all.length} match${all.length===1?'':'es'} · Enter to open · Esc to close</div>`
+    :`<div class="none">No matches for “${esc(q)}”. Try a bill number (H.R. 3100), a name, a state code (TX), or a term (cloture).</div>`;
+  sl.hidden=false;sb.setAttribute('aria-expanded','true');sb.setAttribute('aria-activedescendant',sel>=0?'sbo-0':'');
+}
+function move(d){if(!shown.length)return;sel=(sel+d+shown.length)%shown.length;sl.querySelectorAll('[role=option]').forEach(e=>e.setAttribute('aria-selected',String(+e.dataset.n===sel)));const el=$('sbo-'+sel);sb.setAttribute('aria-activedescendant','sbo-'+sel);el?.scrollIntoView({block:'nearest'})}
+function closeRes(){sl.hidden=true;sb.setAttribute('aria-expanded','false');sb.removeAttribute('aria-activedescendant')}
+sb.addEventListener('input',drawRes);
+sb.addEventListener('focus',()=>{if(sb.value.trim())drawRes()});
+sb.addEventListener('keydown',e=>{
+  if(e.key==='ArrowDown'){e.preventDefault();if(sl.hidden)drawRes();else move(1)}
+  else if(e.key==='ArrowUp'){e.preventDefault();move(-1)}
+  else if(e.key==='Enter'){if(sel>=0&&shown[sel]){e.preventDefault();openRes(shown[sel])}}
+  else if(e.key==='Escape'){if(!sl.hidden){e.preventDefault();closeRes()}else if(sb.value){sb.value=''}else sb.blur()}
+});
+sl.addEventListener('mousedown',e=>e.preventDefault());
+sl.addEventListener('click',e=>{const o=e.target.closest('[role=option]');if(o)openRes(shown[+o.dataset.n])});
+document.addEventListener('click',e=>{if(!e.target.closest('.srch'))closeRes()});
+document.addEventListener('keydown',e=>{if(e.key==='/'&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName||'')&&!e.metaKey&&!e.ctrlKey){e.preventDefault();sb.focus();sb.select()}});
 window.addEventListener('hashchange',()=>{track();render()});
 track();render();
 }

@@ -42,6 +42,14 @@
 <button class="tb" id="tbFwd" type="button" aria-label="Forward" title="Forward"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
 <button class="tb" id="tbHome" type="button" aria-label="Home: this week" title="Home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7M5 10v10h14V10"/></svg></button>
 <div class="tbtitle" id="tbTitle" aria-live="polite"></div>
+<div class="srch" role="search">
+<label for="sb" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Search the site</label>
+<svg class="sicon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+<input id="sb" type="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="sbList" aria-describedby="sbHint" placeholder="Search bills, votes, members, terms" autocomplete="off" spellcheck="false">
+<kbd aria-hidden="true">/</kbd>
+<span id="sbHint" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Type to search. Use the up and down arrow keys to pick a result, Enter to open it, Escape to close.</span>
+<div class="sres" id="sbList" role="listbox" aria-label="Search results" hidden></div>
+</div>
 <button class="tb" id="tbInstall" type="button" aria-label="Install app" title="Install app" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></button>
 <button class="tb" id="tbShare" type="button" aria-label="Share this page" title="Share this page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3M7 8l5-5 5 5M5 12v8h14v-8"/></svg></button>
 <button class="refresh" id="tbRefresh" type="button" aria-busy="false" title="Reload the latest published data"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 5v6h-6"/></svg><span>Refresh</span></button>

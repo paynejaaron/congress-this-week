@@ -334,7 +334,7 @@ def parse_house_roll(raw: bytes, year: int, n: int) -> tuple[dict, list]:
     legis = " ".join((md.findtext("legis-num") or "").split())
     vote = {
         "ch": "House", "num": f"Roll Call {n}", "date": d.isoformat(),
-        "time": " ".join((md.findtext("action-time") or "").split()),
+        "time": " ".join((md.findtext("action-time") or "").split()).lstrip("0").replace("AM", "a.m.").replace("PM", "p.m."),
         "q": f"{q}: {legis}" if legis and legis != "QUORUM" else q,
         "type": classify(q), "threshold": "Two-thirds (2/3)" if vtype.startswith("2/3") else "Simple majority (1/2)",
         "result": (md.findtext("vote-result") or "").strip(),

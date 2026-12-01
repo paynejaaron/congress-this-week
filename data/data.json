@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-01T01:25-05:00",
- "asOfLabel": "Tue Dec 1, 2026, 1:25 a.m. ET",
+ "asOf": "2026-12-01T09:15-05:00",
+ "asOfLabel": "Tue Dec 1, 2026, 9:15 a.m. ET",
  "congress": "119th Congress, 2nd Session",
  "weeks": {
   "2026-11-30": {
@@ -38,7 +38,8 @@
      "steps": {
       "Introduced": "2025-03-25",
       "Committee": "2025-03-25",
-      "Reported": "2026-09-28"
+      "Reported": "2026-09-28",
+      "Floor vote (first chamber)": "2026-11-30"
      },
      "note": "Education and Workforce Committee vote: 33-0 (2026-06-25).",
      "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2332.xml",
@@ -80,7 +81,8 @@
       "Introduced": "2025-12-02",
       "Committee": "2025-12-02",
       "Reported": "2026-08-06",
-      "Floor vote (first chamber)": "2026-11-16"
+      "Floor vote (first chamber)": "2026-11-16",
+      "Second chamber": "2026-11-30"
      },
      "warn": "The GovInfo record does not show Senate passage. The House schedule lists this Senate bill. Senate action is not verified.",
      "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3296.xml",
@@ -125,9 +127,9 @@
       "Committee": "2025-07-23",
       "Reported": "2026-02-25",
       "Floor vote (first chamber)": "2026-03-24",
-      "Second chamber": "2026-11-19"
+      "Second chamber": "2026-11-19",
+      "Conference / ping-pong": "2026-11-30"
      },
-     "current": "Conference / ping-pong",
      "note": "House passed by voice vote (2026-03-24). Senate passed with an amendment by unanimous consent (2026-11-19). The House now votes on the Senate changes.",
      "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4624.xml",
      "text": "https://www.congress.gov/bill/119th-congress/house-bill/4624/text"
@@ -167,9 +169,9 @@
       "Introduced": "2025-03-10",
       "Committee": "2025-03-10",
       "Reported": "2026-01-28",
-      "Floor vote (first chamber)": "2026-03-23"
+      "Floor vote (first chamber)": "2026-03-23",
+      "Second chamber": "2026-11-30"
      },
-     "current": "Second chamber",
      "note": "Senate passed with an amendment by unanimous consent (2026-03-23).",
      "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s921.xml",
      "text": "https://www.congress.gov/bill/119th-congress/senate-bill/921/text"
@@ -204,9 +206,9 @@
       "Introduced": "2025-03-26",
       "Committee": "2025-03-26",
       "Reported": "2026-01-28",
-      "Floor vote (first chamber)": "2026-06-08"
+      "Floor vote (first chamber)": "2026-06-08",
+      "Second chamber": "2026-11-30"
      },
-     "current": "Second chamber",
      "note": "Senate passed with an amendment by unanimous consent (2026-06-08).",
      "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1157.xml",
      "text": "https://www.congress.gov/bill/119th-congress/senate-bill/1157/text"
@@ -241,9 +243,9 @@
       "Introduced": "2025-02-10",
       "Committee": "2025-02-10",
       "Reported": "2026-07-28",
-      "Floor vote (first chamber)": "2026-08-04"
+      "Floor vote (first chamber)": "2026-08-04",
+      "Second chamber": "2026-11-30"
      },
-     "current": "Second chamber",
      "note": "Senate passed with an amendment by unanimous consent (2026-08-04).",
      "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s494.xml",
      "text": "https://www.congress.gov/bill/119th-congress/senate-bill/494/text"
@@ -283,7 +285,8 @@
      "steps": {
       "Introduced": "2025-02-27",
       "Committee": "2025-02-27",
-      "Reported": "2025-11-18"
+      "Reported": "2025-11-18",
+      "Floor vote (first chamber)": "2026-11-30"
      },
      "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1669.xml",
      "text": "https://www.congress.gov/bill/119th-congress/house-bill/1669/text"
@@ -354,9 +357,9 @@
       "Introduced": "2026-04-27",
       "Committee": "2026-04-27",
       "Reported": "2026-05-19",
-      "Floor vote (first chamber)": "2026-06-10"
+      "Floor vote (first chamber)": "2026-06-10",
+      "Second chamber": "2026-11-30"
      },
-     "current": "Second chamber",
      "note": "Senate passed with an amendment by voice vote (2026-06-10).",
      "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4394.xml",
      "text": "https://www.congress.gov/bill/119th-congress/senate-bill/4394/text",
@@ -395,7 +398,8 @@
      "steps": {
       "Introduced": "2025-04-30",
       "Committee": "2025-04-30",
-      "Reported": "2026-11-05"
+      "Reported": "2026-11-05",
+      "Floor vote (first chamber)": "2026-11-30"
      },
      "note": "Judiciary Committee ordered reported, 23-0 (2026-07-15). Formal report filing not shown.",
      "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3100.xml",

@@ -17,7 +17,7 @@ Newest first.
 
 | Version | Date (ET) | Commit | Change | Checks | Last-known good before this change | Status |
 |---|---|---|---|---|---|---|
-| v1.3.0 | 2026-11-30 | (this commit) | Version log (`VERSIONS.md`), rollback workflow, change rules (`CLAUDE.md`) | Tests pass; rollback dry run to v1.2.0 passed | v1.2.0 | **Good (current)** |
+| v1.3.0 | 2026-11-30 23:05 | `f6407e7` | Version log (`VERSIONS.md`), rollback workflow (by version number or commit ID), change rules (`CLAUDE.md`). Site unchanged. | Tests pass; rollback dry run to v1.2.0 passed (run 46572339782); unknown version refused (run 46572369311) | v1.2.0 | **Good (current)** |
 | v1.2.0 | 2026-11-30 22:43 | `932b0cd` | Installable, shareable app: manifest, icons, offline mode, Share button, link preview, `SITE_URL` variable | Tests pass; deploy run 46570609142 passed; offline, share, and 360 px layout checked in a browser. Not checked on a real phone. | v1.1.0 | Good |
 | v1.1.0 | 2026-11-30 22:36 | `1f7c666` | House vote times shown in the same style as Senate times | Tests pass; live run 46569793341 passed | v1.0.0 | Good |
 | v1.0.0 | 2026-11-30 22:35 | `fe0b1d9` | First fully working pipeline: House and Senate roll calls, member lists, Pages deploy | Tests pass; live run 46569650167 loaded 3 votes, all matched official totals | none | Good |

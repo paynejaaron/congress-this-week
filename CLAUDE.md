@@ -2,7 +2,7 @@
 
 ## Version log (required for every app change)
 
-App changes are changes to `site/`, `scripts/`, `tests/`, `.github/`, `README.md`, or `VERSIONS.md`. Data refreshes by `congress-this-week-bot` are not app changes.
+App changes are changes to `site/`, `scripts/`, `tests/`, `.github/`, `README.md`, or `VERSIONS.md`. Data refreshes by `congress-this-week-bot` are not app changes. A commit that only fills in `VERSIONS.md` entries is bookkeeping, not a new version.
 
 Before the change:
 1. Read `VERSIONS.md` and note the current last-known good version.

@@ -1,6 +1,6 @@
 {
- "asOf": "2026-11-30T22:36-05:00",
- "asOfLabel": "Mon Nov 30, 2026, 10:36 p.m. ET",
+ "asOf": "2026-11-30T22:37-05:00",
+ "asOfLabel": "Mon Nov 30, 2026, 10:37 p.m. ET",
  "congress": "119th Congress, 2nd Session",
  "weeks": {
   "2026-11-30": {
@@ -1123,7 +1123,7 @@
    "ch": "House",
    "num": "Roll Call 329",
    "date": "2026-11-30",
-   "time": "7:11 PM",
+   "time": "7:11 p.m.",
    "q": "On Motion to Suspend the Rules and Pass, as Amended: H R 3100",
    "type": "Suspension",
    "threshold": "Two-thirds (2/3)",
@@ -1142,7 +1142,7 @@
    "ch": "House",
    "num": "Roll Call 328",
    "date": "2026-11-30",
-   "time": "7:01 PM",
+   "time": "7:01 p.m.",
    "q": "On Motion to Suspend the Rules and Pass: S 4394",
    "type": "Suspension",
    "threshold": "Two-thirds (2/3)",

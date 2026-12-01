@@ -62,14 +62,14 @@ def get(url: str, retries: int = 2) -> bytes | None:
     for attempt in range(retries + 1):
         try:
             req = urllib.request.Request(url, headers=UA)
-            with urllib.request.urlopen(req, timeout=30) as r:
+            with urllib.request.urlopen(req, timeout=60) as r:
                 return r.read()
         except urllib.error.HTTPError as e:
             if e.code == 404:
                 return None
             if attempt == retries:
                 raise
-        except urllib.error.URLError:
+        except (urllib.error.URLError, TimeoutError, ConnectionError):
             if attempt == retries:
                 raise
         time.sleep(2 * (attempt + 1))
@@ -287,24 +287,38 @@ def house_roster() -> list[list[str]] | None:
 
 
 def house_latest_roll(year: int, last_known: int | None) -> int | None:
-    """Find the newest roll number: from the Clerk index, then probe forward."""
-    n = last_known
-    idx = get(f"https://clerk.house.gov/evs/{year}/index.asp")
-    if idx:
-        txt = idx.decode("utf-8", "ignore")
-        pages = [int(x) for x in re.findall(r"ROLL_(\d+)\.asp", txt, re.I)]
-        nums = [int(x) for x in re.findall(r"rollnumber=(\d+)", txt, re.I)]
-        if pages:
-            page = get(f"https://clerk.house.gov/evs/{year}/ROLL_{max(pages):03d}.asp")
-            if page:
-                nums += [int(x) for x in re.findall(r"rollnumber=(\d+)", page.decode("utf-8", "ignore"), re.I)]
-        if nums:
-            n = max(nums + [n or 0])
-    if n is None:
+    """Find the newest House roll number for the year.
+    Roll numbers run 1, 2, 3 ... with no gaps, so a search on rollNNN.xml finds the last one.
+    The Clerk index page gives a starting hint when it can be read."""
+    exists = lambda n: n >= 1 and get(f"https://clerk.house.gov/evs/{year}/roll{n:03d}.xml") is not None
+    hint = last_known or 0
+    try:
+        idx = get(f"https://clerk.house.gov/evs/{year}/index.asp")
+        if idx:
+            txt = idx.decode("utf-8", "ignore")
+            nums = [int(x) for x in re.findall(r"(?:rollnumber=|roll|thru\s*)(\d{1,4})", txt, re.I)]
+            if nums:
+                hint = max(hint, max(nums))
+    except Exception as e:  # noqa: BLE001
+        log(f"Clerk index not read: {e}")
+    if hint and exists(hint):
+        lo = hint
+    elif exists(1):
+        lo = 1
+    else:
         return None
-    while get(f"https://clerk.house.gov/evs/{year}/roll{n + 1:03d}.xml"):
-        n += 1
-    return n
+    step = 1  # gallop forward, then bisect
+    hi = lo + step
+    while exists(hi):
+        lo, step = hi, step * 2
+        hi = lo + step
+    while hi - lo > 1:
+        mid = (lo + hi) // 2
+        if exists(mid):
+            lo = mid
+        else:
+            hi = mid
+    return lo
 
 
 HOUSE_CODE = {"Yea": "Y", "Aye": "Y", "Nay": "N", "No": "N", "Present": "P", "Not Voting": "NV"}

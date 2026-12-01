@@ -88,6 +88,21 @@ class Parsers(unittest.TestCase):
         self.assertEqual(s, {"Introduced": "2026-03-02", "Committee": "2026-03-02", "Reported": "2026-06-10",
                              "Floor vote (first chamber)": "2026-12-07"})
 
+    def test_latest_roll_search(self):
+        last = 314
+        def g(url, retries=2):
+            if url.endswith("index.asp"):
+                return b"Roll Calls 300 Thru 310 Roll Calls 200 Thru 299"
+            m = __import__("re").search(r"roll(\d+)\.xml", url)
+            return b"x" if m and 1 <= int(m.group(1)) <= last else None
+        U.get = g
+        self.assertEqual(U.house_latest_roll(2026, None), 314)
+        self.assertEqual(U.house_latest_roll(2026, 120), 314)
+        U.get = lambda url, retries=2: None if url.endswith("index.asp") else g(url)
+        self.assertEqual(U.house_latest_roll(2026, None), 314)
+        last = 0
+        self.assertIsNone(U.house_latest_roll(2027, None))
+
     def test_classify(self):
         self.assertEqual(U.classify("On the Cloture Motion"), "Cloture")
         self.assertEqual(U.classify("On Motion to Recommit"), "Motion to recommit")

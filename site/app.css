@@ -226,3 +226,16 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px;padding
  .srch{order:9;flex:1 1 100%;max-width:none;margin:0}
  .srch kbd{display:none}
 }
+/* header name never truncates on desktop: search shrinks instead */
+.tbtitle{flex:0 0 auto;max-width:none}
+.srch{min-width:0;flex:1 1 200px}
+/* small screens: row 1 = menu, name, share, refresh; row 2 = back, forward, search */
+@media(max-width:760px){
+ .toolbar{display:grid;grid-template-columns:40px 40px minmax(0,1fr) auto auto auto;align-items:center;column-gap:4px;row-gap:6px;padding:8px max(2vw,10px)}
+ #tbMenu{grid-area:1/1}.tbtitle{grid-area:1/2/2/4;font-size:17px;padding:0 4px}
+ #tbInstall{grid-area:1/4}#tbShare{grid-area:1/5}#tbRefresh{grid-area:1/6}
+ #tbBack{grid-area:2/1}#tbFwd{grid-area:2/2}.srch{grid-area:2/3/3/7;max-width:none;margin:0}
+ #tbHome{display:none}
+}
+@media(max-width:380px){.tbtitle{font-size:15px}.toolbar{column-gap:2px}}
+@media(max-width:340px){.tbtitle{font-size:15px;white-space:normal;line-height:1.1;overflow:visible}.toolbar .tb{width:36px}}

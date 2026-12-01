@@ -201,7 +201,7 @@ function sideHTML(h,nav){
   <div class="sidefoot">Data as of ${esc(D.asOfLabel)}</div>`;
 }
 const TITLES={week:'This week',votes:'Votes',glossary:'Glossary',sources:'Sources',about:'About'};
-const hist={stack:[],pos:-1};
+const hist={stack:[],pos:-1};let curTitle='This week';
 function track(){const h=location.hash||'#week';if(hist.stack[hist.pos-1]===h)hist.pos--;else if(hist.stack[hist.pos+1]===h)hist.pos++;else if(hist.stack[hist.pos]!==h){hist.stack=hist.stack.slice(0,hist.pos+1);hist.stack.push(h);hist.pos++}
   $('tbBack').disabled=hist.pos<=0;$('tbFwd').disabled=hist.pos>=hist.stack.length-1}
 
@@ -216,7 +216,7 @@ function render(keepFocus){
   view.innerHTML=html;
   const list=$('sideList'),sc=list?list.scrollTop:0;
   $('sidenav').innerHTML=sideHTML(h,nav);$('sideList').scrollTop=sc;
-  $('tbTitle').textContent=title;document.title=`${title} · Congress This Week`;
+  $('tbTitle').textContent='Congress This Week';curTitle=title;document.title=nav==='week'&&!h.startsWith('item-')?'Congress This Week':`${title} · Congress This Week`;
   $('stamp2').textContent='Data as of '+D.asOfLabel+'.';
   wire(h);
   if(!keepFocus){closeNav();if(location.hash&&location.hash!=='#week'){view.focus({preventScroll:true});scrollTo(0,0)}}
@@ -275,7 +275,7 @@ $('tbRefresh').addEventListener('click',refresh);
 
 /* ---------- sharing and install ---------- */
 async function share(){
-  const url=location.href,title=document.title,text=$('tbTitle').textContent==='This week'?'What Congress is voting on this week, in plain English.':`${$('tbTitle').textContent}: plain-English explainer`;
+  const url=location.href,title=document.title,text=curTitle==='This week'?'What Congress is voting on this week, in plain English.':`${curTitle}: plain-English explainer`;
   if(navigator.share){try{await navigator.share({title,text,url});return}catch(e){if(e&&e.name==='AbortError')return}}
   try{await navigator.clipboard.writeText(url);toast('Link copied. Paste it anywhere to share this page.')}
   catch(e){toast('Copy this link to share: '+url)}

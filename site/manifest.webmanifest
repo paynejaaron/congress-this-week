@@ -1,6 +1,6 @@
 {
   "name": "Congress This Week",
-  "short_name": "Congress",
+  "short_name": "Congress This Week",
   "description": "What the U.S. House and Senate vote on this week, in plain English. Neutral and linked to official sources.",
   "start_url": "./#week",
   "scope": "./",

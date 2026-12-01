@@ -53,6 +53,8 @@ jobs:
           git push
 
       - name: Build site
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}  # optional repository variable; set it if the site address changes
         run: python scripts/build.py
 
       - uses: actions/configure-pages@v5

@@ -199,3 +199,4 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px;padding
 @media(max-width:520px){.refresh span{display:none}.refresh{padding:0 12px}.tbtitle{font-size:15px}}
 .days button .today{align-self:flex-start}
 .sidenav .brand span{display:inline}
+@media(max-width:420px){#tbHome{display:none}}

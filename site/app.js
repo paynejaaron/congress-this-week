@@ -269,6 +269,21 @@ $('tbBack').addEventListener('click',()=>history.back());
 $('tbFwd').addEventListener('click',()=>history.forward());
 $('tbHome').addEventListener('click',()=>{ui.day=null;ui.ch='All';ui.q='';if((location.hash||'#week')==='#week')render();else location.hash='#week'});
 $('tbRefresh').addEventListener('click',refresh);
+
+/* ---------- sharing and install ---------- */
+async function share(){
+  const url=location.href,title=document.title,text=$('tbTitle').textContent==='This week'?'What Congress is voting on this week, in plain English.':`${$('tbTitle').textContent}: plain-English explainer`;
+  if(navigator.share){try{await navigator.share({title,text,url});return}catch(e){if(e&&e.name==='AbortError')return}}
+  try{await navigator.clipboard.writeText(url);toast('Link copied. Paste it anywhere to share this page.')}
+  catch(e){toast('Copy this link to share: '+url)}
+}
+$('tbShare').addEventListener('click',share);
+let installEvt=null;
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installEvt=e;$('tbInstall').hidden=false});
+$('tbInstall').addEventListener('click',async()=>{if(!installEvt)return;installEvt.prompt();const r=await installEvt.userChoice;installEvt=null;$('tbInstall').hidden=true;if(r.outcome==='accepted')toast('Installed. Open Congress This Week from your apps.')});
+window.addEventListener('appinstalled',()=>{$('tbInstall').hidden=true});
+if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost'))navigator.serviceWorker.register('sw.js').catch(()=>{});
+window.addEventListener('offline',()=>toast('You are offline. Showing the last data loaded.'));
 window.addEventListener('hashchange',()=>{track();render()});
 track();render();
 }

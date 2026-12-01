@@ -294,21 +294,18 @@ def house_latest_roll(year: int, last_known: int | None) -> int | None:
         # The Clerk site can answer a missing roll with an HTML page, not a 404.
         raw = get(f"https://clerk.house.gov/evs/{year}/roll{n:03d}.xml") if n >= 1 else None
         return bool(raw) and b"<rollcall-vote" in raw[:2000]
-    hint = last_known or 0
+    hints = [last_known or 0]
     try:
         idx = get(f"https://clerk.house.gov/evs/{year}/index.asp")
         if idx:
             txt = idx.decode("utf-8", "ignore")
             nums = [int(x) for x in re.findall(r"(?:rollnumber=|roll|thru\s*)(\d{1,4})", txt, re.I)]
             if nums:
-                hint = max(hint, max(nums))
+                hints.append(max(nums))
     except Exception as e:  # noqa: BLE001
         log(f"Clerk index not read: {e}")
-    if hint and exists(hint):
-        lo = hint
-    elif exists(1):
-        lo = 1
-    else:
+    lo = next((h for h in sorted(set(hints), reverse=True) + [1] if h and exists(h)), None)
+    if lo is None:
         return None
     step = 1  # gallop forward, then bisect
     hi = lo + step

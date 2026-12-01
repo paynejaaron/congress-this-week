@@ -1,6 +1,6 @@
 {
- "asOf": "2026-11-30T06:45:00-05:00",
- "asOfLabel": "Mon Nov 30, 2026, 6:45 a.m. ET",
+ "asOf": "2026-11-30T22:31-05:00",
+ "asOfLabel": "Mon Nov 30, 2026, 10:31 p.m. ET",
  "congress": "119th Congress, 2nd Session",
  "weeks": {
   "2026-11-30": {
@@ -79,7 +79,8 @@
      "steps": {
       "Introduced": "2025-12-02",
       "Committee": "2025-12-02",
-      "Reported": "2026-08-06"
+      "Reported": "2026-08-06",
+      "Floor vote (first chamber)": "2026-11-16"
      },
      "warn": "The GovInfo record does not show Senate passage. The House schedule lists this Senate bill. Senate action is not verified.",
      "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3296.xml",
@@ -318,9 +319,9 @@
       "Introduced": "2025-02-24",
       "Committee": "2025-02-24",
       "Reported": "2025-06-12",
-      "Floor vote (first chamber)": "2025-06-23"
+      "Floor vote (first chamber)": "2025-06-23",
+      "Second chamber": "2026-11-19"
      },
-     "current": "Second chamber",
      "warn": "The House schedule lists a Senate amendment. The GovInfo record shows no Senate passage. Senate action is not verified. The summary describes the House-passed version.",
      "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1520.xml",
      "text": "https://www.congress.gov/bill/119th-congress/house-bill/1520/text"
@@ -388,7 +389,8 @@
      ],
      "steps": {
       "Introduced": "2025-04-30",
-      "Committee": "2025-04-30"
+      "Committee": "2025-04-30",
+      "Reported": "2026-11-05"
      },
      "note": "Judiciary Committee ordered reported, 23-0 (2026-07-15). Formal report filing not shown.",
      "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3100.xml",
@@ -548,8 +550,11 @@
       "R",
       "PA-16"
      ],
-     "co": null,
-     "coNote": "Not verified. The record lists 73 original cosponsors (49 D, 24 R) plus later cosponsors.",
+     "co": {
+      "D": 173,
+      "R": 139,
+      "I": 0
+     },
      "cbo": [],
      "what": [
       "Medicare Advantage plans often require prior authorization. That means the plan must approve some care before it pays.",
@@ -613,8 +618,11 @@
       "D",
       "CA-32"
      ],
-     "co": null,
-     "coNote": "Not verified. The source record was cut off.",
+     "co": {
+      "D": 152,
+      "R": 161,
+      "I": 0
+     },
      "cbo": [],
      "what": [
       "The U.S. Mint would make special commemorative coins for the Olympic and Paralympic Games.",
@@ -641,8 +649,11 @@
       "R",
       "AL-6"
      ],
-     "co": null,
-     "coNote": "Not verified. The source record was cut off.",
+     "co": {
+      "D": 98,
+      "R": 191,
+      "I": 1
+     },
      "cbo": [],
      "what": [
       "Congress would award a Congressional Gold Medal to the 761st Tank Battalion.",
@@ -907,11 +918,15 @@
      "steps": {
       "Cloture": "2026-11-20"
      },
-     "tally": "Cloture: 55-31 (Roll Call 275)",
+     "tally": "59-36, Senate Roll Call 280",
      "prior": [
       "s1192-275"
      ],
-     "src": "https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm"
+     "src": "https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm",
+     "votes": [
+      "s1192-280"
+     ],
+     "result": "Confirmed"
     },
     {
      "id": "pn1272-3",
@@ -992,8 +1007,46 @@
      },
      "tally": "Cloture: 45-33 (Roll Call 279)",
      "src": "https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm"
+    },
+    {
+     "id": "hr185",
+     "ch": "House",
+     "num": "H.R. 185",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Epstein Files Transparency Act II, as amended",
+     "plain": "Epstein Files Transparency Act II, as amended",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Responsible Legislating Act This bill establishes or modifies various federal programs and requirements, including those related to retirement accounts, penalties for certain sex offenses, foreign investment and ownership, and appropriations.",
+      "The bill makes changes to retirement account contributions and distributions, including increasing the maximum amount that may be contributed to a Roth Individual Retirement Account (IRA) to include certain contributions to a Savings Incentive Match Plan for Employees (SIMPLE IRA) or Simplified Employee Pension (SEP) plan, subject to limitations.",
+      "The bill establishes an enhanced penalty—an additional prison term of up to five years—for certain interstate human trafficking offenses or coercion of sexual activity that occurs in a school zone or related area.",
+      "The Department of Commerce must report on efforts to increase foreign direct investment in semiconductor-related manufacturing and production.",
+      "The Federal Maritime Commission must evaluate the effect of foreign ownership of marine terminals at the 15 largest U.S. container ports on U.S. economic security."
+     ],
+     "steps": {
+      "Introduced": "2025-01-03",
+      "Committee": "2025-01-03"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/185/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr185.xml",
+     "sp": [
+      "James McGovern",
+      "D",
+      "MA-2"
+     ],
+     "co": {
+      "D": 0,
+      "R": 0,
+      "I": 0
+     },
+     "official": "Responsible Legislating Act",
+     "whatFromCRS": true
     }
-   ]
+   ],
+   "scheduleSrc": "https://docs.house.gov/billsthisweek/20261130/20261130.xml"
   }
  },
  "votes": {
@@ -1034,6 +1087,27 @@
    "item": "pn1272-13",
    "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00275.xml",
    "legis": "PN1272-13"
+  },
+  "s1192-280": {
+   "ch": "Senate",
+   "num": "Roll Call 280",
+   "date": "2026-11-30",
+   "time": "5:31 p.m.",
+   "q": "Confirmation: Kyle Frederick Reardon, of Alaska, to be U.S. District Judge for the District of Alaska",
+   "type": "Confirmation",
+   "threshold": "Simple majority (1/2)",
+   "result": "Nomination Confirmed",
+   "tally": [
+    59,
+    36,
+    0,
+    5
+   ],
+   "legis": "PN1272-13",
+   "docType": "PN",
+   "docTitle": "Kyle Frederick Reardon, of Alaska, to be United States District Judge for the District of Alaska",
+   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00280.xml",
+   "item": "pn1272-13"
   }
  },
  "reasons": {
@@ -1084,11 +1158,6 @@
     "Alsobrooks",
     "D",
     "MD"
-   ],
-   [
-    "Armstrong",
-    "R",
-    "OK"
    ],
    [
     "Baldwin",
@@ -1274,6 +1343,11 @@
     "Heinrich",
     "D",
     "NM"
+   ],
+   [
+    "Hern",
+    "R",
+    "OK"
    ],
    [
     "Hickenlooper",
@@ -1580,6 +1654,3086 @@
     "R",
     "IN"
    ]
+  ],
+  "house": [
+   [
+    "Nicholas J. Begich III",
+    "R",
+    "AK",
+    "0",
+    "B001323"
+   ],
+   [
+    "Barry Moore",
+    "R",
+    "AL",
+    "1",
+    "M001212"
+   ],
+   [
+    "Shomari Figures",
+    "D",
+    "AL",
+    "2",
+    "F000481"
+   ],
+   [
+    "Mike Rogers",
+    "R",
+    "AL",
+    "3",
+    "R000575"
+   ],
+   [
+    "Robert B. Aderholt",
+    "R",
+    "AL",
+    "4",
+    "A000055"
+   ],
+   [
+    "Dale W. Strong",
+    "R",
+    "AL",
+    "5",
+    "S001220"
+   ],
+   [
+    "Gary J. Palmer",
+    "R",
+    "AL",
+    "6",
+    "P000609"
+   ],
+   [
+    "Terri A. Sewell",
+    "D",
+    "AL",
+    "7",
+    "S001185"
+   ],
+   [
+    "Eric A. \"Rick\" Crawford",
+    "R",
+    "AR",
+    "1",
+    "C001087"
+   ],
+   [
+    "J. French Hill",
+    "R",
+    "AR",
+    "2",
+    "H001072"
+   ],
+   [
+    "Steve Womack",
+    "R",
+    "AR",
+    "3",
+    "W000809"
+   ],
+   [
+    "Bruce Westerman",
+    "R",
+    "AR",
+    "4",
+    "W000821"
+   ],
+   [
+    "Aumua Amata Coleman Radewagen",
+    "R",
+    "AQ",
+    "0",
+    "R000600"
+   ],
+   [
+    "David Schweikert",
+    "R",
+    "AZ",
+    "1",
+    "S001183"
+   ],
+   [
+    "Elijah Crane",
+    "R",
+    "AZ",
+    "2",
+    "C001132"
+   ],
+   [
+    "Yassamin Ansari",
+    "D",
+    "AZ",
+    "3",
+    "A000381"
+   ],
+   [
+    "Greg Stanton",
+    "D",
+    "AZ",
+    "4",
+    "S001211"
+   ],
+   [
+    "Andy Biggs",
+    "R",
+    "AZ",
+    "5",
+    "B001302"
+   ],
+   [
+    "Juan Ciscomani",
+    "R",
+    "AZ",
+    "6",
+    "C001133"
+   ],
+   [
+    "Adelita S. Grijalva",
+    "D",
+    "AZ",
+    "7",
+    "G000606"
+   ],
+   [
+    "Abraham J. Hamadeh",
+    "R",
+    "AZ",
+    "8",
+    "H001098"
+   ],
+   [
+    "Paul A. Gosar",
+    "R",
+    "AZ",
+    "9",
+    "G000565"
+   ],
+   [
+    "James Gallagher",
+    "R",
+    "CA",
+    "1",
+    "G000607"
+   ],
+   [
+    "Jared Huffman",
+    "D",
+    "CA",
+    "2",
+    "H001068"
+   ],
+   [
+    "Kevin Kiley",
+    "I",
+    "CA",
+    "3",
+    "K000401"
+   ],
+   [
+    "Mike Thompson",
+    "D",
+    "CA",
+    "4",
+    "T000460"
+   ],
+   [
+    "Tom McClintock",
+    "R",
+    "CA",
+    "5",
+    "M001177"
+   ],
+   [
+    "Ami Bera",
+    "D",
+    "CA",
+    "6",
+    "B001287"
+   ],
+   [
+    "Doris O. Matsui",
+    "D",
+    "CA",
+    "7",
+    "M001163"
+   ],
+   [
+    "John Garamendi",
+    "D",
+    "CA",
+    "8",
+    "G000559"
+   ],
+   [
+    "Josh Harder",
+    "D",
+    "CA",
+    "9",
+    "H001090"
+   ],
+   [
+    "Mark DeSaulnier",
+    "D",
+    "CA",
+    "10",
+    "D000623"
+   ],
+   [
+    "Nancy Pelosi",
+    "D",
+    "CA",
+    "11",
+    "P000197"
+   ],
+   [
+    "Lateefah Simon",
+    "D",
+    "CA",
+    "12",
+    "S001231"
+   ],
+   [
+    "Adam Gray",
+    "D",
+    "CA",
+    "13",
+    "G000605"
+   ],
+   [
+    "Aisha Wahab",
+    "D",
+    "CA",
+    "14",
+    "W000832"
+   ],
+   [
+    "Kevin Mullin",
+    "D",
+    "CA",
+    "15",
+    "M001225"
+   ],
+   [
+    "Sam T. Liccardo",
+    "D",
+    "CA",
+    "16",
+    "L000607"
+   ],
+   [
+    "Ro Khanna",
+    "D",
+    "CA",
+    "17",
+    "K000389"
+   ],
+   [
+    "Zoe Lofgren",
+    "D",
+    "CA",
+    "18",
+    "L000397"
+   ],
+   [
+    "Jimmy Panetta",
+    "D",
+    "CA",
+    "19",
+    "P000613"
+   ],
+   [
+    "Vince Fong",
+    "R",
+    "CA",
+    "20",
+    "F000480"
+   ],
+   [
+    "Jim Costa",
+    "D",
+    "CA",
+    "21",
+    "C001059"
+   ],
+   [
+    "David G. Valadao",
+    "R",
+    "CA",
+    "22",
+    "V000129"
+   ],
+   [
+    "Jay Obernolte",
+    "R",
+    "CA",
+    "23",
+    "O000019"
+   ],
+   [
+    "Salud O. Carbajal",
+    "D",
+    "CA",
+    "24",
+    "C001112"
+   ],
+   [
+    "Raul Ruiz",
+    "D",
+    "CA",
+    "25",
+    "R000599"
+   ],
+   [
+    "Julia Brownley",
+    "D",
+    "CA",
+    "26",
+    "B001285"
+   ],
+   [
+    "George Whitesides",
+    "D",
+    "CA",
+    "27",
+    "W000830"
+   ],
+   [
+    "Judy Chu",
+    "D",
+    "CA",
+    "28",
+    "C001080"
+   ],
+   [
+    "Luz M. Rivas",
+    "D",
+    "CA",
+    "29",
+    "R000620"
+   ],
+   [
+    "Laura Friedman",
+    "D",
+    "CA",
+    "30",
+    "F000483"
+   ],
+   [
+    "Gilbert Ray Cisneros, Jr.",
+    "D",
+    "CA",
+    "31",
+    "C001123"
+   ],
+   [
+    "Brad Sherman",
+    "D",
+    "CA",
+    "32",
+    "S000344"
+   ],
+   [
+    "Pete Aguilar",
+    "D",
+    "CA",
+    "33",
+    "A000371"
+   ],
+   [
+    "Jimmy Gomez",
+    "D",
+    "CA",
+    "34",
+    "G000585"
+   ],
+   [
+    "Norma J. Torres",
+    "D",
+    "CA",
+    "35",
+    "T000474"
+   ],
+   [
+    "Ted Lieu",
+    "D",
+    "CA",
+    "36",
+    "L000582"
+   ],
+   [
+    "Sydney Kamlager-Dove",
+    "D",
+    "CA",
+    "37",
+    "K000400"
+   ],
+   [
+    "Linda T. Sánchez",
+    "D",
+    "CA",
+    "38",
+    "S001156"
+   ],
+   [
+    "Mark Takano",
+    "D",
+    "CA",
+    "39",
+    "T000472"
+   ],
+   [
+    "Young Kim",
+    "R",
+    "CA",
+    "40",
+    "K000397"
+   ],
+   [
+    "Ken Calvert",
+    "R",
+    "CA",
+    "41",
+    "C000059"
+   ],
+   [
+    "Robert Garcia",
+    "D",
+    "CA",
+    "42",
+    "G000598"
+   ],
+   [
+    "Maxine Waters",
+    "D",
+    "CA",
+    "43",
+    "W000187"
+   ],
+   [
+    "Nanette Diaz Barragán",
+    "D",
+    "CA",
+    "44",
+    "B001300"
+   ],
+   [
+    "Derek Tran",
+    "D",
+    "CA",
+    "45",
+    "T000491"
+   ],
+   [
+    "J. Luis Correa",
+    "D",
+    "CA",
+    "46",
+    "C001110"
+   ],
+   [
+    "Dave Min",
+    "D",
+    "CA",
+    "47",
+    "M001241"
+   ],
+   [
+    "Darrell Issa",
+    "R",
+    "CA",
+    "48",
+    "I000056"
+   ],
+   [
+    "Mike Levin",
+    "D",
+    "CA",
+    "49",
+    "L000593"
+   ],
+   [
+    "Scott H. Peters",
+    "D",
+    "CA",
+    "50",
+    "P000608"
+   ],
+   [
+    "Sara Jacobs",
+    "D",
+    "CA",
+    "51",
+    "J000305"
+   ],
+   [
+    "Juan Vargas",
+    "D",
+    "CA",
+    "52",
+    "V000130"
+   ],
+   [
+    "Diana DeGette",
+    "D",
+    "CO",
+    "1",
+    "D000197"
+   ],
+   [
+    "Joe Neguse",
+    "D",
+    "CO",
+    "2",
+    "N000191"
+   ],
+   [
+    "Jeff Hurd",
+    "R",
+    "CO",
+    "3",
+    "H001100"
+   ],
+   [
+    "Lauren Boebert",
+    "R",
+    "CO",
+    "4",
+    "B000825"
+   ],
+   [
+    "Jeff Crank",
+    "R",
+    "CO",
+    "5",
+    "C001137"
+   ],
+   [
+    "Jason Crow",
+    "D",
+    "CO",
+    "6",
+    "C001121"
+   ],
+   [
+    "Brittany Pettersen",
+    "D",
+    "CO",
+    "7",
+    "P000620"
+   ],
+   [
+    "Gabe Evans",
+    "R",
+    "CO",
+    "8",
+    "E000300"
+   ],
+   [
+    "John B. Larson",
+    "D",
+    "CT",
+    "1",
+    "L000557"
+   ],
+   [
+    "Joe Courtney",
+    "D",
+    "CT",
+    "2",
+    "C001069"
+   ],
+   [
+    "Rosa L. DeLauro",
+    "D",
+    "CT",
+    "3",
+    "D000216"
+   ],
+   [
+    "James A. Himes",
+    "D",
+    "CT",
+    "4",
+    "H001047"
+   ],
+   [
+    "Jahana Hayes",
+    "D",
+    "CT",
+    "5",
+    "H001081"
+   ],
+   [
+    "Eleanor Holmes Norton",
+    "D",
+    "DC",
+    "0",
+    "N000147"
+   ],
+   [
+    "Sarah McBride",
+    "D",
+    "DE",
+    "0",
+    "M001238"
+   ],
+   [
+    "Jimmy Patronis",
+    "R",
+    "FL",
+    "1",
+    "P000622"
+   ],
+   [
+    "Neal P. Dunn",
+    "R",
+    "FL",
+    "2",
+    "D000628"
+   ],
+   [
+    "Kat Cammack",
+    "R",
+    "FL",
+    "3",
+    "C001039"
+   ],
+   [
+    "Aaron Bean",
+    "R",
+    "FL",
+    "4",
+    "B001314"
+   ],
+   [
+    "John H. Rutherford",
+    "R",
+    "FL",
+    "5",
+    "R000609"
+   ],
+   [
+    "Randy Fine",
+    "R",
+    "FL",
+    "6",
+    "F000484"
+   ],
+   [
+    "Cory Mills",
+    "R",
+    "FL",
+    "7",
+    "M001216"
+   ],
+   [
+    "Mike Haridopolos",
+    "R",
+    "FL",
+    "8",
+    "H001099"
+   ],
+   [
+    "Darren Soto",
+    "D",
+    "FL",
+    "9",
+    "S001200"
+   ],
+   [
+    "Maxwell Frost",
+    "D",
+    "FL",
+    "10",
+    "F000476"
+   ],
+   [
+    "Daniel Webster",
+    "R",
+    "FL",
+    "11",
+    "W000806"
+   ],
+   [
+    "Gus M. Bilirakis",
+    "R",
+    "FL",
+    "12",
+    "B001257"
+   ],
+   [
+    "Anna Paulina Luna",
+    "R",
+    "FL",
+    "13",
+    "L000596"
+   ],
+   [
+    "Kathy Castor",
+    "D",
+    "FL",
+    "14",
+    "C001066"
+   ],
+   [
+    "Laurel M. Lee",
+    "R",
+    "FL",
+    "15",
+    "L000597"
+   ],
+   [
+    "Vern Buchanan",
+    "R",
+    "FL",
+    "16",
+    "B001260"
+   ],
+   [
+    "W. Gregory Steube",
+    "R",
+    "FL",
+    "17",
+    "S001214"
+   ],
+   [
+    "Scott Franklin",
+    "R",
+    "FL",
+    "18",
+    "F000472"
+   ],
+   [
+    "Byron Donalds",
+    "R",
+    "FL",
+    "19",
+    "D000032"
+   ],
+   [
+    "Brian J. Mast",
+    "R",
+    "FL",
+    "21",
+    "M001199"
+   ],
+   [
+    "Lois Frankel",
+    "D",
+    "FL",
+    "22",
+    "F000462"
+   ],
+   [
+    "Jared Moskowitz",
+    "D",
+    "FL",
+    "23",
+    "M001217"
+   ],
+   [
+    "Frederica S. Wilson",
+    "D",
+    "FL",
+    "24",
+    "W000808"
+   ],
+   [
+    "Debbie Wasserman Schultz",
+    "D",
+    "FL",
+    "25",
+    "W000797"
+   ],
+   [
+    "Mario Diaz-Balart",
+    "R",
+    "FL",
+    "26",
+    "D000600"
+   ],
+   [
+    "Maria Elvira Salazar",
+    "R",
+    "FL",
+    "27",
+    "S000168"
+   ],
+   [
+    "Carlos A. Gimenez",
+    "R",
+    "FL",
+    "28",
+    "G000593"
+   ],
+   [
+    "Earl L. \"Buddy\" Carter",
+    "R",
+    "GA",
+    "1",
+    "C001103"
+   ],
+   [
+    "Sanford D. Bishop, Jr.",
+    "D",
+    "GA",
+    "2",
+    "B000490"
+   ],
+   [
+    "Brian Jack",
+    "R",
+    "GA",
+    "3",
+    "J000311"
+   ],
+   [
+    "Henry C. \"Hank\" Johnson, Jr.",
+    "D",
+    "GA",
+    "4",
+    "J000288"
+   ],
+   [
+    "Nikema Williams",
+    "D",
+    "GA",
+    "5",
+    "W000788"
+   ],
+   [
+    "Lucy McBath",
+    "D",
+    "GA",
+    "6",
+    "M001208"
+   ],
+   [
+    "Richard McCormick",
+    "R",
+    "GA",
+    "7",
+    "M001218"
+   ],
+   [
+    "Austin Scott",
+    "R",
+    "GA",
+    "8",
+    "S001189"
+   ],
+   [
+    "Andrew S. Clyde",
+    "R",
+    "GA",
+    "9",
+    "C001116"
+   ],
+   [
+    "Mike Collins",
+    "R",
+    "GA",
+    "10",
+    "C001129"
+   ],
+   [
+    "Barry Loudermilk",
+    "R",
+    "GA",
+    "11",
+    "L000583"
+   ],
+   [
+    "Rick W. Allen",
+    "R",
+    "GA",
+    "12",
+    "A000372"
+   ],
+   [
+    "Everton Blair Jr.",
+    "D",
+    "GA",
+    "13",
+    "B001328"
+   ],
+   [
+    "Clay Fuller",
+    "R",
+    "GA",
+    "14",
+    "F000485"
+   ],
+   [
+    "James C. Moylan",
+    "R",
+    "GU",
+    "0",
+    "M001219"
+   ],
+   [
+    "Ed Case",
+    "D",
+    "HI",
+    "1",
+    "C001055"
+   ],
+   [
+    "Jill N. Tokuda",
+    "D",
+    "HI",
+    "2",
+    "T000487"
+   ],
+   [
+    "Mariannette Miller-Meeks",
+    "R",
+    "IA",
+    "1",
+    "M001215"
+   ],
+   [
+    "Ashley Hinson",
+    "R",
+    "IA",
+    "2",
+    "H001091"
+   ],
+   [
+    "Zachary Nunn",
+    "R",
+    "IA",
+    "3",
+    "N000193"
+   ],
+   [
+    "Randy Feenstra",
+    "R",
+    "IA",
+    "4",
+    "F000446"
+   ],
+   [
+    "Russ Fulcher",
+    "R",
+    "ID",
+    "1",
+    "F000469"
+   ],
+   [
+    "Michael K. Simpson",
+    "R",
+    "ID",
+    "2",
+    "S001148"
+   ],
+   [
+    "Jonathan L. Jackson",
+    "D",
+    "IL",
+    "1",
+    "J000309"
+   ],
+   [
+    "Robin L. Kelly",
+    "D",
+    "IL",
+    "2",
+    "K000385"
+   ],
+   [
+    "Delia C. Ramirez",
+    "D",
+    "IL",
+    "3",
+    "R000617"
+   ],
+   [
+    "Jesús G. \"Chuy\" García",
+    "D",
+    "IL",
+    "4",
+    "G000586"
+   ],
+   [
+    "Mike Quigley",
+    "D",
+    "IL",
+    "5",
+    "Q000023"
+   ],
+   [
+    "Sean Casten",
+    "D",
+    "IL",
+    "6",
+    "C001117"
+   ],
+   [
+    "Danny K. Davis",
+    "D",
+    "IL",
+    "7",
+    "D000096"
+   ],
+   [
+    "Raja Krishnamoorthi",
+    "D",
+    "IL",
+    "8",
+    "K000391"
+   ],
+   [
+    "Janice D. Schakowsky",
+    "D",
+    "IL",
+    "9",
+    "S001145"
+   ],
+   [
+    "Bradley Scott Schneider",
+    "D",
+    "IL",
+    "10",
+    "S001190"
+   ],
+   [
+    "Bill Foster",
+    "D",
+    "IL",
+    "11",
+    "F000454"
+   ],
+   [
+    "Mike Bost",
+    "R",
+    "IL",
+    "12",
+    "B001295"
+   ],
+   [
+    "Nikki Budzinski",
+    "D",
+    "IL",
+    "13",
+    "B001315"
+   ],
+   [
+    "Lauren Underwood",
+    "D",
+    "IL",
+    "14",
+    "U000040"
+   ],
+   [
+    "Mary E. Miller",
+    "R",
+    "IL",
+    "15",
+    "M001211"
+   ],
+   [
+    "Darin LaHood",
+    "R",
+    "IL",
+    "16",
+    "L000585"
+   ],
+   [
+    "Eric Sorensen",
+    "D",
+    "IL",
+    "17",
+    "S001225"
+   ],
+   [
+    "Frank J. Mrvan",
+    "D",
+    "IN",
+    "1",
+    "M001214"
+   ],
+   [
+    "Rudy Yakym III",
+    "R",
+    "IN",
+    "2",
+    "Y000067"
+   ],
+   [
+    "Marlin A. Stutzman",
+    "R",
+    "IN",
+    "3",
+    "S001188"
+   ],
+   [
+    "James R. Baird",
+    "R",
+    "IN",
+    "4",
+    "B001307"
+   ],
+   [
+    "Victoria Spartz",
+    "R",
+    "IN",
+    "5",
+    "S000929"
+   ],
+   [
+    "Jefferson Shreve",
+    "R",
+    "IN",
+    "6",
+    "S001229"
+   ],
+   [
+    "André Carson",
+    "D",
+    "IN",
+    "7",
+    "C001072"
+   ],
+   [
+    "Mark B. Messmer",
+    "R",
+    "IN",
+    "8",
+    "M001233"
+   ],
+   [
+    "Erin Houchin",
+    "R",
+    "IN",
+    "9",
+    "H001093"
+   ],
+   [
+    "Tracey Mann",
+    "R",
+    "KS",
+    "1",
+    "M000871"
+   ],
+   [
+    "Derek Schmidt",
+    "R",
+    "KS",
+    "2",
+    "S001228"
+   ],
+   [
+    "Sharice Davids",
+    "D",
+    "KS",
+    "3",
+    "D000629"
+   ],
+   [
+    "Ron Estes",
+    "R",
+    "KS",
+    "4",
+    "E000298"
+   ],
+   [
+    "James Comer",
+    "R",
+    "KY",
+    "1",
+    "C001108"
+   ],
+   [
+    "Brett Guthrie",
+    "R",
+    "KY",
+    "2",
+    "G000558"
+   ],
+   [
+    "Morgan McGarvey",
+    "D",
+    "KY",
+    "3",
+    "M001220"
+   ],
+   [
+    "Thomas Massie",
+    "R",
+    "KY",
+    "4",
+    "M001184"
+   ],
+   [
+    "Harold Rogers",
+    "R",
+    "KY",
+    "5",
+    "R000395"
+   ],
+   [
+    "Andy Barr",
+    "R",
+    "KY",
+    "6",
+    "B001282"
+   ],
+   [
+    "Steve Scalise",
+    "R",
+    "LA",
+    "1",
+    "S001176"
+   ],
+   [
+    "Troy A. Carter",
+    "D",
+    "LA",
+    "2",
+    "C001125"
+   ],
+   [
+    "Clay Higgins",
+    "R",
+    "LA",
+    "3",
+    "H001077"
+   ],
+   [
+    "Mike Johnson",
+    "R",
+    "LA",
+    "4",
+    "J000299"
+   ],
+   [
+    "Julia Letlow",
+    "R",
+    "LA",
+    "5",
+    "L000595"
+   ],
+   [
+    "Cleo Fields",
+    "D",
+    "LA",
+    "6",
+    "F000110"
+   ],
+   [
+    "Richard E. Neal",
+    "D",
+    "MA",
+    "1",
+    "N000015"
+   ],
+   [
+    "James P. McGovern",
+    "D",
+    "MA",
+    "2",
+    "M000312"
+   ],
+   [
+    "Lori Trahan",
+    "D",
+    "MA",
+    "3",
+    "T000482"
+   ],
+   [
+    "Jake Auchincloss",
+    "D",
+    "MA",
+    "4",
+    "A000148"
+   ],
+   [
+    "Katherine M. Clark",
+    "D",
+    "MA",
+    "5",
+    "C001101"
+   ],
+   [
+    "Seth Moulton",
+    "D",
+    "MA",
+    "6",
+    "M001196"
+   ],
+   [
+    "Ayanna Pressley",
+    "D",
+    "MA",
+    "7",
+    "P000617"
+   ],
+   [
+    "Stephen F. Lynch",
+    "D",
+    "MA",
+    "8",
+    "L000562"
+   ],
+   [
+    "William R. Keating",
+    "D",
+    "MA",
+    "9",
+    "K000375"
+   ],
+   [
+    "Andy Harris",
+    "R",
+    "MD",
+    "1",
+    "H001052"
+   ],
+   [
+    "Johnny Olszewski, Jr.",
+    "D",
+    "MD",
+    "2",
+    "O000176"
+   ],
+   [
+    "Sarah Elfreth",
+    "D",
+    "MD",
+    "3",
+    "E000301"
+   ],
+   [
+    "Glenn Ivey",
+    "D",
+    "MD",
+    "4",
+    "I000058"
+   ],
+   [
+    "Steny H. Hoyer",
+    "D",
+    "MD",
+    "5",
+    "H000874"
+   ],
+   [
+    "April McClain Delaney",
+    "D",
+    "MD",
+    "6",
+    "M001232"
+   ],
+   [
+    "Kweisi Mfume",
+    "D",
+    "MD",
+    "7",
+    "M000687"
+   ],
+   [
+    "Jamie Raskin",
+    "D",
+    "MD",
+    "8",
+    "R000606"
+   ],
+   [
+    "Chellie Pingree",
+    "D",
+    "ME",
+    "1",
+    "P000597"
+   ],
+   [
+    "Jared F. Golden",
+    "D",
+    "ME",
+    "2",
+    "G000592"
+   ],
+   [
+    "Jack Bergman",
+    "R",
+    "MI",
+    "1",
+    "B001301"
+   ],
+   [
+    "John R. Moolenaar",
+    "R",
+    "MI",
+    "2",
+    "M001194"
+   ],
+   [
+    "Hillary J. Scholten",
+    "D",
+    "MI",
+    "3",
+    "S001221"
+   ],
+   [
+    "Bill Huizenga",
+    "R",
+    "MI",
+    "4",
+    "H001058"
+   ],
+   [
+    "Tim Walberg",
+    "R",
+    "MI",
+    "5",
+    "W000798"
+   ],
+   [
+    "Debbie Dingell",
+    "D",
+    "MI",
+    "6",
+    "D000624"
+   ],
+   [
+    "Tom Barrett",
+    "R",
+    "MI",
+    "7",
+    "B001321"
+   ],
+   [
+    "Kristen McDonald Rivet",
+    "D",
+    "MI",
+    "8",
+    "M001237"
+   ],
+   [
+    "Lisa C. McClain",
+    "R",
+    "MI",
+    "9",
+    "M001136"
+   ],
+   [
+    "John James",
+    "R",
+    "MI",
+    "10",
+    "J000307"
+   ],
+   [
+    "Haley M. Stevens",
+    "D",
+    "MI",
+    "11",
+    "S001215"
+   ],
+   [
+    "Rashida Tlaib",
+    "D",
+    "MI",
+    "12",
+    "T000481"
+   ],
+   [
+    "Shri Thanedar",
+    "D",
+    "MI",
+    "13",
+    "T000488"
+   ],
+   [
+    "Brad Finstad",
+    "R",
+    "MN",
+    "1",
+    "F000475"
+   ],
+   [
+    "Angie Craig",
+    "D",
+    "MN",
+    "2",
+    "C001119"
+   ],
+   [
+    "Kelly Morrison",
+    "D",
+    "MN",
+    "3",
+    "M001234"
+   ],
+   [
+    "Betty McCollum",
+    "D",
+    "MN",
+    "4",
+    "M001143"
+   ],
+   [
+    "Ilhan Omar",
+    "D",
+    "MN",
+    "5",
+    "O000173"
+   ],
+   [
+    "Tom Emmer",
+    "R",
+    "MN",
+    "6",
+    "E000294"
+   ],
+   [
+    "Michelle Fischbach",
+    "R",
+    "MN",
+    "7",
+    "F000470"
+   ],
+   [
+    "Pete Stauber",
+    "R",
+    "MN",
+    "8",
+    "S001212"
+   ],
+   [
+    "Wesley Bell",
+    "D",
+    "MO",
+    "1",
+    "B001324"
+   ],
+   [
+    "Ann Wagner",
+    "R",
+    "MO",
+    "2",
+    "W000812"
+   ],
+   [
+    "Robert F. Onder, Jr.",
+    "R",
+    "MO",
+    "3",
+    "O000177"
+   ],
+   [
+    "Mark Alford",
+    "R",
+    "MO",
+    "4",
+    "A000379"
+   ],
+   [
+    "Emanuel Cleaver",
+    "D",
+    "MO",
+    "5",
+    "C001061"
+   ],
+   [
+    "Sam Graves",
+    "R",
+    "MO",
+    "6",
+    "G000546"
+   ],
+   [
+    "Eric Burlison",
+    "R",
+    "MO",
+    "7",
+    "B001316"
+   ],
+   [
+    "Jason Smith",
+    "R",
+    "MO",
+    "8",
+    "S001195"
+   ],
+   [
+    "Kimberlyn King-Hinds",
+    "R",
+    "MP",
+    "0",
+    "K000404"
+   ],
+   [
+    "Trent Kelly",
+    "R",
+    "MS",
+    "1",
+    "K000388"
+   ],
+   [
+    "Bennie G. Thompson",
+    "D",
+    "MS",
+    "2",
+    "T000193"
+   ],
+   [
+    "Michael Guest",
+    "R",
+    "MS",
+    "3",
+    "G000591"
+   ],
+   [
+    "Mike Ezell",
+    "R",
+    "MS",
+    "4",
+    "E000235"
+   ],
+   [
+    "Ryan K. Zinke",
+    "R",
+    "MT",
+    "1",
+    "Z000018"
+   ],
+   [
+    "Troy Downing",
+    "R",
+    "MT",
+    "2",
+    "D000634"
+   ],
+   [
+    "Donald G. Davis",
+    "D",
+    "NC",
+    "1",
+    "D000230"
+   ],
+   [
+    "Deborah K. Ross",
+    "D",
+    "NC",
+    "2",
+    "R000305"
+   ],
+   [
+    "Gregory F. Murphy",
+    "R",
+    "NC",
+    "3",
+    "M001210"
+   ],
+   [
+    "Valerie P. Foushee",
+    "D",
+    "NC",
+    "4",
+    "F000477"
+   ],
+   [
+    "Virginia Foxx",
+    "R",
+    "NC",
+    "5",
+    "F000450"
+   ],
+   [
+    "Addison P. McDowell",
+    "R",
+    "NC",
+    "6",
+    "M001240"
+   ],
+   [
+    "David Rouzer",
+    "R",
+    "NC",
+    "7",
+    "R000603"
+   ],
+   [
+    "Mark Harris",
+    "R",
+    "NC",
+    "8",
+    "H001102"
+   ],
+   [
+    "Richard Hudson",
+    "R",
+    "NC",
+    "9",
+    "H001067"
+   ],
+   [
+    "Pat Harrigan",
+    "R",
+    "NC",
+    "10",
+    "H001101"
+   ],
+   [
+    "Chuck Edwards",
+    "R",
+    "NC",
+    "11",
+    "E000246"
+   ],
+   [
+    "Alma S. Adams",
+    "D",
+    "NC",
+    "12",
+    "A000370"
+   ],
+   [
+    "Brad Knott",
+    "R",
+    "NC",
+    "13",
+    "K000405"
+   ],
+   [
+    "Tim Moore",
+    "R",
+    "NC",
+    "14",
+    "M001236"
+   ],
+   [
+    "Julie Fedorchak",
+    "R",
+    "ND",
+    "0",
+    "F000482"
+   ],
+   [
+    "Mike Flood",
+    "R",
+    "NE",
+    "1",
+    "F000474"
+   ],
+   [
+    "Don Bacon",
+    "R",
+    "NE",
+    "2",
+    "B001298"
+   ],
+   [
+    "Adrian Smith",
+    "R",
+    "NE",
+    "3",
+    "S001172"
+   ],
+   [
+    "Chris Pappas",
+    "D",
+    "NH",
+    "1",
+    "P000614"
+   ],
+   [
+    "Maggie Goodlander",
+    "D",
+    "NH",
+    "2",
+    "G000604"
+   ],
+   [
+    "Donald Norcross",
+    "D",
+    "NJ",
+    "1",
+    "N000188"
+   ],
+   [
+    "Jefferson Van Drew",
+    "R",
+    "NJ",
+    "2",
+    "V000133"
+   ],
+   [
+    "Herbert C. Conaway, Jr.",
+    "D",
+    "NJ",
+    "3",
+    "C001136"
+   ],
+   [
+    "Christopher H. Smith",
+    "R",
+    "NJ",
+    "4",
+    "S000522"
+   ],
+   [
+    "Josh Gottheimer",
+    "D",
+    "NJ",
+    "5",
+    "G000583"
+   ],
+   [
+    "Frank Pallone, Jr.",
+    "D",
+    "NJ",
+    "6",
+    "P000034"
+   ],
+   [
+    "Thomas H. Kean, Jr.",
+    "R",
+    "NJ",
+    "7",
+    "K000398"
+   ],
+   [
+    "Robert Menendez",
+    "D",
+    "NJ",
+    "8",
+    "M001226"
+   ],
+   [
+    "Nellie Pou",
+    "D",
+    "NJ",
+    "9",
+    "P000621"
+   ],
+   [
+    "LaMonica McIver",
+    "D",
+    "NJ",
+    "10",
+    "M001229"
+   ],
+   [
+    "Analilia Mejia",
+    "D",
+    "NJ",
+    "11",
+    "M001246"
+   ],
+   [
+    "Bonnie Watson Coleman",
+    "D",
+    "NJ",
+    "12",
+    "W000822"
+   ],
+   [
+    "Melanie A. Stansbury",
+    "D",
+    "NM",
+    "1",
+    "S001218"
+   ],
+   [
+    "Gabe Vasquez",
+    "D",
+    "NM",
+    "2",
+    "V000136"
+   ],
+   [
+    "Teresa Leger Fernandez",
+    "D",
+    "NM",
+    "3",
+    "L000273"
+   ],
+   [
+    "Dina Titus",
+    "D",
+    "NV",
+    "1",
+    "T000468"
+   ],
+   [
+    "Mark E. Amodei",
+    "R",
+    "NV",
+    "2",
+    "A000369"
+   ],
+   [
+    "Susie Lee",
+    "D",
+    "NV",
+    "3",
+    "L000590"
+   ],
+   [
+    "Steven Horsford",
+    "D",
+    "NV",
+    "4",
+    "H001066"
+   ],
+   [
+    "Nick LaLota",
+    "R",
+    "NY",
+    "1",
+    "L000598"
+   ],
+   [
+    "Andrew R. Garbarino",
+    "R",
+    "NY",
+    "2",
+    "G000597"
+   ],
+   [
+    "Thomas R. Suozzi",
+    "D",
+    "NY",
+    "3",
+    "S001201"
+   ],
+   [
+    "Laura Gillen",
+    "D",
+    "NY",
+    "4",
+    "G000602"
+   ],
+   [
+    "Gregory W. Meeks",
+    "D",
+    "NY",
+    "5",
+    "M001137"
+   ],
+   [
+    "Grace Meng",
+    "D",
+    "NY",
+    "6",
+    "M001188"
+   ],
+   [
+    "Nydia M. Velázquez",
+    "D",
+    "NY",
+    "7",
+    "V000081"
+   ],
+   [
+    "Hakeem S. Jeffries",
+    "D",
+    "NY",
+    "8",
+    "J000294"
+   ],
+   [
+    "Yvette D. Clarke",
+    "D",
+    "NY",
+    "9",
+    "C001067"
+   ],
+   [
+    "Daniel S. Goldman",
+    "D",
+    "NY",
+    "10",
+    "G000599"
+   ],
+   [
+    "Nicole Malliotakis",
+    "R",
+    "NY",
+    "11",
+    "M000317"
+   ],
+   [
+    "Jerrold Nadler",
+    "D",
+    "NY",
+    "12",
+    "N000002"
+   ],
+   [
+    "Adriano Espaillat",
+    "D",
+    "NY",
+    "13",
+    "E000297"
+   ],
+   [
+    "Alexandria Ocasio-Cortez",
+    "D",
+    "NY",
+    "14",
+    "O000172"
+   ],
+   [
+    "Ritchie Torres",
+    "D",
+    "NY",
+    "15",
+    "T000486"
+   ],
+   [
+    "George Latimer",
+    "D",
+    "NY",
+    "16",
+    "L000606"
+   ],
+   [
+    "Michael Lawler",
+    "R",
+    "NY",
+    "17",
+    "L000599"
+   ],
+   [
+    "Patrick Ryan",
+    "D",
+    "NY",
+    "18",
+    "R000579"
+   ],
+   [
+    "Josh Riley",
+    "D",
+    "NY",
+    "19",
+    "R000622"
+   ],
+   [
+    "Paul Tonko",
+    "D",
+    "NY",
+    "20",
+    "T000469"
+   ],
+   [
+    "Elise M. Stefanik",
+    "R",
+    "NY",
+    "21",
+    "S001196"
+   ],
+   [
+    "John W. Mannion",
+    "D",
+    "NY",
+    "22",
+    "M001231"
+   ],
+   [
+    "Nicholas A. Langworthy",
+    "R",
+    "NY",
+    "23",
+    "L000600"
+   ],
+   [
+    "Claudia Tenney",
+    "R",
+    "NY",
+    "24",
+    "T000478"
+   ],
+   [
+    "Joseph D. Morelle",
+    "D",
+    "NY",
+    "25",
+    "M001206"
+   ],
+   [
+    "Timothy M. Kennedy",
+    "D",
+    "NY",
+    "26",
+    "K000402"
+   ],
+   [
+    "Greg Landsman",
+    "D",
+    "OH",
+    "1",
+    "L000601"
+   ],
+   [
+    "David J. Taylor",
+    "R",
+    "OH",
+    "2",
+    "T000490"
+   ],
+   [
+    "Joyce Beatty",
+    "D",
+    "OH",
+    "3",
+    "B001281"
+   ],
+   [
+    "Jim Jordan",
+    "R",
+    "OH",
+    "4",
+    "J000289"
+   ],
+   [
+    "Robert E. Latta",
+    "R",
+    "OH",
+    "5",
+    "L000566"
+   ],
+   [
+    "Michael A. Rulli",
+    "R",
+    "OH",
+    "6",
+    "R000619"
+   ],
+   [
+    "Max L. Miller",
+    "R",
+    "OH",
+    "7",
+    "M001222"
+   ],
+   [
+    "Warren Davidson",
+    "R",
+    "OH",
+    "8",
+    "D000626"
+   ],
+   [
+    "Marcy Kaptur",
+    "D",
+    "OH",
+    "9",
+    "K000009"
+   ],
+   [
+    "Michael R. Turner",
+    "R",
+    "OH",
+    "10",
+    "T000463"
+   ],
+   [
+    "Shontel M. Brown",
+    "D",
+    "OH",
+    "11",
+    "B001313"
+   ],
+   [
+    "Troy Balderson",
+    "R",
+    "OH",
+    "12",
+    "B001306"
+   ],
+   [
+    "Emilia Strong Sykes",
+    "D",
+    "OH",
+    "13",
+    "S001223"
+   ],
+   [
+    "David P. Joyce",
+    "R",
+    "OH",
+    "14",
+    "J000295"
+   ],
+   [
+    "Mike Carey",
+    "R",
+    "OH",
+    "15",
+    "C001126"
+   ],
+   [
+    "Kevin Hern",
+    "R",
+    "OK",
+    "1",
+    "H001082"
+   ],
+   [
+    "Josh Brecheen",
+    "R",
+    "OK",
+    "2",
+    "B001317"
+   ],
+   [
+    "Frank D. Lucas",
+    "R",
+    "OK",
+    "3",
+    "L000491"
+   ],
+   [
+    "Tom Cole",
+    "R",
+    "OK",
+    "4",
+    "C001053"
+   ],
+   [
+    "Stephanie I. Bice",
+    "R",
+    "OK",
+    "5",
+    "B000740"
+   ],
+   [
+    "Suzanne Bonamici",
+    "D",
+    "OR",
+    "1",
+    "B001278"
+   ],
+   [
+    "Cliff Bentz",
+    "R",
+    "OR",
+    "2",
+    "B000668"
+   ],
+   [
+    "Maxine Dexter",
+    "D",
+    "OR",
+    "3",
+    "D000635"
+   ],
+   [
+    "Val T. Hoyle",
+    "D",
+    "OR",
+    "4",
+    "H001094"
+   ],
+   [
+    "Janelle S. Bynum",
+    "D",
+    "OR",
+    "5",
+    "B001326"
+   ],
+   [
+    "Andrea Salinas",
+    "D",
+    "OR",
+    "6",
+    "S001226"
+   ],
+   [
+    "Brian K. Fitzpatrick",
+    "R",
+    "PA",
+    "1",
+    "F000466"
+   ],
+   [
+    "Brendan F. Boyle",
+    "D",
+    "PA",
+    "2",
+    "B001296"
+   ],
+   [
+    "Dwight Evans",
+    "D",
+    "PA",
+    "3",
+    "E000296"
+   ],
+   [
+    "Madeleine Dean",
+    "D",
+    "PA",
+    "4",
+    "D000631"
+   ],
+   [
+    "Mary Gay Scanlon",
+    "D",
+    "PA",
+    "5",
+    "S001205"
+   ],
+   [
+    "Chrissy Houlahan",
+    "D",
+    "PA",
+    "6",
+    "H001085"
+   ],
+   [
+    "Ryan Mackenzie",
+    "R",
+    "PA",
+    "7",
+    "M001230"
+   ],
+   [
+    "Robert P. Bresnahan, Jr.",
+    "R",
+    "PA",
+    "8",
+    "B001327"
+   ],
+   [
+    "Daniel Meuser",
+    "R",
+    "PA",
+    "9",
+    "M001204"
+   ],
+   [
+    "Scott Perry",
+    "R",
+    "PA",
+    "10",
+    "P000605"
+   ],
+   [
+    "Lloyd Smucker",
+    "R",
+    "PA",
+    "11",
+    "S001199"
+   ],
+   [
+    "Summer L. Lee",
+    "D",
+    "PA",
+    "12",
+    "L000602"
+   ],
+   [
+    "John Joyce",
+    "R",
+    "PA",
+    "13",
+    "J000302"
+   ],
+   [
+    "Guy Reschenthaler",
+    "R",
+    "PA",
+    "14",
+    "R000610"
+   ],
+   [
+    "Glenn Thompson",
+    "R",
+    "PA",
+    "15",
+    "T000467"
+   ],
+   [
+    "Mike Kelly",
+    "R",
+    "PA",
+    "16",
+    "K000376"
+   ],
+   [
+    "Christopher R. Deluzio",
+    "D",
+    "PA",
+    "17",
+    "D000530"
+   ],
+   [
+    "Pablo José Hernández",
+    "D",
+    "PR",
+    "0",
+    "H001103"
+   ],
+   [
+    "Gabe Amo",
+    "D",
+    "RI",
+    "1",
+    "A000380"
+   ],
+   [
+    "Seth Magaziner",
+    "D",
+    "RI",
+    "2",
+    "M001223"
+   ],
+   [
+    "Nancy Mace",
+    "R",
+    "SC",
+    "1",
+    "M000194"
+   ],
+   [
+    "Joe Wilson",
+    "R",
+    "SC",
+    "2",
+    "W000795"
+   ],
+   [
+    "Sheri Biggs",
+    "R",
+    "SC",
+    "3",
+    "B001325"
+   ],
+   [
+    "William R. Timmons IV",
+    "R",
+    "SC",
+    "4",
+    "T000480"
+   ],
+   [
+    "Ralph Norman",
+    "R",
+    "SC",
+    "5",
+    "N000190"
+   ],
+   [
+    "James E. Clyburn",
+    "D",
+    "SC",
+    "6",
+    "C000537"
+   ],
+   [
+    "Russell Fry",
+    "R",
+    "SC",
+    "7",
+    "F000478"
+   ],
+   [
+    "Dusty Johnson",
+    "R",
+    "SD",
+    "0",
+    "J000301"
+   ],
+   [
+    "Diana Harshbarger",
+    "R",
+    "TN",
+    "1",
+    "H001086"
+   ],
+   [
+    "Tim Burchett",
+    "R",
+    "TN",
+    "2",
+    "B001309"
+   ],
+   [
+    "Charles J. \"Chuck\" Fleischmann",
+    "R",
+    "TN",
+    "3",
+    "F000459"
+   ],
+   [
+    "Scott DesJarlais",
+    "R",
+    "TN",
+    "4",
+    "D000616"
+   ],
+   [
+    "Andrew Ogles",
+    "R",
+    "TN",
+    "5",
+    "O000175"
+   ],
+   [
+    "John W. Rose",
+    "R",
+    "TN",
+    "6",
+    "R000612"
+   ],
+   [
+    "Matt Van Epps",
+    "R",
+    "TN",
+    "7",
+    "V000139"
+   ],
+   [
+    "David Kustoff",
+    "R",
+    "TN",
+    "8",
+    "K000392"
+   ],
+   [
+    "Steve Cohen",
+    "D",
+    "TN",
+    "9",
+    "C001068"
+   ],
+   [
+    "Nathaniel Moran",
+    "R",
+    "TX",
+    "1",
+    "M001224"
+   ],
+   [
+    "Dan Crenshaw",
+    "R",
+    "TX",
+    "2",
+    "C001120"
+   ],
+   [
+    "Keith Self",
+    "R",
+    "TX",
+    "3",
+    "S001224"
+   ],
+   [
+    "Pat Fallon",
+    "R",
+    "TX",
+    "4",
+    "F000246"
+   ],
+   [
+    "Lance Gooden",
+    "R",
+    "TX",
+    "5",
+    "G000589"
+   ],
+   [
+    "Jake Ellzey",
+    "R",
+    "TX",
+    "6",
+    "E000071"
+   ],
+   [
+    "Lizzie Fletcher",
+    "D",
+    "TX",
+    "7",
+    "F000468"
+   ],
+   [
+    "Morgan Luttrell",
+    "R",
+    "TX",
+    "8",
+    "L000603"
+   ],
+   [
+    "Al Green",
+    "D",
+    "TX",
+    "9",
+    "G000553"
+   ],
+   [
+    "Michael T. McCaul",
+    "R",
+    "TX",
+    "10",
+    "M001157"
+   ],
+   [
+    "August Pfluger",
+    "R",
+    "TX",
+    "11",
+    "P000048"
+   ],
+   [
+    "Craig A. Goldman",
+    "R",
+    "TX",
+    "12",
+    "G000601"
+   ],
+   [
+    "Ronny Jackson",
+    "R",
+    "TX",
+    "13",
+    "J000304"
+   ],
+   [
+    "Randy K. Weber, Sr.",
+    "R",
+    "TX",
+    "14",
+    "W000814"
+   ],
+   [
+    "Monica De La Cruz",
+    "R",
+    "TX",
+    "15",
+    "D000594"
+   ],
+   [
+    "Veronica Escobar",
+    "D",
+    "TX",
+    "16",
+    "E000299"
+   ],
+   [
+    "Pete Sessions",
+    "R",
+    "TX",
+    "17",
+    "S000250"
+   ],
+   [
+    "Christian D. Menefee",
+    "D",
+    "TX",
+    "18",
+    "M001245"
+   ],
+   [
+    "Jodey C. Arrington",
+    "R",
+    "TX",
+    "19",
+    "A000375"
+   ],
+   [
+    "Joaquin Castro",
+    "D",
+    "TX",
+    "20",
+    "C001091"
+   ],
+   [
+    "Chip Roy",
+    "R",
+    "TX",
+    "21",
+    "R000614"
+   ],
+   [
+    "Troy E. Nehls",
+    "R",
+    "TX",
+    "22",
+    "N000026"
+   ],
+   [
+    "Beth Van Duyne",
+    "R",
+    "TX",
+    "24",
+    "V000134"
+   ],
+   [
+    "Roger Williams",
+    "R",
+    "TX",
+    "25",
+    "W000816"
+   ],
+   [
+    "Brandon Gill",
+    "R",
+    "TX",
+    "26",
+    "G000603"
+   ],
+   [
+    "Michael Cloud",
+    "R",
+    "TX",
+    "27",
+    "C001115"
+   ],
+   [
+    "Henry Cuellar",
+    "D",
+    "TX",
+    "28",
+    "C001063"
+   ],
+   [
+    "Sylvia R. Garcia",
+    "D",
+    "TX",
+    "29",
+    "G000587"
+   ],
+   [
+    "Jasmine Crockett",
+    "D",
+    "TX",
+    "30",
+    "C001130"
+   ],
+   [
+    "John R. Carter",
+    "R",
+    "TX",
+    "31",
+    "C001051"
+   ],
+   [
+    "Julie Johnson",
+    "D",
+    "TX",
+    "32",
+    "J000310"
+   ],
+   [
+    "Marc A. Veasey",
+    "D",
+    "TX",
+    "33",
+    "V000131"
+   ],
+   [
+    "Vicente Gonzalez",
+    "D",
+    "TX",
+    "34",
+    "G000581"
+   ],
+   [
+    "Greg Casar",
+    "D",
+    "TX",
+    "35",
+    "C001131"
+   ],
+   [
+    "Brian Babin",
+    "R",
+    "TX",
+    "36",
+    "B001291"
+   ],
+   [
+    "Lloyd Doggett",
+    "D",
+    "TX",
+    "37",
+    "D000399"
+   ],
+   [
+    "Wesley Hunt",
+    "R",
+    "TX",
+    "38",
+    "H001095"
+   ],
+   [
+    "Blake D. Moore",
+    "R",
+    "UT",
+    "1",
+    "M001213"
+   ],
+   [
+    "Celeste Maloy",
+    "R",
+    "UT",
+    "2",
+    "M001228"
+   ],
+   [
+    "Mike Kennedy",
+    "R",
+    "UT",
+    "3",
+    "K000403"
+   ],
+   [
+    "Burgess Owens",
+    "R",
+    "UT",
+    "4",
+    "O000086"
+   ],
+   [
+    "Robert J. Wittman",
+    "R",
+    "VA",
+    "1",
+    "W000804"
+   ],
+   [
+    "Jennifer A. Kiggans",
+    "R",
+    "VA",
+    "2",
+    "K000399"
+   ],
+   [
+    "Robert C. \"Bobby\" Scott",
+    "D",
+    "VA",
+    "3",
+    "S000185"
+   ],
+   [
+    "Jennifer L. McClellan",
+    "D",
+    "VA",
+    "4",
+    "M001227"
+   ],
+   [
+    "John J. McGuire III",
+    "R",
+    "VA",
+    "5",
+    "M001239"
+   ],
+   [
+    "Ben Cline",
+    "R",
+    "VA",
+    "6",
+    "C001118"
+   ],
+   [
+    "Eugene Simon Vindman",
+    "D",
+    "VA",
+    "7",
+    "V000138"
+   ],
+   [
+    "Donald S. Beyer, Jr.",
+    "D",
+    "VA",
+    "8",
+    "B001292"
+   ],
+   [
+    "H. Morgan Griffith",
+    "R",
+    "VA",
+    "9",
+    "G000568"
+   ],
+   [
+    "Suhas Subramanyam",
+    "D",
+    "VA",
+    "10",
+    "S001230"
+   ],
+   [
+    "James R. Walkinshaw",
+    "D",
+    "VA",
+    "11",
+    "W000831"
+   ],
+   [
+    "Stacey E. Plaskett",
+    "D",
+    "VI",
+    "0",
+    "P000610"
+   ],
+   [
+    "Becca Balint",
+    "D",
+    "VT",
+    "0",
+    "B001318"
+   ],
+   [
+    "Suzan K. DelBene",
+    "D",
+    "WA",
+    "1",
+    "D000617"
+   ],
+   [
+    "Rick Larsen",
+    "D",
+    "WA",
+    "2",
+    "L000560"
+   ],
+   [
+    "Marie Gluesenkamp Perez",
+    "D",
+    "WA",
+    "3",
+    "G000600"
+   ],
+   [
+    "Dan Newhouse",
+    "R",
+    "WA",
+    "4",
+    "N000189"
+   ],
+   [
+    "Michael Baumgartner",
+    "R",
+    "WA",
+    "5",
+    "B001322"
+   ],
+   [
+    "Emily Randall",
+    "D",
+    "WA",
+    "6",
+    "R000621"
+   ],
+   [
+    "Pramila Jayapal",
+    "D",
+    "WA",
+    "7",
+    "J000298"
+   ],
+   [
+    "Kim Schrier",
+    "D",
+    "WA",
+    "8",
+    "S001216"
+   ],
+   [
+    "Adam Smith",
+    "D",
+    "WA",
+    "9",
+    "S000510"
+   ],
+   [
+    "Marilyn Strickland",
+    "D",
+    "WA",
+    "10",
+    "S001159"
+   ],
+   [
+    "Bryan Steil",
+    "R",
+    "WI",
+    "1",
+    "S001213"
+   ],
+   [
+    "Mark Pocan",
+    "D",
+    "WI",
+    "2",
+    "P000607"
+   ],
+   [
+    "Derrick Van Orden",
+    "R",
+    "WI",
+    "3",
+    "V000135"
+   ],
+   [
+    "Gwen Moore",
+    "D",
+    "WI",
+    "4",
+    "M001160"
+   ],
+   [
+    "Scott Fitzgerald",
+    "R",
+    "WI",
+    "5",
+    "F000471"
+   ],
+   [
+    "Glenn Grothman",
+    "R",
+    "WI",
+    "6",
+    "G000576"
+   ],
+   [
+    "Thomas P. Tiffany",
+    "R",
+    "WI",
+    "7",
+    "T000165"
+   ],
+   [
+    "Tony Wied",
+    "R",
+    "WI",
+    "8",
+    "W000829"
+   ],
+   [
+    "Carol D. Miller",
+    "R",
+    "WV",
+    "1",
+    "M001205"
+   ],
+   [
+    "Riley M. Moore",
+    "R",
+    "WV",
+    "2",
+    "M001235"
+   ],
+   [
+    "Harriet M. Hageman",
+    "R",
+    "WY",
+    "0",
+    "H001096"
+   ]
   ]
- }
+ },
+ "log": [
+  "Added House item H.R. 185.",
+  "Congress.gov error for H.R. 1669: The read operation timed out",
+  "Could not find the latest House roll call."
+ ]
 }

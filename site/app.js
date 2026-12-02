@@ -369,7 +369,7 @@ function applyTheme(){
   const hr=new Date().getHours();
   if(m==='light'||m==='dark')root.dataset.theme=m;else if(m==='time')root.dataset.theme=(hr>=7&&hr<19)?'light':'dark';else root.removeAttribute('data-theme');
   root.dataset.mode=m;
-  $('themeVal').textContent=': '+MODE_LABEL[m];
+  $('themeVal').textContent=MODE_LABEL[m];
   themeMenu.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-checked',String(b.dataset.mode===m)));
   const dark=root.dataset.theme==='dark'||(!root.dataset.theme&&matchMedia('(prefers-color-scheme: dark)').matches);
   document.querySelector('meta[name=theme-color]')?.setAttribute('content',dark?'#0a0d14':'#1b2440');

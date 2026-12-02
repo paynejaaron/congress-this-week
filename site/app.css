@@ -261,6 +261,7 @@ footer .fw{font:800 18px var(--cond);font-stretch:78%;color:var(--red)}footer .f
 }
 @media(max-width:760px){
  .util .ustamp,.util .sep,.themebtn .tv{display:none}
+ .themebtn span:not(.tv){font-size:0}.themebtn span:not(.tv)::after{content:'Theme';font-size:13px}
  .util .in{gap:10px}
  .mast .in{display:grid;grid-template-columns:38px 38px minmax(0,1fr) auto auto auto;gap:6px 4px;padding-top:8px;padding-bottom:8px;min-height:0;align-items:center}
  .tools{display:contents}

@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-01T09:15-05:00",
- "asOfLabel": "Tue Dec 1, 2026, 9:15 a.m. ET",
+ "asOf": "2026-12-02T01:12-05:00",
+ "asOfLabel": "Wed Dec 2, 2026, 1:12 a.m. ET",
  "congress": "119th Congress, 2nd Session",
  "weeks": {
   "2026-11-30": {
@@ -719,7 +719,7 @@
      "id": "hr2347",
      "ch": "House",
      "num": "H.R. 2347 (Senate amendment)",
-     "day": "Tue-Thu",
+     "day": "Tue",
      "proc": "Rule",
      "motion": "Consideration of the Senate amendment",
      "rule": "Rule not yet published at the data time.",
@@ -785,7 +785,12 @@
       }
      },
      "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2347.xml",
-     "text": "https://www.congress.gov/bill/119th-congress/house-bill/2347/text"
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/2347/text",
+     "votes": [
+      "h2026-332"
+     ],
+     "result": "Passed",
+     "tally": "249-176, House Roll Call 332"
     },
     {
      "id": "hr11142",
@@ -947,7 +952,7 @@
      "ch": "Senate",
      "num": "PN1272-3",
      "nom": true,
-     "day": "TBD",
+     "day": "Tue",
      "proc": "Nomination",
      "motion": "Confirmation",
      "title": "Daniel Lewis Ballou, to be U.S. District Judge, Eastern District of Kentucky",
@@ -959,15 +964,19 @@
      "steps": {
       "Cloture": "2026-11-20"
      },
-     "tally": "Cloture: 48-36 (Roll Call 276)",
-     "src": "https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm"
+     "tally": "53-46, Senate Roll Call 281",
+     "src": "https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm",
+     "votes": [
+      "s1192-281"
+     ],
+     "result": "Confirmed"
     },
     {
      "id": "pn1272-7",
      "ch": "Senate",
      "num": "PN1272-7",
      "nom": true,
-     "day": "TBD",
+     "day": "Tue",
      "proc": "Nomination",
      "motion": "Confirmation",
      "title": "Robert E. Long, Jr., to be U.S. District Judge, Middle District of Florida",
@@ -979,8 +988,12 @@
      "steps": {
       "Cloture": "2026-11-20"
      },
-     "tally": "Cloture: 47-35 (Roll Call 277)",
-     "src": "https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm"
+     "tally": "52-46, Senate Roll Call 282",
+     "src": "https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm",
+     "votes": [
+      "s1192-282"
+     ],
+     "result": "Confirmed"
     },
     {
      "id": "pn1272-8",
@@ -1026,7 +1039,7 @@
      "id": "hr185",
      "ch": "House",
      "num": "H.R. 185",
-     "day": "TBD",
+     "day": "Tue",
      "proc": "Suspension",
      "title": "Epstein Files Transparency Act II, as amended",
      "plain": "Epstein Files Transparency Act II, as amended",
@@ -1057,7 +1070,55 @@
       "I": 0
      },
      "official": "Responsible Legislating Act",
-     "whatFromCRS": true
+     "whatFromCRS": true,
+     "votes": [
+      "h2026-333"
+     ],
+     "result": "Passed",
+     "tally": "419-4, House Roll Call 333"
+    },
+    {
+     "id": "hres1678-sa",
+     "ch": "House",
+     "num": "H.Res. 1678 (Senate amendment)",
+     "day": "Tue",
+     "proc": "Rule",
+     "title": "Providing for consideration of the Senate amendment to the bill (H.R. 2347) to amend the Internal Revenue Code of 1986 to exclude from gross income any damages, other than punitive damages, received on account of any sexual acts or sexual contact.",
+     "plain": "Providing for consideration of the Senate amendment to the bill (H.R. 2347) to amend the Internal Revenue Code of 1986 to exclude from gross income any damages, other than punitive damages, received on account of any sexual acts or sexual contact.",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Plain-language summary not written yet. Read the full text link."
+     ],
+     "steps": {},
+     "cbo": [],
+     "motion": "Motion to concur in the Senate amendment",
+     "text": "https://www.congress.gov/bill/119th-congress/house-resolution/1678/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1678.xml",
+     "votes": [
+      "h2026-330",
+      "h2026-331"
+     ],
+     "result": "Passed",
+     "tally": "213-210, House Roll Call 331"
+    },
+    {
+     "id": "hres1679",
+     "ch": "House",
+     "num": "H.Res. 1679",
+     "day": "TBD",
+     "proc": "Rule",
+     "title": "Providing for consideration of the bill (H.R. 11142) to amend chapter 131 of title 5 to require certain restrictions on stocks for Members of Congress and their spouses and dependents, and for other purposes; providing for consideration of the bill (H.R. 3495) to amend the Fair Labor Standards Act of 1938 to clarify the definition of employee as it relates to direct sellers and real estate agents, and for other purposes; providing for consideration of the bill (H.R. 5267) to preserve the franchise business model; and for other purposes.",
+     "plain": "Providing for consideration of the bill (H.R. 11142) to amend chapter 131 of title 5 to require certain restrictions on stocks for Members of Congress and their spouses and dependents, and for other purposes; providing for consideration of the bill (H.R. 3495) to amend the Fair Labor Standards Act of 1938 to clarify the definition of employee as it relates to direct sellers and real estate agents, and for other purposes; providing for consideration of the bill (H.R. 5267) to preserve the franchise business model; and for other purposes.",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Plain-language summary not written yet. Read the full text link."
+     ],
+     "steps": {},
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-resolution/1679/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1679.xml"
     }
    ],
    "scheduleSrc": "https://docs.house.gov/billsthisweek/20261130/20261130.xml"
@@ -1160,6 +1221,124 @@
    "legis": "S 4394",
    "src": "https://clerk.house.gov/evs/2026/roll328.xml",
    "item": "s4394"
+  },
+  "h2026-333": {
+   "ch": "House",
+   "num": "Roll Call 333",
+   "date": "2026-12-01",
+   "time": "6:00 p.m.",
+   "q": "On Motion to Suspend the Rules and Pass, as Amended: H R 185",
+   "type": "Suspension",
+   "threshold": "Two-thirds (2/3)",
+   "result": "Passed",
+   "tally": [
+    419,
+    4,
+    0,
+    10
+   ],
+   "legis": "H R 185",
+   "src": "https://clerk.house.gov/evs/2026/roll333.xml",
+   "item": "hr185"
+  },
+  "h2026-332": {
+   "ch": "House",
+   "num": "Roll Call 332",
+   "date": "2026-12-01",
+   "time": "5:53 p.m.",
+   "q": "On Motion to Concur in the Senate Amendment: H R 2347",
+   "type": "Concur in amendment",
+   "threshold": "Simple majority (1/2)",
+   "result": "Passed",
+   "tally": [
+    249,
+    176,
+    0,
+    8
+   ],
+   "legis": "H R 2347",
+   "src": "https://clerk.house.gov/evs/2026/roll332.xml",
+   "item": "hr2347"
+  },
+  "h2026-331": {
+   "ch": "House",
+   "num": "Roll Call 331",
+   "date": "2026-12-01",
+   "time": "2:07 p.m.",
+   "q": "On Agreeing to the Resolution: H RES 1678",
+   "type": "Adopt resolution",
+   "threshold": "Simple majority (1/2)",
+   "result": "Passed",
+   "tally": [
+    213,
+    210,
+    0,
+    10
+   ],
+   "legis": "H RES 1678",
+   "src": "https://clerk.house.gov/evs/2026/roll331.xml",
+   "item": "hres1678-sa"
+  },
+  "h2026-330": {
+   "ch": "House",
+   "num": "Roll Call 330",
+   "date": "2026-12-01",
+   "time": "1:58 p.m.",
+   "q": "On Ordering the Previous Question: H RES 1678",
+   "type": "Previous question",
+   "threshold": "Simple majority (1/2)",
+   "result": "Passed",
+   "tally": [
+    214,
+    211,
+    0,
+    8
+   ],
+   "legis": "H RES 1678",
+   "src": "https://clerk.house.gov/evs/2026/roll330.xml",
+   "item": "hres1678-sa"
+  },
+  "s1192-282": {
+   "ch": "Senate",
+   "num": "Roll Call 282",
+   "date": "2026-12-01",
+   "time": "5:00 p.m.",
+   "q": "Confirmation: Robert E. Long, Jr., of Florida, to be U.S. District Judge for the Middle District of Florida",
+   "type": "Confirmation",
+   "threshold": "Simple majority (1/2)",
+   "result": "Nomination Confirmed",
+   "tally": [
+    52,
+    46,
+    0,
+    2
+   ],
+   "legis": "PN1272-7",
+   "docType": "PN",
+   "docTitle": "Robert E. Long, Jr., of Florida, to be United States District Judge for the Middle District of Florida",
+   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00282.xml",
+   "item": "pn1272-7"
+  },
+  "s1192-281": {
+   "ch": "Senate",
+   "num": "Roll Call 281",
+   "date": "2026-12-01",
+   "time": "2:15 p.m.",
+   "q": "Confirmation: Daniel Lewis Ballou, of Kentucky, to be District Judge for the Eastern District of Kentucky",
+   "type": "Confirmation",
+   "threshold": "Simple majority (1/2)",
+   "result": "Nomination Confirmed",
+   "tally": [
+    53,
+    46,
+    0,
+    1
+   ],
+   "legis": "PN1272-3",
+   "docType": "PN",
+   "docTitle": "Daniel Lewis Ballou, of Kentucky, to be United States District Judge for the Eastern District of Kentucky",
+   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00281.xml",
+   "item": "pn1272-3"
   }
  },
  "reasons": {
@@ -1201,7 +1380,7 @@
   "House member lookup by district is not available until a House roll call is loaded."
  ],
  "meta": {
-  "houseLastRoll": 329,
+  "houseLastRoll": 333,
   "houseYear": 2026
  },
  "rosters": {
@@ -4783,5 +4962,10 @@
    ]
   ]
  },
- "log": []
+ "log": [
+  "Congress.gov has no record for H.Res. 1678 (Senate amendment).",
+  "Added House item H.Res. 1678 (Senate amendment).",
+  "Congress.gov has no record for H.Res. 1679.",
+  "Added House item H.Res. 1679."
+ ]
 }

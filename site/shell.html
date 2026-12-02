@@ -45,10 +45,19 @@ r.dataset.mode=m;})();
 <div class="util"><div class="in">
 <span id="utilDate"></span><span class="sep" aria-hidden="true">|</span><span id="utilStamp" class="ustamp"></span>
 <span class="grow"></span>
-<label class="themepick"><span class="tl">Theme</span>
-<select id="themeSel" aria-label="Color theme">
-<option value="time">Day and night (auto)</option><option value="system">Match system</option><option value="light">Light</option><option value="dark">Dark</option>
-</select></label>
+<div class="themepick" id="themePick">
+<button type="button" class="themebtn" id="themeBtn" aria-haspopup="menu" aria-expanded="false" aria-controls="themeMenu" title="Color theme">
+<svg class="ti" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor"/></svg>
+<span>Theme</span><span class="tv" id="themeVal"></span>
+<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+</button>
+<div class="thememenu" id="themeMenu" role="menu" aria-label="Color theme" hidden>
+<button type="button" role="menuitemradio" data-mode="time" aria-checked="false"><b>Day and night</b><small>Light 7 a.m. to 7 p.m., dark after</small></button>
+<button type="button" role="menuitemradio" data-mode="system" aria-checked="false"><b>Match system</b><small>Follow your device setting</small></button>
+<button type="button" role="menuitemradio" data-mode="light" aria-checked="false"><b>Light</b><small>Always light</small></button>
+<button type="button" role="menuitemradio" data-mode="dark" aria-checked="false"><b>Dark</b><small>Always dark</small></button>
+</div>
+</div>
 <a href="#sources">Sources</a><a href="#about">About</a>
 </div></div>
 <header class="mast"><div class="in">

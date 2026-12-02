@@ -361,16 +361,34 @@ sl.addEventListener('click',e=>{const o=e.target.closest('[role=option]');if(o)o
 document.addEventListener('click',e=>{if(!e.target.closest('.srch'))closeRes()});
 document.addEventListener('keydown',e=>{if(e.key==='/'&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName||'')&&!e.metaKey&&!e.ctrlKey){e.preventDefault();sb.focus();sb.select()}});
 /* ---------- theme: day/night by clock (default), system, light, dark ---------- */
-const root=document.documentElement,themeSel=$('themeSel');
+const root=document.documentElement,themeBtn=$('themeBtn'),themeMenu=$('themeMenu');
+const MODE_LABEL={time:'Day and night',system:'Match system',light:'Light',dark:'Dark'};
 function applyTheme(){
   let m='time';try{m=localStorage.getItem('ctw-theme')||'time'}catch(e){}
+  if(!MODE_LABEL[m])m='time';
   const hr=new Date().getHours();
   if(m==='light'||m==='dark')root.dataset.theme=m;else if(m==='time')root.dataset.theme=(hr>=7&&hr<19)?'light':'dark';else root.removeAttribute('data-theme');
-  root.dataset.mode=m;themeSel.value=m;
+  root.dataset.mode=m;
+  $('themeVal').textContent=': '+MODE_LABEL[m];
+  themeMenu.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-checked',String(b.dataset.mode===m)));
   const dark=root.dataset.theme==='dark'||(!root.dataset.theme&&matchMedia('(prefers-color-scheme: dark)').matches);
   document.querySelector('meta[name=theme-color]')?.setAttribute('content',dark?'#0a0d14':'#1b2440');
 }
-themeSel.addEventListener('change',()=>{try{localStorage.setItem('ctw-theme',themeSel.value)}catch(e){}applyTheme();toast({time:'Theme: light from 7 a.m. to 7 p.m., dark after.',system:'Theme: matches your device setting.',light:'Theme: light.',dark:'Theme: dark.'}[themeSel.value])});
+const themeItems=()=>[...themeMenu.querySelectorAll('[role=menuitemradio]')];
+function openTheme(focusChecked=true){themeMenu.hidden=false;themeBtn.setAttribute('aria-expanded','true');
+  themeMenu.style.left=themeMenu.style.right='';const r=themeMenu.getBoundingClientRect();if(r.left<8){themeMenu.style.right='auto';themeMenu.style.left='0px';const r2=themeMenu.getBoundingClientRect();if(r2.right>innerWidth-8)themeMenu.style.left=(8-themeBtn.getBoundingClientRect().left)+'px'}
+  if(focusChecked)(themeItems().find(b=>b.getAttribute('aria-checked')==='true')||themeItems()[0]).focus()}
+function closeTheme(refocus){themeMenu.hidden=true;themeBtn.setAttribute('aria-expanded','false');if(refocus)themeBtn.focus()}
+function setMode(m){try{localStorage.setItem('ctw-theme',m)}catch(e){}applyTheme();closeTheme(true);toast({time:'Theme: light from 7 a.m. to 7 p.m., dark after.',system:'Theme: matches your device setting.',light:'Theme: light.',dark:'Theme: dark.'}[m])}
+themeBtn.addEventListener('click',()=>themeMenu.hidden?openTheme():closeTheme(false));
+themeBtn.addEventListener('keydown',e=>{if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();openTheme()}});
+themeMenu.addEventListener('click',e=>{const b=e.target.closest('[data-mode]');if(b)setMode(b.dataset.mode)});
+themeMenu.addEventListener('keydown',e=>{const it=themeItems(),i=it.indexOf(document.activeElement);
+  if(e.key==='ArrowDown'){e.preventDefault();it[(i+1)%it.length].focus()}
+  else if(e.key==='ArrowUp'){e.preventDefault();it[(i-1+it.length)%it.length].focus()}
+  else if(e.key==='Home'){e.preventDefault();it[0].focus()}else if(e.key==='End'){e.preventDefault();it[it.length-1].focus()}
+  else if(e.key==='Escape'){e.preventDefault();closeTheme(true)}else if(e.key==='Tab'){closeTheme(false)}});
+document.addEventListener('click',e=>{if(!themeMenu.hidden&&!e.target.closest('#themePick'))closeTheme(false)});
 matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change',applyTheme);
 setInterval(applyTheme,60000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)applyTheme()});
 applyTheme();

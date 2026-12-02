@@ -17,6 +17,20 @@ A plain-language website that explains what the U.S. House and Senate vote on du
 
 The page finds the current week (Monday to Friday) from the viewer's date in U.S. Eastern Time. No week is hard-coded.
 
+## Congressional record (members, votes, laws)
+
+`scripts/update_record.py` builds `data/record/`:
+
+| File | Contents | Source |
+|---|---|---|
+| `members.json` | Every current member, by chamber, state, and last name | House Clerk member list; Senate roll calls and contact list |
+| `m/<bioguideId>.json` | One member's sponsored and cosponsored bills in this Congress | Congress.gov API |
+| `votes-house-<year>.json`, `votes-senate-<year>.json` | Every roll call of the year, and one vote letter per member per roll call (Y, N, P, V = not voting, - = not serving) | House Clerk, Senate.gov |
+| `laws.json` | Every bill that became law in this Congress | Congress.gov API |
+| `meta.json` | Progress and run notes | — |
+
+Roll calls are added in order, and each one must match its official total. Member bill lists refresh oldest-first within a time budget (`--budget-minutes`, 15 by default), which keeps each run inside the API rate limit. For the first full build, run the workflow by hand with **record_minutes** set to 120.
+
 ## Setup (one time)
 
 1. Create a GitHub repository and push this folder to the `main` branch.

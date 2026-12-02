@@ -11,6 +11,10 @@ on:
       monday:
         description: "Monday of the week to load (YYYY-MM-DD). Leave blank for the current week."
         required: false
+      record_minutes:
+        description: "Minutes to spend refreshing member bill lists (use 120 for the first full build)"
+        required: false
+        default: "15"
   push:
     branches: [main]
     paths: ["site/**", "data/**", "scripts/build.py"]
@@ -27,6 +31,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
 
@@ -42,6 +47,13 @@ jobs:
         env:
           CONGRESS_API_KEY: ${{ secrets.CONGRESS_API_KEY }}
         run: python scripts/update_week.py ${{ github.event.inputs.monday }}
+
+      - name: Update congressional record (members, all roll calls, laws)
+        if: github.event_name != 'push'
+        env:
+          CONGRESS_API_KEY: ${{ secrets.CONGRESS_API_KEY }}
+          RECORD_MINUTES: ${{ github.event.inputs.record_minutes }}
+        run: python scripts/update_record.py --budget-minutes "${RECORD_MINUTES:-15}"
 
       - name: Commit data changes
         if: github.event_name != 'push'

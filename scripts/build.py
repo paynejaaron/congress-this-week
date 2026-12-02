@@ -29,6 +29,8 @@ def main() -> None:
     shutil.copytree(SITE / "assets", OUT / "assets", dirs_exist_ok=True)
     shutil.copy(DATA / "data.json", OUT / "data.json")
     shutil.copy(DATA / "members.json", OUT / "members.json")
+    if (DATA / "record").exists():  # full-Congress record: loaded by the page on demand
+        shutil.copytree(DATA / "record", OUT / "record", dirs_exist_ok=True)
     (OUT / ".nojekyll").write_text("")
     print(f"Built {OUT / 'index.html'} ({len(html):,} bytes)")
 

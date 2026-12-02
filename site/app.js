@@ -81,7 +81,7 @@ function rrailHTML(){
   <tr><td>Senate</td><td class="n">${S.length}</td><td class="n">${done(S)}</td><td class="n">${fail(S)}</td><td class="n">${S.length-done(S)-fail(S)}</td></tr></tbody></table>
   <p class="fine" style="margin:6px 0 0">Passed includes confirmed nominations. Voice votes may not show until recorded.</p></section>`;
   h+=`<section class="rbox"><h3>Recorded Votes</h3>${weekVotes.length?`<table class="rt"><thead><tr><th>Vote</th><th class="n">Yea</th><th class="n">Nay</th></tr></thead><tbody>${weekVotes.slice(0,10).map(([k,v])=>`<tr><td><a href="#vote-${esc(k)}">${esc(v.ch)} ${esc(v.num.replace('Roll Call ','#'))}</a><div class="fine">${esc((v.q.split(':')[1]||v.q).trim().slice(0,70))}</div><div>${st(v.result)}</div></td><td class="n">${v.tally[0]}</td><td class="n">${v.tally[1]}</td></tr>`).join('')}</tbody></table>${weekVotes.length>10?`<p class="fine"><a href="#votes">All ${weekVotes.length} votes</a></p>`:''}`:'<p class="fine">No recorded votes yet this week.</p>'}</section>`;
-  h+=`<section class="rbox"><h3>Find My Members</h3><p class="fine" style="margin:8px 0">See how your senators and representative voted.</p><a href="#votes" class="fine" style="font-weight:700">Look up by state</a></section>`;
+  h+=`<section class="rbox"><h3>Find My Members</h3><p class="fine" style="margin:8px 0">See how your senators and representative voted.</p><a href="#members" class="fine" style="font-weight:700">Browse members by state</a></section>`;
   return h;
 }
 
@@ -151,6 +151,7 @@ function votesView(){
   const states=[...new Set([...(D.rosters?.senate||[]),...(D.rosters?.house||[])].map(r=>r[2]))].sort();
   const thisKeys=new Set(weekVotes.map(e=>e[0]));
   const earlier=Object.entries(D.votes).filter(([k])=>!thisKeys.has(k));
+  recMembers();
   let h=stale()+`<div class="front"><h1><span class="r">Votes:</span> ${esc(rangeTxt())}</h1><p>Recorded votes in the House and Senate, with every member's vote.</p></div>`;
   h+=weekVotes.length?`<section class="sect"><h2>This Week <small>${weekVotes.length} recorded</small></h2><ul class="hl">${weekVotes.map(vcard).join('')}</ul></section>`:`<div class="empty" style="text-align:left"><b style="color:var(--ink)">No recorded votes yet this week.</b><br>New roll calls appear here after the data updates. Voice votes and unanimous consent leave no individual record.</div>`;
   if(earlier.length)h+=`<section class="sect"><h2>Earlier Votes on This Week's Items</h2><ul class="hl">${earlier.map(vcard).join('')}</ul></section>`;
@@ -177,6 +178,127 @@ function voteView(k){
   return h;
 }
 
+/* ---------- full-Congress record: loaded on demand from record/*.json ---------- */
+const REC={members:null,laws:null,meta:null,votes:{},m:{},maj:{},failed:{}};
+const pending={};
+function need(key,url,store,sub){
+  const have=sub?store[sub]:REC[key];
+  if(have!==undefined&&have!==null)return have;
+  const id=key+(sub||'');
+  if(REC.failed[id])return false;
+  if(!pending[id]){
+    const h0=location.hash;
+    pending[id]=fetch(url,{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
+      .then(j=>{if(sub)store[sub]=j;else REC[key]=j;IDX=null})
+      .catch(()=>{REC.failed[id]=true})
+      .finally(()=>{delete pending[id];if(location.hash===h0)render(true)});
+  }
+  return null;
+}
+const recMembers=()=>need('members','record/members.json');
+const recLaws=()=>need('laws','record/laws.json');
+const recMeta=()=>need('meta','record/meta.json');
+const recVotes=(ch,y)=>need('votes',`record/votes-${ch.toLowerCase()}-${y}.json`,REC.votes,ch+y);
+const recM=id=>need('m',`record/m/${encodeURIComponent(id)}.json`,REC.m,id);
+const loading=t=>`<div class="empty">Loading ${esc(t)}…</div>`;
+const unavailable=t=>`<div class="empty">${esc(t)}: not available yet. The data runs build it in stages. Check back after the next update.</div>`;
+const BILLD={HR:'H.R.',S:'S.',HRES:'H.Res.',SRES:'S.Res.',HJRES:'H.J.Res.',SJRES:'S.J.Res.',HCONRES:'H.Con.Res.',SCONRES:'S.Con.Res.'};
+const BILLP={HR:'house-bill',S:'senate-bill',HRES:'house-resolution',SRES:'senate-resolution',HJRES:'house-joint-resolution',SJRES:'senate-joint-resolution',HCONRES:'house-concurrent-resolution',SCONRES:'senate-concurrent-resolution'};
+const billLabel=b=>`${BILLD[b.t]||b.t} ${b.n}`;
+const billURL=(b,c)=>`https://www.congress.gov/bill/${c}th-congress/${BILLP[b.t]||'house-bill'}/${b.n}`;
+const congNum=()=>(REC.members&&REC.members.congress)||119;
+const seat=m=>m.chamber==='Senate'?`Senator, ${m.stateName}`:`Representative, ${m.stateName}${m.district&&m.district!=='0'&&m.district!=='00'?', District '+m.district:', at large'}`;
+const thisWeekByBill=()=>{const o={};for(const i of items){const p=parse(i.num);if(p)o[p]=i.id}return o};
+const parse=num=>{const m=String(num).toUpperCase().replace(/\s|\./g,'').match(/^(HCONRES|SCONRES|HJRES|SJRES|HRES|SRES|HR|S)(\d+)/);return m?m[1]+m[2]:null};
+const more=(id,shown,total)=>total>shown?`<p><button type="button" class="tb refresh" data-more="${id}">Show more (${total-shown} left)</button></p>`:'';
+ui.mch=ui.mch||'House';ui.mstate='';ui.mq='';ui.mtab='votes';ui.vfil='all';ui.vq='';ui.lq='';ui.lim={};
+
+function membersView(ch){
+  if(ch)ui.mch=ch;
+  const R=recMembers();
+  let h=`<div class="front"><h1><span class="r">Members:</span> ${esc(ui.mch==='House'?'House of Representatives':'Senate')}</h1><p>Pick a member to see the bills they sponsor and cosponsor, and every vote they cast in this Congress.</p></div>
+  <div class="filters"><div class="ftabs" role="group" aria-label="Chamber">${['House','Senate'].map(c=>`<a href="#members-${c.toLowerCase()}" class="ftab" aria-current="${ui.mch===c?'page':'false'}">${c}</a>`).join('')}</div></div>`;
+  if(R===null)return h+loading('the member list');
+  if(R===false)return h+unavailable('The member list');
+  const all=R.members.filter(m=>m.chamber===ui.mch);
+  const states=[...new Set(all.map(m=>m.stateName))];
+  h+=`<div class="controls" style="grid-template-columns:minmax(0,1fr) minmax(0,2fr)"><label for="mst">State<select id="mst"><option value="">All states</option>${states.map(s=>`<option${ui.mstate===s?' selected':''}>${esc(s)}</option>`).join('')}</select></label><label for="mq">Name<input id="mq" type="search" autocomplete="off" placeholder="Type a name" value="${esc(ui.mq)}"></label></div>`;
+  const q=norm(ui.mq).trim();
+  const list=all.filter(m=>(!ui.mstate||m.stateName===ui.mstate)&&(!q||norm(m.name).includes(q)));
+  h+=`<p class="fine" id="mcount">${list.length} of ${all.length} ${ui.mch==='House'?'representatives':'senators'}, by state, then by last name.</p>`;
+  const by={};for(const m of list)(by[m.stateName]=by[m.stateName]||[]).push(m);
+  h+=Object.entries(by).map(([s,ms])=>`<section class="sect"><h2>${esc(s)} <small>${ms.length}</small></h2><ul class="hl mlist">${ms.map(m=>`<li><a href="#member-${esc(m.id)}"><span class="t">${esc(m.last)}, ${esc(m.first)}</span><span class="m">${pty(m.party)} ${esc(PN[m.party]||m.party)}<span class="dot-sep">|</span>${esc(m.chamber==='Senate'?'Senator':(m.district==='0'||m.district==='00'?'At large':'District '+m.district))}</span></a></li>`).join('')}</ul></section>`).join('')||'<div class="empty">No members match.</div>';
+  return h;
+}
+
+function majorities(store){
+  const key=store.chamber+store.year;if(REC.maj[key])return REC.maj[key];
+  const party={};for(const m of(REC.members?.members||[]))party[m.id]=m.party;
+  const n=store.rolls.length,cnt=Array.from({length:n},()=>({D:[0,0],R:[0,0]}));
+  for(const[id,codes]of Object.entries(store.codes)){const p=party[id];if(p!=='D'&&p!=='R')continue;for(let i=0;i<n;i++){const c=codes[i];if(c==='Y')cnt[i][p][0]++;else if(c==='N')cnt[i][p][1]++}}
+  return REC.maj[key]=cnt.map(c=>({D:c.D[0]>c.D[1]?'Y':c.D[1]>c.D[0]?'N':null,R:c.R[0]>c.R[1]?'Y':c.R[1]>c.R[0]?'N':null}));
+}
+
+function memberView(id){
+  const R=recMembers();
+  if(R===null)return loading('this member');
+  if(R===false)return unavailable('The member list');
+  const m=R.members.find(x=>x.id===id);
+  if(!m)return `<div class="empty">Member not found. <a href="#members">All members</a></div>`;
+  const ch=m.chamber,years=[...new Set([2025,2026,new Date().getFullYear()])].filter(y=>Math.floor((y-1789)/2)+1===congNum()).sort();
+  const stores=years.map(y=>recVotes(ch,y));
+  const L=recM(id);
+  const tabs=[['votes','Votes'],['sponsored','Sponsored'],['cosponsored','Cosponsored']];
+  const cnt={sponsored:L&&L.sponsored?L.sponsored.length:null,cosponsored:L&&L.cosponsored?L.cosponsored.length:null};
+  let h=`<nav class="crumb" aria-label="Breadcrumb"><a href="#members-${ch.toLowerCase()}">Members</a> / ${esc(ch)} / ${esc(m.stateName)}</nav>
+  <div class="ihead"><div class="row"><span class="chip house">${esc(ch)}</span><span class="chip">${esc(seat(m))}</span></div><h1>${esc(m.name)}</h1><p class="sub">${pty(m.party)} ${esc(PN[m.party]||m.party)} · ${esc(seat(m))} · ${esc(R.label||'')} · <a href="https://bioguide.congress.gov/search/bio/${esc(id)}">Official biography</a></p></div>
+  <div class="filters"><div class="ftabs" role="tablist" aria-label="Member record">${tabs.map(([k,l])=>`<button type="button" role="tab" data-mtab="${k}" aria-selected="${ui.mtab===k}" aria-pressed="${ui.mtab===k}">${l}${cnt[k]!=null?` (${cnt[k]})`:''}</button>`).join('')}</div></div>`;
+  if(ui.mtab==='votes'){
+    if(stores.some(s=>s===null))return h+loading('the voting record');
+    const ok=stores.filter(Boolean);
+    if(!ok.length)return h+unavailable('The voting record');
+    const rows=[];let cast=0,miss=0,withP=0,partyVotes=0;
+    for(const st of ok){const codes=st.codes[id];if(!codes)continue;const maj=majorities(st);
+      st.rolls.forEach((r,i)=>{const c=codes[i];if(!c||c==='-')return;const pm=(m.party==='D'||m.party==='R')?maj[i][m.party]:null;
+        const against=pm&&(c==='Y'||c==='N')&&c!==pm;if(c==='V')miss++;else cast++;if(pm&&(c==='Y'||c==='N')){partyVotes++;if(!against)withP++}
+        rows.push({r,c,against,pm,year:st.year,ch:st.chamber})})}
+    rows.sort((a,b)=>(b.r.date+String(b.r.n).padStart(5,'0')).localeCompare(a.r.date+String(a.r.n).padStart(5,'0')));
+    const total=cast+miss;
+    h+=`<section class="sect"><h2>Voting record <small>${esc(years.join('–'))}</small></h2><div class="scroll"><table class="rt" style="max-width:640px;min-width:300px"><thead><tr><th>Roll calls while serving</th><th class="n">Votes cast</th><th class="n">Missed</th><th class="n">With party majority</th></tr></thead><tbody><tr><td>${total}</td><td class="n">${cast}</td><td class="n">${miss}${total?` (${(miss/total*100).toFixed(1)}%)`:''}</td><td class="n">${partyVotes?`${(withP/partyVotes*100).toFixed(1)}%`:'n/a'}</td></tr></tbody></table></div>
+    <p class="fine">"With party majority" counts Yea and Nay votes where most of the member's party voted the same way. It is a count, not a rating. Independents are not compared.</p>`;
+    const FIL=[['all','All'],['Y','Yea'],['N','Nay'],['V','Not voting'],['against','Against party majority']];
+    h+=`<div class="filters"><div class="ftabs" role="group" aria-label="Filter votes">${FIL.map(([k,l])=>`<button type="button" data-vfil="${k}" aria-pressed="${ui.vfil===k}">${l}</button>`).join('')}</div></div>
+    <div class="controls" style="grid-template-columns:minmax(0,1fr)"><label for="vq">Search votes<input id="vq" type="search" autocomplete="off" placeholder="Bill number or words in the question" value="${esc(ui.vq)}"></label></div>`;
+    const q=norm(ui.vq).trim(),qs=squash(ui.vq);
+    const f=rows.filter(x=>(ui.vfil==='all'||(ui.vfil==='against'?x.against:x.c===ui.vfil))&&(!q||norm(x.r.q).includes(q)||(qs&&squash(x.r.legis).includes(qs))));
+    const lim=ui.lim.v||50;
+    h+=`<p class="fine">${f.length} vote${f.length===1?'':'s'}.</p><div class="tblwrap scroll"><table class="stack"><thead><tr><th>Date</th><th>Roll call</th><th>Question</th><th>Vote</th><th>Result</th></tr></thead><tbody>${f.slice(0,lim).map(x=>`<tr><td style="white-space:nowrap">${esc(fmt(x.r.date))}</td><td style="white-space:nowrap">${esc(x.ch)} ${x.r.n} <span class="fine">(${x.year})</span></td><td>${esc(x.r.q)}</td><td><span class="st ${x.c==='Y'?'pass':x.c==='N'?'fail':'pend'}">${{Y:'Yea',N:'Nay',P:'Present',V:'Not voting'}[x.c]}</span>${x.against?'<div class="fine">Against party majority</div>':''}</td><td>${esc(x.r.result)} <span class="fine">${x.r.tally[0]}–${x.r.tally[1]}</span></td></tr>`).join('')}</tbody></table></div>${more('v',Math.min(lim,f.length),f.length)}`;
+    return h;
+  }
+  if(L===null)return h+loading('bill lists');
+  if(L===false||!L[ui.mtab])return h+unavailable("This member's bill lists");
+  const tw=thisWeekByBill(),list=L[ui.mtab],q=norm(ui.vq).trim(),qs=squash(ui.vq);
+  const f=list.filter(b=>!q||norm(b.title+' '+b.pa).includes(q)||(qs&&squash(billLabel(b)).includes(qs)));
+  const lim=ui.lim[ui.mtab]||50,c=congNum();
+  h+=`<div class="controls" style="grid-template-columns:minmax(0,1fr)"><label for="vq">Search ${ui.mtab} bills<input id="vq" type="search" autocomplete="off" placeholder="Bill number, title words, or policy area" value="${esc(ui.vq)}"></label></div>
+  <p class="fine">${f.length} ${ui.mtab} bill${f.length===1?'':'s'} and resolutions in this Congress, newest first. Titles are official titles. Bill lists updated ${esc(fmt(L.updated))}.</p>
+  <ul class="hl">${f.slice(0,lim).map(b=>{const k=b.t+b.n,inw=tw[k];return `<li><a href="${inw?'#item-'+esc(inw):esc(billURL(b,c))}"><span class="t">${esc(b.title||billLabel(b))}</span><span class="m"><b>${esc(billLabel(b))}</b>${inw?'<span class="dot-sep">|</span><span class="chip house">On the floor this week</span>':''}<span class="dot-sep">|</span>Introduced ${esc(fmt(b.intro))}${b.pa?`<span class="dot-sep">|</span>${esc(b.pa)}`:''}${b.la?`<br>Latest: ${esc(fmt(b.lad))}: ${esc(b.la)}`:''}</span></a></li>`}).join('')}</ul>${more(ui.mtab,Math.min(lim,f.length),f.length)}`;
+  return h;
+}
+
+function lawsView(){
+  const R=recLaws();
+  let h=`<div class="front"><h1><span class="r">Laws:</span> ${esc((R&&R.label)||'This Congress')}</h1><p>Every bill that has become law in this Congress, newest first. Titles are official titles.</p></div>`;
+  if(R===null)return h+loading('the list of laws');
+  if(R===false)return h+unavailable('The list of laws');
+  const q=norm(ui.lq).trim(),qs=squash(ui.lq),c=R.congress||congNum();
+  const f=R.items.filter(l=>!q||norm(l.title).includes(q)||(qs&&(squash(billLabel(l)).includes(qs)||squash(l.law).includes(qs))));
+  h+=`<div class="controls" style="grid-template-columns:minmax(0,1fr)"><label for="lq">Search laws<input id="lq" type="search" autocomplete="off" placeholder="Law number, bill number, or title words" value="${esc(ui.lq)}"></label></div><p class="fine">${f.length} of ${R.items.length} laws.</p>`;
+  const by={};for(const l of f){const k=l.date?l.date.slice(0,7):'Date not listed';(by[k]=by[k]||[]).push(l)}
+  h+=Object.entries(by).map(([k,ls])=>`<section class="sect"><h2>${k.length===7?esc(new Date(k+'-15T12:00:00').toLocaleString('en-US',{month:'long',year:'numeric'})):esc(k)} <small>${ls.length}</small></h2><ul class="hl">${ls.map(l=>`<li><a href="${esc(billURL(l,c))}"><span class="t">${esc(l.title)}</span><span class="m"><b>${esc(l.kind)} ${esc(l.law)}</b><span class="dot-sep">|</span>${esc(billLabel(l))}${l.date?`<span class="dot-sep">|</span>Became law ${esc(fmt(l.date))}`:''}${l.origin?`<span class="dot-sep">|</span>Started in the ${esc(l.origin)}`:''}</span></a></li>`).join('')}</ul></section>`).join('')||'<div class="empty">No laws match.</div>';
+  return h;
+}
+
 /*GL*/
 function glossaryView(){return `<div class="front"><h1><span class="r">Glossary</span></h1><p>Plain-English meanings of the terms used on this site.</p></div><p class="fine" style="font-size:15px">Plain English definitions are editorial. Where a term is legal wording, the plain version keeps its full meaning.</p><label style="display:block;max-width:420px;margin:16px 0"><span class="fine">Search terms</span><input id="gq" type="search" autocomplete="off" placeholder="e.g. cloture" value="${esc(ui.gq)}"></label><div class="glgrid" id="glg">${GL.map(([t,d])=>`<div class="term${ui.gHit===t?' hit':''}" id="term-${esc(slug(t))}" data-t="${esc((t+' '+d).toLowerCase())}"><h3>${esc(t)}</h3><p>${esc(d)}</p></div>`).join('')}</div>`}
 const slug=t=>t.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
@@ -197,21 +319,23 @@ function sourcesView(){
 /* ---------- shell: left pane, toolbar, history, refresh ---------- */
 const ICON={week:'<path d="M4 6h16v14H4zM4 10h16M9 3v4M15 3v4"/>',votes:'<path d="M5 12l4 4 10-10"/>',glossary:'<path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h11"/>',sources:'<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>',about:'<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/>'};
 const svg=p=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
-const NAV=[['week','This week'],['votes','Votes'],['glossary','Glossary'],['sources','Sources'],['about','About']];
+const NAV=[['week','This week'],['members','Members'],['votes','Votes'],['laws','Laws'],['glossary','Glossary'],['sources','Sources'],['about','About']];
 function sideHTML(h,nav){
   const grp=ch=>{const g=items.filter(i=>i.ch===ch);return g.length?`<section class="rbox"><h3>${ch} Floor</h3><div class="rlist">`+g.map(i=>`<a href="#item-${esc(i.id)}"${h==='item-'+i.id?' aria-current="page"':''}>${esc(i.plain)}<small>${esc(i.num.replace(' (Senate amendment)',''))} · ${esc(status(i))}</small></a>`).join('')+`</div></section>`:''};
   return `<div class="dnav"><section class="rbox"><h3>Sections</h3><div class="rlist">${NAV.map(([k,l])=>`<a href="#${k}"${nav===k?' aria-current="page"':''}>${l}</a>`).join('')}</div></section></div>
   <div id="sideList">${grp('House')}${grp('Senate')}</div><div class="sidefoot">Data as of ${esc(D.asOfLabel)}</div>`;
 }
-const TITLES={week:'This week',votes:'Votes',glossary:'Glossary',sources:'Sources',about:'About'};
+const TITLES={week:'This week',members:'Members',votes:'Votes',laws:'Laws',glossary:'Glossary',sources:'Sources',about:'About'};
 const hist={stack:[],pos:-1};let curTitle='This week';
 function track(){const h=location.hash||'#week';if(hist.stack[hist.pos-1]===h)hist.pos--;else if(hist.stack[hist.pos+1]===h)hist.pos++;else if(hist.stack[hist.pos]!==h){hist.stack=hist.stack.slice(0,hist.pos+1);hist.stack.push(h);hist.pos++}
   $('tbBack').disabled=hist.pos<=0;$('tbFwd').disabled=hist.pos>=hist.stack.length-1}
 
-const routes={week:weekView,votes:votesView,glossary:glossaryView,sources:sourcesView,about:()=>`<div class="front"><h1><span class="r">About</span></h1><p>How this site works.</p></div><div class="prose">${aboutView()}</div>`};
+const routes={week:weekView,members:()=>membersView(),laws:lawsView,votes:votesView,glossary:glossaryView,sources:sourcesView,about:()=>`<div class="front"><h1><span class="r">About</span></h1><p>How this site works.</p></div><div class="prose">${aboutView()}</div>`};
 function render(keepFocus){
   const h=(location.hash||'#week').slice(1);let html,nav='week',title;
   if(h.startsWith('item-')){html=itemView(h.slice(5));const i=byId[h.slice(5)];title=i?i.num:'Item'}
+  else if(h==='members-house'||h==='members-senate'){html=membersView(h==='members-house'?'House':'Senate');nav='members';title='Members'}
+  else if(h.startsWith('member-')){if(ui.curMember!==h){ui.curMember=h;ui.mtab='votes';ui.vfil='all';ui.vq='';ui.lim={}}html=memberView(h.slice(7));nav='members';const mm=REC.members?.members.find(x=>x.id===h.slice(7));title=mm?mm.name:'Member'}
   else if(h.startsWith('vote-')){html=voteView(h.slice(5));nav='votes';const v=D.votes[h.slice(5)];title=v?`${v.ch} ${v.num}`:'Vote'}
   else{nav=routes[h]?h:'week';html=routes[nav]();title=TITLES[nav]}
   const home=nav==='week'&&!h.startsWith('item-');
@@ -225,7 +349,13 @@ function render(keepFocus){
   wire(h);
   if(!keepFocus){closeNav();if(location.hash&&location.hash!=='#week'){view.focus({preventScroll:true});scrollTo(0,0)}}
 }
+function keepInput(id,set){const el=$(id);if(!el)return;el.addEventListener('input',()=>{set(el.value);ui.lim={};const pos=el.selectionStart;render(true);const n=$(id);if(n){n.focus();n.setSelectionRange(pos,pos)}})}
 function wire(h){
+  view.querySelectorAll('[data-mtab]').forEach(b=>b.addEventListener('click',()=>{ui.mtab=b.dataset.mtab;ui.vq='';ui.lim={};render(true);view.querySelector(`[data-mtab="${ui.mtab}"]`)?.focus()}));
+  view.querySelectorAll('[data-vfil]').forEach(b=>b.addEventListener('click',()=>{ui.vfil=b.dataset.vfil;ui.lim={};render(true);view.querySelector(`[data-vfil="${ui.vfil}"]`)?.focus()}));
+  view.querySelectorAll('[data-more]').forEach(b=>b.addEventListener('click',()=>{const k=b.dataset.more;ui.lim[k]=(ui.lim[k]||50)+100;render(true)}));
+  const mst=$('mst');if(mst)mst.addEventListener('change',()=>{ui.mstate=mst.value;render(true);$('mst').focus()});
+  keepInput('mq',v=>ui.mq=v);keepInput('vq',v=>ui.vq=v);keepInput('lq',v=>ui.lq=v);
   view.querySelectorAll('[data-day]').forEach(b=>b.addEventListener('click',()=>{const d=b.dataset.day;ui.day=d==='all'?null:+d;render(true);view.querySelector(`[data-day="${d}"]`)?.focus()}));
   view.querySelectorAll('[data-ch]').forEach(b=>b.addEventListener('click',()=>{ui.ch=b.dataset.ch;render(true);view.querySelector(`[data-ch="${ui.ch}"]`).focus()}));
   const gq=$('gq');if(gq){const ap=()=>{const t=gq.value.trim().toLowerCase();ui.gq=gq.value;document.querySelectorAll('#glg .term').forEach(e=>e.hidden=!!t&&!e.dataset.t.includes(t))};gq.addEventListener('input',ap);ap();
@@ -240,7 +370,8 @@ function wire(h){
       const sen=(D.rosters?.senate||[]).filter(r=>r[2]===s),rep=H.filter(r=>!fd.value||r[3]===fd.value);
       const ks=Object.keys(D.votes).sort((a,b)=>(D.votes[b].date+D.votes[b].time).localeCompare(D.votes[a].date+D.votes[a].time)).slice(0,6);
       const voteOf=(r,ch)=>ks.filter(k=>D.votes[k].ch===ch&&M[k]).map(k=>{const m=M[k].find(x=>(r[4]&&x[4])?x[4]===r[4]:(x[0]===r[0]&&x[2]===s));return `<a href="#vote-${esc(k)}">${esc(D.votes[k].num)}</a>: ${m?esc(VN[m[3]]):'n/a'}`}).join(' · ')||'<span class="fine">No recorded votes on file</span>';
-      const row=(r,ch,role)=>`<tr><td><b>${esc(r[0])}</b></td><td>${pty(r[1])}</td><td>${esc(role)}</td><td>${voteOf(r,ch)}</td></tr>`;
+      const RM=recMembers()||null;const mid=(r,ch)=>{if(!RM)return null;const x=RM.members.find(m=>m.chamber===ch&&(ch==='House'?m.id===r[4]:(m.last===r[0]&&m.state===r[2])));return x?x.id:null};
+      const row=(r,ch,role)=>`<tr><td><b>${mid(r,ch)?`<a href="#member-${esc(mid(r,ch))}">${esc(r[0])}</a>`:esc(r[0])}</b></td><td>${pty(r[1])}</td><td>${esc(role)}</td><td>${voteOf(r,ch)}</td></tr>`;
       out.innerHTML=`<div class="tblwrap scroll"><table class="stack"><thead><tr><th>Member</th><th>Party</th><th>Seat</th><th>Recent votes</th></tr></thead><tbody>${sen.map(r=>row(r,'Senate','Senator')).join('')}${rep.map(r=>row(r,'House',r[3]==='0'||r[3]==='00'?'Representative, at large':'Representative, District '+r[3])).join('')}</tbody></table></div>`};
     f.addEventListener('change',draw);fd.addEventListener('change',draw);
     if(ui.fms){const [st,di]=ui.fms.split('|');ui.fms='';f.value=st;draw();if(di){fd.value=di;draw()}$('fmsOut').scrollIntoView({block:'center'})}}
@@ -293,7 +424,7 @@ window.addEventListener('offline',()=>toast('You are offline. Showing the last d
 
 /* ---------- site search (runs in the browser; nothing is sent anywhere) ---------- */
 let IDX=null;
-const STN={"AL":"Alabama","AK":"Alaska","AZ":"Arizona","AR":"Arkansas","CA":"California","CO":"Colorado","CT":"Connecticut","DE":"Delaware","FL":"Florida","GA":"Georgia","HI":"Hawaii","ID":"Idaho","IL":"Illinois","IN":"Indiana","IA":"Iowa","KS":"Kansas","KY":"Kentucky","LA":"Louisiana","ME":"Maine","MD":"Maryland","MA":"Massachusetts","MI":"Michigan","MN":"Minnesota","MS":"Mississippi","MO":"Missouri","MT":"Montana","NE":"Nebraska","NV":"Nevada","NH":"New Hampshire","NJ":"New Jersey","NM":"New Mexico","NY":"New York","NC":"North Carolina","ND":"North Dakota","OH":"Ohio","OK":"Oklahoma","OR":"Oregon","PA":"Pennsylvania","RI":"Rhode Island","SC":"South Carolina","SD":"South Dakota","TN":"Tennessee","TX":"Texas","UT":"Utah","VT":"Vermont","VA":"Virginia","WA":"Washington","WV":"West Virginia","WI":"Wisconsin","WY":"Wyoming","DC":"District of Columbia","PR":"Puerto Rico","GU":"Guam","VI":"U.S. Virgin Islands","AS":"American Samoa","MP":"Northern Mariana Islands"};
+const STN={"AL":"Alabama","AK":"Alaska","AZ":"Arizona","AR":"Arkansas","CA":"California","CO":"Colorado","CT":"Connecticut","DE":"Delaware","FL":"Florida","GA":"Georgia","HI":"Hawaii","ID":"Idaho","IL":"Illinois","IN":"Indiana","IA":"Iowa","KS":"Kansas","KY":"Kentucky","LA":"Louisiana","ME":"Maine","MD":"Maryland","MA":"Massachusetts","MI":"Michigan","MN":"Minnesota","MS":"Mississippi","MO":"Missouri","MT":"Montana","NE":"Nebraska","NV":"Nevada","NH":"New Hampshire","NJ":"New Jersey","NM":"New Mexico","NY":"New York","NC":"North Carolina","ND":"North Dakota","OH":"Ohio","OK":"Oklahoma","OR":"Oregon","PA":"Pennsylvania","RI":"Rhode Island","SC":"South Carolina","SD":"South Dakota","TN":"Tennessee","TX":"Texas","UT":"Utah","VT":"Vermont","VA":"Virginia","WA":"Washington","WV":"West Virginia","WI":"Wisconsin","WY":"Wyoming","DC":"District of Columbia","PR":"Puerto Rico","GU":"Guam","VI":"U.S. Virgin Islands","AS":"American Samoa","AQ":"American Samoa","MP":"Northern Mariana Islands"};
 const norm=t=>String(t??'').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'');
 const squash=t=>norm(t).replace(/[^a-z0-9]/g,'');
 function buildIndex(){
@@ -304,6 +435,8 @@ function buildIndex(){
   const seen=new Set();
   for(const r of(D.rosters?.senate||[])){const key='S'+r[0]+r[2];if(seen.has(key))continue;seen.add(key);add({kind:'Member',k:'Senator',title:`${r[0]} (${r[1]}-${r[2]})`,sub:`Senator from ${STN[r[2]]||r[2]} · ${PN[r[1]]||r[1]}`,extra:'senator senate '+r[2]+' '+(STN[r[2]]||''),go:{fms:r[2]},w:1})}
   for(const r of(D.rosters?.house||[]))add({kind:'Member',k:'Representative',title:`${r[0]} (${r[1]}-${r[2]}${r[3]&&r[3]!=='0'?'-'+r[3]:''})`,sub:`Representative, ${STN[r[2]]||r[2]} ${r[3]==='0'||r[3]==='00'?'at large':'District '+r[3]} · ${PN[r[1]]||r[1]}`,extra:'representative house '+r[2]+' '+(STN[r[2]]||''),go:{fms:r[2]+'|'+r[3]},w:1});
+  if(REC.members){out.splice(0,out.length,...out.filter(o=>o.kind!=='Member'));for(const m of REC.members.members)add({kind:'Member',k:m.chamber==='Senate'?'Senator':'Representative',title:`${m.name} (${m.party}-${m.state}${m.chamber==='House'&&m.district!=='0'?'-'+m.district:''})`,sub:seat(m)+' · '+(PN[m.party]||m.party),extra:m.chamber+' '+m.state+' '+(STN[m.state]||''),href:'#member-'+m.id,w:1})}
+  if(REC.laws)for(const l of REC.laws.items)add({kind:'Law',k:'Law',title:l.title,sub:`${l.kind} ${l.law} · ${billLabel(l)} · Became law ${fmt(l.date)}`,num:billLabel(l)+' '+l.law,extra:'law',href:'#laws',w:2});
   for(const[t,d]of GL)add({kind:'Term',k:'Glossary',title:t,sub:d,go:{term:t},w:2});
   for(const[k,l]of NAV)add({kind:'Page',k:'Page',title:l,sub:{week:"This week's floor schedule",votes:'Recorded votes and member lookup',glossary:'Plain-English definitions',sources:'Every source used, and what is not verified',about:'How this site works'}[k],href:'#'+k,w:1});
   return out;
@@ -331,15 +464,16 @@ const sb=$('sb'),sl=$('sbList');let sel=-1,shown=[];
 function openRes(o){
   closeRes();sb.blur();
   if(o.go?.term){ui.gq=o.go.term;ui.gHit=o.go.term;if(location.hash==='#glossary')render(true);else location.hash='#glossary';return}
+  if(o.kind==='Law'){ui.lq=o.num.split(' ').slice(-1)[0];if(location.hash==='#laws')render(true);else location.hash='#laws';return}
   if(o.go?.fms){ui.fms=o.go.fms;if(location.hash==='#votes')render(true);else location.hash='#votes';return}
   if(location.hash===o.href)render();else location.hash=o.href;
 }
 function drawRes(){
   const q=sb.value.trim();
   if(!q){closeRes();return}
-  const all=runSearch(q),LIM={Bill:8,Vote:6,Member:6,Term:5,Page:3},groups={};
+  const all=runSearch(q),LIM={Bill:8,Vote:6,Member:6,Law:5,Term:5,Page:3},groups={};
   for(const o of all){(groups[o.kind]=groups[o.kind]||[]);if(groups[o.kind].length<LIM[o.kind])groups[o.kind].push(o)}
-  const base=['Bill','Vote','Member','Term','Page'];const order=base.filter(k=>groups[k]).sort((a,b)=>(groups[b][0].sc-groups[a][0].sc)||(base.indexOf(a)-base.indexOf(b)));const names={Bill:'Bills and nominations',Vote:'Votes',Member:'Members of Congress',Term:'Glossary',Page:'Pages'};
+  const base=['Bill','Vote','Member','Law','Term','Page'];const order=base.filter(k=>groups[k]).sort((a,b)=>(groups[b][0].sc-groups[a][0].sc)||(base.indexOf(a)-base.indexOf(b)));const names={Bill:'Bills and nominations',Vote:'Votes',Member:'Members of Congress',Law:'Laws',Term:'Glossary',Page:'Pages'};
   shown=order.flatMap(k=>groups[k]||[]);sel=shown.length?0:-1;
   let n=-1;
   sl.innerHTML=shown.length?order.filter(k=>groups[k]).map(k=>`<h5 aria-hidden="true">${names[k]}</h5>`+groups[k].map(o=>{n++;return `<div role="option" id="sbo-${n}" data-n="${n}" aria-selected="${n===sel}"><span class="k">${esc(o.k)}</span><span><b>${hl(o.title,q)}</b><small>${hl(o.sub,q)}</small></span></div>`}).join('')).join('')+`<div class="foot" aria-hidden="true">${all.length} match${all.length===1?'':'es'} · Enter to open · Esc to close</div>`
@@ -349,7 +483,7 @@ function drawRes(){
 function move(d){if(!shown.length)return;sel=(sel+d+shown.length)%shown.length;sl.querySelectorAll('[role=option]').forEach(e=>e.setAttribute('aria-selected',String(+e.dataset.n===sel)));const el=$('sbo-'+sel);sb.setAttribute('aria-activedescendant','sbo-'+sel);el?.scrollIntoView({block:'nearest'})}
 function closeRes(){sl.hidden=true;sb.setAttribute('aria-expanded','false');sb.removeAttribute('aria-activedescendant')}
 sb.addEventListener('input',drawRes);
-sb.addEventListener('focus',()=>{if(sb.value.trim())drawRes()});
+sb.addEventListener('focus',()=>{recMembers();recLaws();if(sb.value.trim())drawRes()});
 sb.addEventListener('keydown',e=>{
   if(e.key==='ArrowDown'){e.preventDefault();if(sl.hidden)drawRes();else move(1)}
   else if(e.key==='ArrowUp'){e.preventDefault();move(-1)}

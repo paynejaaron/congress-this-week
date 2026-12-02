@@ -1,0 +1,1365 @@
+{
+ "congress": 119,
+ "label": "119th Congress",
+ "items": [
+  {
+   "law": "119-149",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "8552",
+   "title": "Veterans’ Compensation Cost-of-Living Adjustment Act of 2026",
+   "date": "2026-11-23",
+   "origin": "House"
+  },
+  {
+   "law": "119-148",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "4930",
+   "title": "To expand the sharing of information with respect to suspected violations of intellectual property rights in trade.",
+   "date": "2026-11-23",
+   "origin": "House"
+  },
+  {
+   "law": "119-147",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "1550",
+   "title": "Strengthening America’s Turning Point Act",
+   "date": "2026-11-23",
+   "origin": "House"
+  },
+  {
+   "law": "119-146",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "10159",
+   "title": "To authorize the Secretary of the Army to convey to the State of North Carolina a certain parcel of real property located at Fort Bragg, North Carolina, on which the State shall construct a veterans’ State home, and for other purposes.",
+   "date": "2026-11-20",
+   "origin": "House"
+  },
+  {
+   "law": "119-145",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "8352",
+   "title": "Criminal History Access Act of 2026",
+   "date": "2026-11-20",
+   "origin": "House"
+  },
+  {
+   "law": "119-144",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "5284",
+   "title": "Claiming Age Clarity Act",
+   "date": "2026-11-20",
+   "origin": "House"
+  },
+  {
+   "law": "119-143",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "10167",
+   "title": "Common Cents Act",
+   "date": "2026-11-20",
+   "origin": "House"
+  },
+  {
+   "law": "119-142",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "7730",
+   "title": "Bankruptcy Threshold Adjustment Act",
+   "date": "2026-11-10",
+   "origin": "House"
+  },
+  {
+   "law": "119-141",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "1945",
+   "title": "America's National Churchill Museum National Historic Landmark Act",
+   "date": "2026-11-10",
+   "origin": "House"
+  },
+  {
+   "law": "119-140",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "1703",
+   "title": "Choices for Increased Mobility Act of 2026",
+   "date": "2026-11-10",
+   "origin": "House"
+  },
+  {
+   "law": "119-139",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "997",
+   "title": "National Taxpayer Advocate Enhancement Act of 2025",
+   "date": "2026-11-10",
+   "origin": "House"
+  },
+  {
+   "law": "119-138",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "8205",
+   "title": "Accelerating Access to Critical Therapies for ALS Reauthorization Act of 2026",
+   "date": "2026-11-03",
+   "origin": "House"
+  },
+  {
+   "law": "119-137",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "1744",
+   "title": "United States Commission on International Religious Freedom Reauthorization Act of 2026",
+   "date": "2026-11-03",
+   "origin": "House"
+  },
+  {
+   "law": "119-136",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "7022",
+   "title": "Mystic Alerts Act",
+   "date": "2026-10-22",
+   "origin": "House"
+  },
+  {
+   "law": "119-135",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "952",
+   "title": "Reversionary Interest Conveyance Act",
+   "date": "2026-10-22",
+   "origin": "House"
+  },
+  {
+   "law": "119-134",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "7831",
+   "title": "License to Drill Act",
+   "date": "2026-10-20",
+   "origin": "House"
+  },
+  {
+   "law": "119-133",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "6380",
+   "title": "Chiricahua National Park Act",
+   "date": "2026-10-20",
+   "origin": "House"
+  },
+  {
+   "law": "119-132",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "4467",
+   "title": "Vicksburg National Military Park Boundary Modification Act",
+   "date": "2026-10-20",
+   "origin": "House"
+  },
+  {
+   "law": "119-131",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "4307",
+   "title": "Enhancing Detection of Human Trafficking Act",
+   "date": "2026-10-20",
+   "origin": "House"
+  },
+  {
+   "law": "119-130",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "3620",
+   "title": "Southcentral Foundation Land Transfer Act of 2025",
+   "date": "2026-10-20",
+   "origin": "House"
+  },
+  {
+   "law": "119-129",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "2481",
+   "title": "Romance Scam Prevention Act",
+   "date": "2026-10-20",
+   "origin": "House"
+  },
+  {
+   "law": "119-128",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "2388",
+   "title": "Lower Elwha Klallam Tribe Project Lands Restoration Act",
+   "date": "2026-10-20",
+   "origin": "House"
+  },
+  {
+   "law": "119-127",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "1721",
+   "title": "Critical Infrastructure Manufacturing Feasibility Act",
+   "date": "2026-10-20",
+   "origin": "House"
+  },
+  {
+   "law": "119-126",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "837",
+   "title": "To require the Secretary of Agriculture to convey the Pleasant Valley Ranger District Administrative Site to Gila County, Arizona.",
+   "date": "2026-10-20",
+   "origin": "House"
+  },
+  {
+   "law": "119-125",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "227",
+   "title": "Clergy Act",
+   "date": "2026-10-20",
+   "origin": "House"
+  },
+  {
+   "law": "119-124",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "2403",
+   "title": "Retire through Ownership Act",
+   "date": "2026-10-15",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-123",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "283",
+   "title": "Illegal Red Snapper and Tuna Enforcement Act",
+   "date": "2026-10-15",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-122",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "240",
+   "title": "Crow Tribe Water Rights Settlement Amendments Act of 2025",
+   "date": "2026-10-15",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-121",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "195",
+   "title": "American Music Tourism Act of 2025",
+   "date": "2026-10-09",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-120",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "766",
+   "title": "Billion Dollar Boondoggle Act of 2025",
+   "date": "2026-10-07",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-119",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "5345",
+   "title": "Improving Social Security’s Service to Victims of Identity Theft Act",
+   "date": "2026-10-07",
+   "origin": "House"
+  },
+  {
+   "law": "119-118",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "2398",
+   "title": "Kay Hagan Tick Reauthorization Act",
+   "date": "2026-09-30",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-117",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "790",
+   "title": "A bill to redesignate the National Historic Trails Interpretive Center in Casper, Wyoming, as the \"Barbara L. Cubin National Historic Trails Interpretive Center\".",
+   "date": "2026-09-25",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-116",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "759",
+   "title": "Modernizing Access to Our Public Oceans Act",
+   "date": "2026-09-25",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-115",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "603",
+   "title": "A bill to designate the General George C. Marshall House, in the Commonwealth of Virginia, as an affiliated area of the National Park System, and for other purposes.",
+   "date": "2026-09-25",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-114",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "550",
+   "title": "A bill to provide for the equitable settlement of certain Indian land disputes regarding land in Illinois, and for other purposes.",
+   "date": "2026-09-25",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-113",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "7250",
+   "title": "To reauthorize the Fort Peck Reservation Rural Water System Act of 2000.",
+   "date": "2026-09-25",
+   "origin": "House"
+  },
+  {
+   "law": "119-112",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "3657",
+   "title": "Hydropower Licensing Transparency Act",
+   "date": "2026-09-25",
+   "origin": "House"
+  },
+  {
+   "law": "119-111",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "5334",
+   "title": "Lindsey O. Graham Sanctioning Russia and Iran Act of 2026",
+   "date": "2026-09-18",
+   "origin": "House"
+  },
+  {
+   "law": "119-110",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "307",
+   "title": "Prison Staff Safety Enhancement Act",
+   "date": "2026-09-16",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-109",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "32",
+   "title": "LACA",
+   "date": "2026-09-16",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-108",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "5366",
+   "title": "Doug LaMalfa Federal Disaster Tax Relief Certainty Act",
+   "date": "2026-09-11",
+   "origin": "House"
+  },
+  {
+   "law": "119-107",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "2196",
+   "title": "National Emergency Medical Services Memorial Extension Act",
+   "date": "2026-09-11",
+   "origin": "House"
+  },
+  {
+   "law": "119-106",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "2069",
+   "title": "Stop Secret Spending Act of 2025",
+   "date": "2026-09-11",
+   "origin": "House"
+  },
+  {
+   "law": "119-105",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "1276",
+   "title": "To remove restrictions from a parcel of land in Paducah, Kentucky.",
+   "date": "2026-09-11",
+   "origin": "House"
+  },
+  {
+   "law": "119-104",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "858",
+   "title": "Hershel ‘Woody' Williams National Medal of Honor Monument Location Act",
+   "date": "2026-09-10",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-103",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "6500",
+   "title": "Continuing Appropriations and Extensions Act, 2027",
+   "date": "2026-09-02",
+   "origin": "House"
+  },
+  {
+   "law": "119-102",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "629",
+   "title": "Emergency Conservation Program Improvement Act of 2025",
+   "date": "2026-07-12",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-101",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "6644",
+   "title": "21st Century ROAD to Housing Act",
+   "date": "2026-07-11",
+   "origin": "House"
+  },
+  {
+   "law": "119-100",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "1003",
+   "title": "Lulu’s Law",
+   "date": "2026-06-26",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-99",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "254",
+   "title": "ARTIST Act",
+   "date": "2026-06-12",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-98",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "2",
+   "title": "Secure America Act",
+   "date": "2026-06-10",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-97",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "2393",
+   "title": "Fiscal Year 2025 Veterans Affairs Major Medical Facility Authorization Act",
+   "date": "2026-06-09",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-96",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "3490",
+   "title": "Gerald E. Connolly Esophageal Cancer Awareness Act of 2025",
+   "date": "2026-06-09",
+   "origin": "House"
+  },
+  {
+   "law": "119-95",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "4530",
+   "title": "A bill to amend chapters 83 and 84 of title 5, United States Code, to authorize an increase of the retirement age for members of the Capitol Police.",
+   "date": "2026-05-29",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-94",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "3497",
+   "title": "Medal of Sacrifice Act",
+   "date": "2026-05-28",
+   "origin": "House"
+  },
+  {
+   "law": "119-93",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "2815",
+   "title": "Cape Fox Land Entitlement Finalization Act of 2025",
+   "date": "2026-05-19",
+   "origin": "House"
+  },
+  {
+   "law": "119-92",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "2066",
+   "title": "Investing in All of America Act of 2025",
+   "date": "2026-05-19",
+   "origin": "House"
+  },
+  {
+   "law": "119-91",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "972",
+   "title": "Sloan Canyon Conservation and Lateral Pipeline Act",
+   "date": "2026-05-19",
+   "origin": "House"
+  },
+  {
+   "law": "119-90",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "1020",
+   "title": "A bill to require the Federal Energy Regulatory Commission to extend the time period during which licensees are required to commence construction of certain hydropower projects.",
+   "date": "2026-05-11",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-89",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "98",
+   "title": "Rural Broadband Protection Act of 2025",
+   "date": "2026-05-11",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-88",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "723",
+   "title": "Tribal Trust Land Homeownership Act of 2025",
+   "date": "2026-05-04",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-87",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "4465",
+   "title": "A bill to amend the FISA Amendments Act of 2008 to extend the authorities of title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes.",
+   "date": "2026-04-30",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-86",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "7147",
+   "title": "Homeland Security and Further Additional Continuing Appropriations Act, 2026.",
+   "date": "2026-04-30",
+   "origin": "House"
+  },
+  {
+   "law": "119-85",
+   "kind": "Public Law",
+   "t": "HJRES",
+   "n": "140",
+   "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to Public Land Order No. 7917 for Withdrawal of Federal Lands; Cook, Lake, and Saint Louis Counties, MN.",
+   "date": "2026-04-27",
+   "origin": "House"
+  },
+  {
+   "law": "119-84",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "8322",
+   "title": "To amend the FISA Amendments Act of 2008 to extend the authorities of title VII of the Foreign Intelligence Surveillance Act of 1978 through April 30, 2026, and for other purposes.",
+   "date": "2026-04-18",
+   "origin": "House"
+  },
+  {
+   "law": "119-83",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "3971",
+   "title": "Small Business Innovation and Economic Security Act",
+   "date": "2026-04-13",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-82",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "1884",
+   "title": "Holocaust Expropriated Art Recovery Act of 2025",
+   "date": "2026-04-13",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-81",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "7211",
+   "title": "To authorize the President to award the Medal of Honor to John W. Ripley for acts of valor during the Vietnam War, and for other purposes.",
+   "date": "2026-03-26",
+   "origin": "House"
+  },
+  {
+   "law": "119-80",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "4138",
+   "title": "A bill to waive the 60-day notice requirement for the posthumous honorary promotion of Captain Cody Khork, United States Army.",
+   "date": "2026-03-20",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-79",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "3705",
+   "title": "Semiquincentennial Congressional Time Capsule Act",
+   "date": "2026-02-18",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-78",
+   "kind": "Public Law",
+   "t": "HJRES",
+   "n": "142",
+   "title": "Disapproving the action of the District of Columbia Council in approving the D.C. Income and Franchise Tax Conformity and Revision Temporary Amendment Act of 2025.",
+   "date": "2026-02-18",
+   "origin": "House"
+  },
+  {
+   "law": "119-77",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "269",
+   "title": "Ending Improper Payments to Deceased People Act",
+   "date": "2026-02-10",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-76",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "3424",
+   "title": "Bankruptcy Administration Improvement Act of 2025",
+   "date": "2026-02-06",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-75",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "7148",
+   "title": "Consolidated Appropriations Act, 2026",
+   "date": "2026-02-03",
+   "origin": "House"
+  },
+  {
+   "law": "119-74",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "6938",
+   "title": "Commerce, Justice, Science; Energy and Water Development; and Interior and Environment Appropriations Act, 2026",
+   "date": "2026-01-23",
+   "origin": "House"
+  },
+  {
+   "law": "119-73",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "4323",
+   "title": "Trafficking Survivors Relief Act",
+   "date": "2026-01-23",
+   "origin": "House"
+  },
+  {
+   "law": "119-72",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "4446",
+   "title": "FAST VETS Act",
+   "date": "2026-01-20",
+   "origin": "House"
+  },
+  {
+   "law": "119-71",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "1823",
+   "title": "VA Budget Shortfall Accountability Act",
+   "date": "2026-01-20",
+   "origin": "House"
+  },
+  {
+   "law": "119-70",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "224",
+   "title": "Disabled Veterans Housing Support Act",
+   "date": "2026-01-20",
+   "origin": "House"
+  },
+  {
+   "law": "119-69",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "222",
+   "title": "Whole Milk for Healthy Kids Act of 2025",
+   "date": "2026-01-14",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-68",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "1043",
+   "title": "La Paz County Solar Energy and Job Creation Act",
+   "date": "2026-02-11",
+   "origin": "House"
+  },
+  {
+   "law": "119-67",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "2878",
+   "title": "Great Lakes Fishery Research Reauthorization Act",
+   "date": "2025-12-26",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-66",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "284",
+   "title": "Congressional Award Program Reauthorization Act",
+   "date": "2025-12-26",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-65",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "216",
+   "title": "Save Our Seas 2.0 Amendments Act",
+   "date": "2025-12-26",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-64",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "1491",
+   "title": "Disaster Related Extension of Deadlines Act",
+   "date": "2025-12-26",
+   "origin": "House"
+  },
+  {
+   "law": "119-63",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "410",
+   "title": "Alaska Native Vietnam Era Veterans Land Allotment Extension Act of 2025",
+   "date": "2025-12-26",
+   "origin": "House"
+  },
+  {
+   "law": "119-62",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "187",
+   "title": "MAPWaters Act of 2025",
+   "date": "2025-12-26",
+   "origin": "House"
+  },
+  {
+   "law": "119-61",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "165",
+   "title": "Wounded Knee Massacre Memorial and Sacred Site Act",
+   "date": "2025-12-19",
+   "origin": "House"
+  },
+  {
+   "law": "119-60",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "1071",
+   "title": "National Defense Authorization Act for Fiscal Year 2026",
+   "date": "2025-12-18",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-59",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "2283",
+   "title": "A bill to designate the facility of the United States Postal Service located at 201 West Oklahoma Avenue in Guthrie, Oklahoma, as the \"Oscar J. Upham Post Office\".",
+   "date": "2025-12-18",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-58",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "356",
+   "title": "Secure Rural Schools Reauthorization Act of 2025",
+   "date": "2025-12-18",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-57",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "616",
+   "title": "Foundation of the Federal Bar Association Charter Amendments Act of 2025",
+   "date": "2025-12-12",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-56",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "1912",
+   "title": "Veteran Fraud Reimbursement Act of 2025",
+   "date": "2025-12-12",
+   "origin": "House"
+  },
+  {
+   "law": "119-55",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "983",
+   "title": "Montgomery GI Bill Selected Reserves Tuition Fairness Act of 2025",
+   "date": "2025-12-12",
+   "origin": "House"
+  },
+  {
+   "law": "119-54",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "970",
+   "title": "Fairness for Servicemembers and their Families Act of 2025",
+   "date": "2025-12-12",
+   "origin": "House"
+  },
+  {
+   "law": "119-53",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "452",
+   "title": "Miracle on Ice Congressional Gold Medal Act",
+   "date": "2025-12-12",
+   "origin": "House"
+  },
+  {
+   "law": "119-52",
+   "kind": "Public Law",
+   "t": "HJRES",
+   "n": "131",
+   "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to Coastal Plain Oil and Gas Leasing Program Record of Decision.",
+   "date": "2025-12-11",
+   "origin": "House"
+  },
+  {
+   "law": "119-51",
+   "kind": "Public Law",
+   "t": "HJRES",
+   "n": "130",
+   "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to Buffalo Field Office Record of Decision and Approved Resource Management Plan Amendment.",
+   "date": "2025-12-11",
+   "origin": "House"
+  },
+  {
+   "law": "119-50",
+   "kind": "Public Law",
+   "t": "HJRES",
+   "n": "106",
+   "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to \"Central Yukon Record of Decision and Approved Resource Management Plan\".",
+   "date": "2025-12-11",
+   "origin": "House"
+  },
+  {
+   "law": "119-49",
+   "kind": "Public Law",
+   "t": "HJRES",
+   "n": "105",
+   "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to \"North Dakota Field Office Record of Decision and Approved Resource Management Plan\".",
+   "date": "2025-12-11",
+   "origin": "House"
+  },
+  {
+   "law": "119-48",
+   "kind": "Public Law",
+   "t": "HJRES",
+   "n": "104",
+   "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to \"Miles City Field Office Record of Decision and Approved Resource Management Plan Amendment\".",
+   "date": "2025-12-11",
+   "origin": "House"
+  },
+  {
+   "law": "119-47",
+   "kind": "Public Law",
+   "t": "SJRES",
+   "n": "80",
+   "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to \"National Petroleum Reserve in Alaska Integrated Activity Plan Record of Decision\".",
+   "date": "2025-12-05",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-46",
+   "kind": "Public Law",
+   "t": "HJRES",
+   "n": "133",
+   "title": "Requesting the Secretary of the Interior to authorize unique and one-time arrangements for displays on the National Mall and the Washington Monument during the period beginning on December 31, 2025, and ending on January 5, 2026.",
+   "date": "2025-12-02",
+   "origin": "House"
+  },
+  {
+   "law": "119-45",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "1512",
+   "title": "Taiwan Assurance Implementation Act",
+   "date": "2025-12-02",
+   "origin": "House"
+  },
+  {
+   "law": "119-44",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "2483",
+   "title": "SUPPORT for Patients and Communities Reauthorization Act of 2025",
+   "date": "2025-12-01",
+   "origin": "House"
+  },
+  {
+   "law": "119-43",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "695",
+   "title": "Medal of Honor Act",
+   "date": "2025-12-01",
+   "origin": "House"
+  },
+  {
+   "law": "119-42",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "2392",
+   "title": "Veterans’ Compensation Cost-of-Living Adjustment Act of 2025",
+   "date": "2025-11-25",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-41",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "260",
+   "title": "Bottles and Breastfeeding Equipment Screening Enhancement Act",
+   "date": "2025-11-25",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-40",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "2316",
+   "title": "Wetlands Conservation and Access Improvement Act of 2025",
+   "date": "2025-11-25",
+   "origin": "House"
+  },
+  {
+   "law": "119-39",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "998",
+   "title": "Internal Revenue Service Math and Taxpayer Help Act",
+   "date": "2025-11-25",
+   "origin": "House"
+  },
+  {
+   "law": "119-38",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "4405",
+   "title": "Epstein Files Transparency Act",
+   "date": "2025-11-19",
+   "origin": "House"
+  },
+  {
+   "law": "119-37",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "5371",
+   "title": "Continuing Appropriations, Agriculture, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2026",
+   "date": "2025-11-12",
+   "origin": "House"
+  },
+  {
+   "law": "119-36",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "2808",
+   "title": "Homebuyers Privacy Protection Act",
+   "date": "2025-09-05",
+   "origin": "House"
+  },
+  {
+   "law": "119-35",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "2170",
+   "title": "To name the Department of Veterans Affairs community-based outpatient clinic in Toms River, New Jersey, the Leonard G. 'Bud' Lomell, VA Clinic, and for other purposes.",
+   "date": "2025-09-05",
+   "origin": "House"
+  },
+  {
+   "law": "119-34",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "1316",
+   "title": "Maintaining American Superiority by Improving Export Control Transparency Act",
+   "date": "2025-08-19",
+   "origin": "House"
+  },
+  {
+   "law": "119-33",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "423",
+   "title": "PRO Veterans Act of 2025",
+   "date": "2025-08-14",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-32",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "201",
+   "title": "ACES Act of 2025",
+   "date": "2025-08-14",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-31",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "1815",
+   "title": "VA Home Loan Program Reform Act",
+   "date": "2025-07-30",
+   "origin": "House"
+  },
+  {
+   "law": "119-30",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "1596",
+   "title": "Jocelyn Nungaray National Wildlife Refuge Act",
+   "date": "2025-07-24",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-29",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "517",
+   "title": "Filing Relief for Natural Disasters Act",
+   "date": "2025-07-24",
+   "origin": "House"
+  },
+  {
+   "law": "119-28",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "4",
+   "title": "Rescissions Act of 2025",
+   "date": "2025-07-24",
+   "origin": "House"
+  },
+  {
+   "law": "119-27",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "1582",
+   "title": "GENIUS Act",
+   "date": "2025-07-18",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-26",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "331",
+   "title": "HALT Fentanyl Act",
+   "date": "2025-07-16",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-25",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "2215",
+   "title": "Salem Maritime National Historical Park Redesignation and Boundary Study Act",
+   "date": "2025-07-15",
+   "origin": "House"
+  },
+  {
+   "law": "119-24",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "618",
+   "title": "Apex Area Technical Corrections Act",
+   "date": "2025-07-15",
+   "origin": "House"
+  },
+  {
+   "law": "119-23",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "43",
+   "title": "Alaska Native Village Municipal Lands Restoration Act of 2025",
+   "date": "2025-07-07",
+   "origin": "House"
+  },
+  {
+   "law": "119-22",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "42",
+   "title": "Alaska Native Settlement Trust Eligibility Act",
+   "date": "2025-07-07",
+   "origin": "House"
+  },
+  {
+   "law": "119-21",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "1",
+   "title": "An act to provide for reconciliation pursuant to title II of H. Con. Res. 14.",
+   "date": "2025-07-04",
+   "origin": "House"
+  },
+  {
+   "law": "119-20",
+   "kind": "Public Law",
+   "t": "SJRES",
+   "n": "31",
+   "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"Review of Final Rule Reclassification of Major Sources as Area Sources Under Section 112 of the Clean Air Act\".",
+   "date": "2025-06-20",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-19",
+   "kind": "Public Law",
+   "t": "SJRES",
+   "n": "13",
+   "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Office of the Comptroller of the Currency of the Department of the Treasury relating to the review of applications under the Bank Merger Act.",
+   "date": "2025-06-20",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-18",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "160",
+   "title": "Aerial Firefighting Enhancement Act of 2025",
+   "date": "2025-06-12",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-17",
+   "kind": "Public Law",
+   "t": "HJRES",
+   "n": "89",
+   "title": "Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine and Nonroad Engine Pollution Control Standards; The 'Omnibus' Low NOX Regulation; Waiver of Preemption; Notice of Decision\".",
+   "date": "2025-06-12",
+   "origin": "House"
+  },
+  {
+   "law": "119-16",
+   "kind": "Public Law",
+   "t": "HJRES",
+   "n": "88",
+   "title": "Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine Pollution Control Standards; Advanced Clean Cars II; Waiver of Preemption; Notice of Decision\".",
+   "date": "2025-06-12",
+   "origin": "House"
+  },
+  {
+   "law": "119-15",
+   "kind": "Public Law",
+   "t": "HJRES",
+   "n": "87",
+   "title": "Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine Pollution Control Standards; Heavy-Duty Vehicle and Engine Emission Warranty and Maintenance Provisions; Advanced Clean Trucks; Zero Emission Airport Shuttle; Zero-Emission Power Train Certification; Waiver of Preemption; Notice of Decision\".",
+   "date": "2025-06-12",
+   "origin": "House"
+  },
+  {
+   "law": "119-14",
+   "kind": "Public Law",
+   "t": "HJRES",
+   "n": "61",
+   "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"National Emission Standards for Hazardous Air Pollutants: Rubber Tire Manufacturing\".",
+   "date": "2025-05-23",
+   "origin": "House"
+  },
+  {
+   "law": "119-13",
+   "kind": "Public Law",
+   "t": "HJRES",
+   "n": "60",
+   "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the National Park Service relating to \"Glen Canyon National Recreation Area: Motor Vehicles\".",
+   "date": "2025-05-23",
+   "origin": "House"
+  },
+  {
+   "law": "119-12",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "146",
+   "title": "TAKE IT DOWN Act",
+   "date": "2025-05-19",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-11",
+   "kind": "Public Law",
+   "t": "SJRES",
+   "n": "28",
+   "title": "A joint resolution disapproving the rule submitted by the Bureau of Consumer Financial Protection relating to \"Defining Larger Participants of a Market for General-Use Digital Consumer Payment Applications\".",
+   "date": "2025-05-09",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-10",
+   "kind": "Public Law",
+   "t": "SJRES",
+   "n": "18",
+   "title": "A joint resolution disapproving the rule submitted by the Bureau of Consumer Financial Protection relating to \"Overdraft Lending: Very Large Financial Institutions\".",
+   "date": "2025-05-09",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-9",
+   "kind": "Public Law",
+   "t": "HJRES",
+   "n": "75",
+   "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Office of Energy Efficiency and Renewable Energy, Department of Energy relating to \"Energy Conservation Program: Energy Conservation Standards for Commercial Refrigerators, Freezers, and Refrigerator-Freezers\".",
+   "date": "2025-05-09",
+   "origin": "House"
+  },
+  {
+   "law": "119-8",
+   "kind": "Public Law",
+   "t": "HJRES",
+   "n": "42",
+   "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Energy relating to \"Energy Conservation Program for Appliance Standards: Certification Requirements, Labeling Requirements, and Enforcement Provisions for Certain Consumer Products and Commercial Equipment\".",
+   "date": "2025-05-09",
+   "origin": "House"
+  },
+  {
+   "law": "119-7",
+   "kind": "Public Law",
+   "t": "HJRES",
+   "n": "24",
+   "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Energy relating to \"Energy Conservation Program: Energy Conservation Standards for Walk-In Coolers and Walk-In Freezers\".",
+   "date": "2025-05-09",
+   "origin": "House"
+  },
+  {
+   "law": "119-6",
+   "kind": "Public Law",
+   "t": "HJRES",
+   "n": "20",
+   "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Energy relating to \"Energy Conservation Program: Energy Conservation Standards for Consumer Gas-fired Instantaneous Water Heaters\".",
+   "date": "2025-05-09",
+   "origin": "House"
+  },
+  {
+   "law": "119-5",
+   "kind": "Public Law",
+   "t": "HJRES",
+   "n": "25",
+   "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Internal Revenue Service relating to \"Gross Proceeds Reporting by Brokers That Regularly Provide Services Effectuating Digital Asset Sales\".",
+   "date": "2025-04-10",
+   "origin": "House"
+  },
+  {
+   "law": "119-4",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "1968",
+   "title": "Full-Year Continuing Appropriations and Extensions Act, 2025",
+   "date": "2025-03-15",
+   "origin": "House"
+  },
+  {
+   "law": "119-3",
+   "kind": "Public Law",
+   "t": "SJRES",
+   "n": "11",
+   "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Ocean Energy Management relating to \"Protection of Marine Archaeological Resources\".",
+   "date": "2025-03-14",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-2",
+   "kind": "Private Law",
+   "t": "HR",
+   "n": "7194",
+   "title": "Nicholas Dockery Medal of Honor Act",
+   "date": "2026-03-26",
+   "origin": "House"
+  },
+  {
+   "law": "119-2",
+   "kind": "Public Law",
+   "t": "HJRES",
+   "n": "35",
+   "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"Waste Emissions Charge for Petroleum and Natural Gas Systems: Procedures for Facilitating Compliance, Including Netting and Exemptions\".",
+   "date": "2025-03-14",
+   "origin": "House"
+  },
+  {
+   "law": "119-1",
+   "kind": "Public Law",
+   "t": "S",
+   "n": "5",
+   "title": "Laken Riley Act",
+   "date": "2025-01-29",
+   "origin": "Senate"
+  },
+  {
+   "law": "119-1",
+   "kind": "Private Law",
+   "t": "HR",
+   "n": "3377",
+   "title": "To authorize the President to award the Medal of Honor to James Capers, Jr., for acts of valor as a member of the Marine Corps during the Vietnam War.",
+   "date": "2026-03-26",
+   "origin": "House"
+  }
+ ]
+}

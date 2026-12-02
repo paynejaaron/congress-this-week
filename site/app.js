@@ -6,7 +6,7 @@ const $=id=>document.getElementById(id);
 const view=$('view');
 const PN={D:'Democrat',R:'Republican',I:'Independent'};
 const pty=p=>`<span class="pty p${esc(p)}" title="${esc(PN[p]||p)}" aria-label="${esc(PN[p]||p)}">${esc(p)}</span>`;
-const VN={Y:'Yea',N:'Nay',P:'Present',NV:'Not Voting'};
+const VN={Y:'Yea',N:'Nay',P:'Present',NV:'Not Voting',O:'Other'};
 const MONTHS=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const DAYN=['Mon','Tue','Wed','Thu','Fri'],DAYF=['Monday','Tuesday','Wednesday','Thursday','Friday'];
 const fmt=iso=>{if(!iso)return'';const[y,m,d]=iso.split('-').map(Number);return `${MONTHS[m-1]} ${d}, ${y}`};
@@ -139,7 +139,7 @@ function itemView(id){
   return h;
 }
 
-function counts(v){const c={};for(const r of M[v]){const p=r[1],x=r[3];c[p]=c[p]||{Y:0,N:0,P:0,NV:0};c[p][x]++}return c}
+function counts(v){const c={};for(const r of M[v]){const p=r[1],x=r[3];c[p]=c[p]||{Y:0,N:0,P:0,NV:0,O:0};c[p][x]=(c[p][x]||0)+1}return c}
 function partyLine(v){const c=counts(v);const maj=p=>c[p]?(c[p].Y>c[p].N?'Y':c[p].N>c[p].Y?'N':'tie'):null;const dM=maj('D'),rM=maj('R');
   const pure=!!(c.D&&c.R&&(c.D.Y===0||c.D.N===0)&&(c.R.Y===0||c.R.N===0)&&dM!==rM);
   const dev=M[v].filter(r=>(r[1]==='D'&&r[3]!==dM&&(r[3]==='Y'||r[3]==='N'))||(r[1]==='R'&&r[3]!==rM&&(r[3]==='Y'||r[3]==='N')));return{c,dM,rM,pure,dev}}
@@ -272,7 +272,7 @@ function memberView(id){
     const q=norm(ui.vq).trim(),qs=squash(ui.vq);
     const f=rows.filter(x=>(ui.vfil==='all'||(ui.vfil==='against'?x.against:x.c===ui.vfil))&&(!q||norm(x.r.q).includes(q)||(qs&&squash(x.r.legis).includes(qs))));
     const lim=ui.lim.v||50;
-    h+=`<p class="fine">${f.length} vote${f.length===1?'':'s'}.</p><div class="tblwrap scroll"><table class="stack"><thead><tr><th>Date</th><th>Roll call</th><th>Question</th><th>Vote</th><th>Result</th></tr></thead><tbody>${f.slice(0,lim).map(x=>`<tr><td style="white-space:nowrap">${esc(fmt(x.r.date))}</td><td style="white-space:nowrap">${esc(x.ch)} ${x.r.n} <span class="fine">(${x.year})</span></td><td>${esc(x.r.q)}</td><td><span class="st ${x.c==='Y'?'pass':x.c==='N'?'fail':'pend'}">${{Y:'Yea',N:'Nay',P:'Present',V:'Not voting'}[x.c]}</span>${x.against?'<div class="fine">Against party majority</div>':''}</td><td>${esc(x.r.result)} <span class="fine">${x.r.tally[0]}–${x.r.tally[1]}</span></td></tr>`).join('')}</tbody></table></div>${more('v',Math.min(lim,f.length),f.length)}`;
+    h+=`<p class="fine">${f.length} vote${f.length===1?'':'s'}.</p><div class="tblwrap scroll"><table class="stack"><thead><tr><th>Date</th><th>Roll call</th><th>Question</th><th>Vote</th><th>Result</th></tr></thead><tbody>${f.slice(0,lim).map(x=>`<tr><td style="white-space:nowrap">${esc(fmt(x.r.date))}</td><td style="white-space:nowrap">${esc(x.ch)} ${x.r.n} <span class="fine">(${x.year})</span></td><td>${esc(x.r.q)}</td><td><span class="st ${x.c==='Y'?'pass':x.c==='N'?'fail':'pend'}">${{Y:'Yea',N:'Nay',P:'Present',V:'Not voting',O:'Named a candidate'}[x.c]}</span>${x.against?'<div class="fine">Against party majority</div>':''}</td><td>${esc(x.r.result)} <span class="fine">${x.r.tally[0]}–${x.r.tally[1]}</span></td></tr>`).join('')}</tbody></table></div>${more('v',Math.min(lim,f.length),f.length)}`;
     return h;
   }
   if(L===null)return h+loading('bill lists');

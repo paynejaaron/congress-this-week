@@ -94,6 +94,20 @@ class RecordTests(unittest.TestCase):
         R.add_roll(st, {**base, "n": 2}, [["A", "D", "NC", "NV", "A1"], ["C", "R", "FL", "Y", "C3"]], lambda r: r[4])
         self.assertEqual(st["codes"], {"A1": "YV", "B2": "N-", "C3": "-Y"})
 
+    def test_speaker_style_roll(self):
+        xml = H.replace("<vote-totals><totals-by-vote><total-stub>Totals</total-stub><yea-total>2</yea-total><nay-total>1</nay-total><present-total>0</present-total><not-voting-total>0</not-voting-total></totals-by-vote></vote-totals>", "")
+        xml = xml.replace("<vote>Yea</vote>", "<vote>Jeffries</vote>").replace("<vote>Aye</vote>", "<vote>Johnson (LA)</vote>")
+        v, m = U.parse_house_roll(xml.encode(), 2025, 2)
+        self.assertTrue(v["special"])
+        self.assertEqual([r[3] for r in m], ["O", "O", "N"])
+        self.assertEqual(v["tally"], [0, 1, 0, 0])
+        st = {"rolls": [], "codes": {}}
+        R.add_roll(st, {**v, "n": 2, "thr": ""}, m, lambda r: r[4])
+        self.assertEqual(st["codes"]["A000001"], "O")
+
+    def test_accent_fold(self):
+        self.assertEqual(R.fold("Luj\u00e1n"), "lujan")
+
     def test_bill_row_filters(self):
         rows = [R.bill_row(b, 119) for b in API["member/A000001/sponsored-legislation"]["sponsoredLegislation"]]
         self.assertEqual([r and r["n"] for r in rows], ["5000", None, None])

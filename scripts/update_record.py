@@ -34,6 +34,7 @@ import pathlib
 import re
 import sys
 import time
+import unicodedata
 import xml.etree.ElementTree as ET
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -55,7 +56,7 @@ STATES = {"AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas", "C
           "UT": "Utah", "VT": "Vermont", "VA": "Virginia", "WA": "Washington", "WV": "West Virginia",
           "WI": "Wisconsin", "WY": "Wyoming", "DC": "District of Columbia", "PR": "Puerto Rico", "GU": "Guam",
           "VI": "U.S. Virgin Islands", "AS": "American Samoa", "AQ": "American Samoa", "MP": "Northern Mariana Islands"}
-CODE = {"Y": "Y", "N": "N", "P": "P", "NV": "V"}
+CODE = {"Y": "Y", "N": "N", "P": "P", "NV": "V", "O": "O"}
 BILL_DISPLAY = {"HR": "H.R.", "S": "S.", "HRES": "H.Res.", "SRES": "S.Res.", "HJRES": "H.J.Res.", "SJRES": "S.J.Res.",
                 "HCONRES": "H.Con.Res.", "SCONRES": "S.Con.Res."}
 BILL_PATH = {"HR": "house-bill", "S": "senate-bill", "HRES": "house-resolution", "SRES": "senate-resolution",
@@ -75,6 +76,11 @@ def save(path: pathlib.Path, obj, compact=True) -> None:
     text = json.dumps(obj, ensure_ascii=False, separators=(",", ":")) if compact else json.dumps(obj, ensure_ascii=False, indent=1)
     if not path.exists() or path.read_text() != text + "\n":
         path.write_text(text + "\n")
+
+
+def fold(t: str) -> str:
+    """Lowercase without accent marks, so "Luján" matches "Lujan"."""
+    return "".join(c for c in unicodedata.normalize("NFKD", t or "") if not unicodedata.combining(c)).lower().strip()
 
 
 def ordinal(n: int) -> str:
@@ -123,24 +129,24 @@ def senate_members(latest_vote_xml: bytes | None) -> list[dict]:
                 st = (m.findtext("state") or "").strip()
                 b = (m.findtext("bioguide_id") or "").strip()
                 if last and st and b:
-                    bio[(last.lower(), st)] = b
+                    bio[(fold(last), st)] = b
                     if not out:  # no vote file: build the roster from this list
                         out.append({"id": b, "lis": "", "first": (m.findtext("first_name") or "").strip(), "last": last,
                                     "party": (m.findtext("party") or "").strip()[:1], "state": st, "chamber": "Senate"})
         except ET.ParseError as e:
             log(f"Senate contact list not readable: {e}")
     for s in out:
-        s["id"] = s["id"] or bio.get((s["last"].lower(), s["state"]), "")
+        s["id"] = s["id"] or bio.get((fold(s["last"]), s["state"]), "")
         s["name"] = f'{s["first"]} {s["last"]}'.strip()
     missing = [s for s in out if not s["id"]]
     if missing and U.API_KEY:  # last resort: Congress.gov member list
         for m in api_pages("member/congress/{c}".format(c=U.congress_session(dt.date.today().year)[0]), "members",
                            currentMember="true"):
             nm = (m.get("name") or "")
-            last = nm.split(",")[0].strip().lower()
+            last = fold(nm.split(",")[0])
             st = next((k for k, v in STATES.items() if v == m.get("state")), m.get("state"))
             for s in missing:
-                if not s["id"] and s["last"].lower() == last and s["state"] == st:
+                if not s["id"] and fold(s["last"]) == last and s["state"] == st:
                     s["id"] = m.get("bioguideId", "")
     for s in out:
         if not s["id"]:
@@ -243,6 +249,8 @@ def house_session(year: int, meta: dict, cong: int, sess: int) -> int:
             log(f"House {year} roll {n}: member list does not match the total. Stopping here; will retry next run.")
             break
         v.update({"n": n, "thr": v["threshold"]})
+        if v.get("special"):
+            v["result"] = v["result"] or "Recorded"
         add_roll(store, v, m, lambda r: r[4])
         added += 1
     meta[f"house{year}"] = store["rolls"][-1]["n"] if store["rolls"] else 0

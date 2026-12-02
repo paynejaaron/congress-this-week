@@ -31,6 +31,7 @@ from __future__ import annotations
 
 import datetime as dt
 import html
+import http.client
 import json
 import os
 import pathlib
@@ -69,7 +70,7 @@ def get(url: str, retries: int = 2) -> bytes | None:
                 return None
             if attempt == retries:
                 raise
-        except (urllib.error.URLError, TimeoutError, ConnectionError):
+        except (urllib.error.URLError, TimeoutError, ConnectionError, http.client.IncompleteRead):
             if attempt == retries:
                 raise
         time.sleep(2 * (attempt + 1))
@@ -338,14 +339,19 @@ def parse_house_roll(raw: bytes, year: int, n: int) -> tuple[dict, list]:
         "q": f"{q}: {legis}" if legis and legis != "QUORUM" else q,
         "type": classify(q), "threshold": "Two-thirds (2/3)" if vtype.startswith("2/3") else "Simple majority (1/2)",
         "result": (md.findtext("vote-result") or "").strip(),
-        "tally": [int(tot.findtext(t) or 0) for t in ("yea-total", "nay-total", "present-total", "not-voting-total")],
+        "tally": [int(tot.findtext(t) or 0) for t in ("yea-total", "nay-total", "present-total", "not-voting-total")] if tot is not None else None,
         "legis": legis, "src": f"https://clerk.house.gov/evs/{year}/roll{n:03d}.xml",
     }
     mem = []
     for rv in x.iter("recorded-vote"):
         lg = rv.find("legislator")
+        cast = (rv.findtext("vote") or "").strip()
+        # A vote that names a person (the election of the Speaker) is recorded as "O" (other).
         mem.append([lg.get("unaccented-name") or (lg.text or "").strip(), lg.get("party", "?"), lg.get("state", ""),
-                    HOUSE_CODE.get((rv.findtext("vote") or "").strip(), "NV"), lg.get("name-id", "")])
+                    HOUSE_CODE.get(cast, "O" if cast else "NV"), lg.get("name-id", "")])
+    if vote["tally"] is None:  # no Yea/Nay totals in the file: count from the member list
+        vote["tally"] = [sum(1 for r in mem if r[3] == c) for c in ("Y", "N", "P", "NV")]
+        vote["special"] = True
     return vote, mem
 
 

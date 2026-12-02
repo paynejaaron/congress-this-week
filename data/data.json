@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-02T12:31-05:00",
- "asOfLabel": "Wed Dec 2, 2026, 12:31 p.m. ET",
+ "asOf": "2026-12-02T14:35-05:00",
+ "asOfLabel": "Wed Dec 2, 2026, 2:35 p.m. ET",
  "congress": "119th Congress, 2nd Session",
  "weeks": {
   "2026-11-30": {
@@ -1002,7 +1002,7 @@
      "ch": "Senate",
      "num": "PN1272-8",
      "nom": true,
-     "day": "TBD",
+     "day": "Wed",
      "proc": "Nomination",
      "motion": "Confirmation",
      "title": "Peter M. Mansfield, to be U.S. District Judge, Eastern District of Louisiana",
@@ -1014,15 +1014,19 @@
      "steps": {
       "Cloture": "2026-11-20"
      },
-     "tally": "Cloture: 48-31 (Roll Call 278)",
-     "src": "https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm"
+     "tally": "56-43, Senate Roll Call 283",
+     "src": "https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm",
+     "votes": [
+      "s1192-283"
+     ],
+     "result": "Confirmed"
     },
     {
      "id": "pn1272-10",
      "ch": "Senate",
      "num": "PN1272-10",
      "nom": true,
-     "day": "TBD",
+     "day": "Wed",
      "proc": "Nomination",
      "motion": "Confirmation",
      "title": "Jesus A. Osete, to be U.S. District Judge, Western District of Missouri",
@@ -1034,8 +1038,12 @@
      "steps": {
       "Cloture": "2026-11-20"
      },
-     "tally": "Cloture: 45-33 (Roll Call 279)",
-     "src": "https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm"
+     "tally": "52-45, Senate Roll Call 284",
+     "src": "https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm",
+     "votes": [
+      "s1192-284"
+     ],
+     "result": "Confirmed"
     },
     {
      "id": "hr185",
@@ -1369,6 +1377,48 @@
    "docTitle": "Daniel Lewis Ballou, of Kentucky, to be United States District Judge for the Eastern District of Kentucky",
    "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00281.xml",
    "item": "pn1272-3"
+  },
+  "s1192-284": {
+   "ch": "Senate",
+   "num": "Roll Call 284",
+   "date": "2026-12-02",
+   "time": "12:44 p.m.",
+   "q": "Confirmation: Jesus A. Osete, of Missouri, to be U.S. District Judge for the Western District of Missouri",
+   "type": "Confirmation",
+   "threshold": "Simple majority (1/2)",
+   "result": "Nomination Confirmed",
+   "tally": [
+    52,
+    45,
+    0,
+    3
+   ],
+   "legis": "PN1272-10",
+   "docType": "PN",
+   "docTitle": "Jesus A. Osete, of Missouri, to be United States District Judge for the Western District of Missouri",
+   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00284.xml",
+   "item": "pn1272-10"
+  },
+  "s1192-283": {
+   "ch": "Senate",
+   "num": "Roll Call 283",
+   "date": "2026-12-02",
+   "time": "11:49 a.m.",
+   "q": "Confirmation: Peter M. Mansfield, of Louisiana, to be U.S. District Judge for the Eastern District of Louisiana",
+   "type": "Confirmation",
+   "threshold": "Simple majority (1/2)",
+   "result": "Nomination Confirmed",
+   "tally": [
+    56,
+    43,
+    0,
+    1
+   ],
+   "legis": "PN1272-8",
+   "docType": "PN",
+   "docTitle": "Peter M. Mansfield, of Louisiana, to be United States District Judge for the Eastern District of Louisiana",
+   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00283.xml",
+   "item": "pn1272-8"
   }
  },
  "reasons": {

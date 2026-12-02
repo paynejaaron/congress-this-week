@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-02T01:12-05:00",
- "asOfLabel": "Wed Dec 2, 2026, 1:12 a.m. ET",
+ "asOf": "2026-12-02T09:20-05:00",
+ "asOfLabel": "Wed Dec 2, 2026, 9:20 a.m. ET",
  "congress": "119th Congress, 2nd Session",
  "weeks": {
   "2026-11-30": {
@@ -508,7 +508,8 @@
      ],
      "steps": {
       "Introduced": "2026-06-29",
-      "Committee": "2026-06-29"
+      "Committee": "2026-06-29",
+      "Floor vote (first chamber)": "2026-12-01"
      },
      "note": "Judiciary Committee ordered reported by voice vote (2026-09-16).",
      "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9503.xml",
@@ -761,9 +762,9 @@
       "Committee": "2025-03-25",
       "Reported": "2026-04-09",
       "Floor vote (first chamber)": "2026-04-27",
-      "Second chamber": "2026-11-19"
+      "Second chamber": "2026-11-19",
+      "Conference / ping-pong": "2026-12-01"
      },
-     "current": "Conference / ping-pong",
      "note": "House passed the original bill by voice vote (2026-04-27). Senate passed its version 62-33 (2026-11-19, Roll Call 270).",
      "prior": [
       "s1192-270"
@@ -821,7 +822,8 @@
      ],
      "steps": {
       "Introduced": "2026-11-24",
-      "Committee": "2026-11-24"
+      "Committee": "2026-11-24",
+      "Rule (House)": "2026-12-01"
      },
      "note": "Introduced 2026-11-24 and referred to House Administration. No committee report is shown.",
      "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11142.xml",
@@ -1054,7 +1056,8 @@
      ],
      "steps": {
       "Introduced": "2025-01-03",
-      "Committee": "2025-01-03"
+      "Committee": "2025-01-03",
+      "Floor vote (first chamber)": "2026-12-01"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/house-bill/185/text",
@@ -1090,7 +1093,10 @@
      "what": [
       "Plain-language summary not written yet. Read the full text link."
      ],
-     "steps": {},
+     "steps": {
+      "Introduced": "2026-12-01",
+      "Floor vote (first chamber)": "2026-12-01"
+     },
      "cbo": [],
      "motion": "Motion to concur in the Senate amendment",
      "text": "https://www.congress.gov/bill/119th-congress/house-resolution/1678/text",
@@ -1100,7 +1106,18 @@
       "h2026-331"
      ],
      "result": "Passed",
-     "tally": "213-210, House Roll Call 331"
+     "tally": "213-210, House Roll Call 331",
+     "sp": [
+      "Nicholas Langworthy",
+      "R",
+      "NY-23"
+     ],
+     "co": {
+      "D": 0,
+      "R": 0,
+      "I": 0
+     },
+     "official": "Providing for consideration of the Senate amendment to the bill (H.R. 2347) to amend the Internal Revenue Code of 1986 to exclude from gross income any damages, other than punitive damages, received on account of any sexual acts or sexual contact."
     },
     {
      "id": "hres1679",
@@ -1115,10 +1132,23 @@
      "what": [
       "Plain-language summary not written yet. Read the full text link."
      ],
-     "steps": {},
+     "steps": {
+      "Introduced": "2026-12-01"
+     },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/house-resolution/1679/text",
-     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1679.xml"
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1679.xml",
+     "sp": [
+      "Erin Houchin",
+      "R",
+      "IN-9"
+     ],
+     "co": {
+      "D": 0,
+      "R": 0,
+      "I": 0
+     },
+     "official": "Providing for consideration of the bill (H.R. 11142) to amend chapter 131 of title 5 to require certain restrictions on stocks for Members of Congress and their spouses and dependents, and for other purposes; providing for consideration of the bill (H.R. 3495) to amend the Fair Labor Standards Act of 1938 to clarify the definition of employee as it relates to direct sellers and real estate agents, and for other purposes; providing for consideration of the bill (H.R. 5267) to preserve the franchise business model; and for other purposes."
     }
    ],
    "scheduleSrc": "https://docs.house.gov/billsthisweek/20261130/20261130.xml"
@@ -4100,11 +4130,11 @@
     "C001126"
    ],
    [
-    "Kevin Hern",
+    "Mark Tedford",
     "R",
     "OK",
     "1",
-    "H001082"
+    "T000493"
    ],
    [
     "Josh Brecheen",
@@ -4962,10 +4992,5 @@
    ]
   ]
  },
- "log": [
-  "Congress.gov has no record for H.Res. 1678 (Senate amendment).",
-  "Added House item H.Res. 1678 (Senate amendment).",
-  "Congress.gov has no record for H.Res. 1679.",
-  "Added House item H.Res. 1679."
- ]
+ "log": []
 }

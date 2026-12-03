@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-02T14:35-05:00",
- "asOfLabel": "Wed Dec 2, 2026, 2:35 p.m. ET",
+ "asOf": "2026-12-03T01:27-05:00",
+ "asOfLabel": "Thu Dec 3, 2026, 1:27 a.m. ET",
  "congress": "119th Congress, 2nd Session",
  "weeks": {
   "2026-11-30": {
@@ -519,7 +519,7 @@
      "id": "s162",
      "ch": "House",
      "num": "S. 162",
-     "day": "Tue-Thu",
+     "day": "Wed",
      "proc": "Suspension",
      "title": "Recruiting Families Using Data Act of 2025",
      "plain": "Better planning to find and keep foster and adoptive families",
@@ -549,7 +549,12 @@
      "current": "Second chamber",
      "note": "Committee discharged; Senate passed with an amendment by unanimous consent (2026-06-11).",
      "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s162.xml",
-     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/162/text"
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/162/text",
+     "votes": [
+      "h2026-334"
+     ],
+     "result": "Passed",
+     "tally": "382-42, House Roll Call 334"
     },
     {
      "id": "hr3514",
@@ -623,7 +628,7 @@
      "id": "hr4382",
      "ch": "House",
      "num": "H.R. 4382",
-     "day": "Tue-Thu",
+     "day": "Wed",
      "proc": "Suspension",
      "title": "America's Olympic and Paralympic Games Commemorative Coins Act",
      "plain": "Special coins for the Olympic and Paralympic Games",
@@ -648,7 +653,12 @@
       "Committee": "2025-07-14"
      },
      "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4382.xml",
-     "text": "https://www.congress.gov/bill/119th-congress/house-bill/4382/text"
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/4382/text",
+     "votes": [
+      "h2026-338"
+     ],
+     "result": "Passed",
+     "tally": "410-0, House Roll Call 338"
     },
     {
      "id": "hr1628",
@@ -878,7 +888,7 @@
      "id": "hr5267",
      "ch": "House",
      "num": "H.R. 5267",
-     "day": "Tue-Thu",
+     "day": "Wed",
      "proc": "Rule",
      "rule": "H. Res. 1665 (reported 2026-11-17): closed rule; 1 hour of debate; one motion to recommit. No amendments allowed.",
      "title": "American Franchise Act",
@@ -918,7 +928,12 @@
      "sides": null,
      "sidesNote": "Committee vote was close (18-15). Documented supporter and opponent statements were not collected for this edition. H. Rept. 119-802 is the committee report.",
      "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5267.xml",
-     "text": "https://www.congress.gov/bill/119th-congress/house-bill/5267/text"
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/5267/text",
+     "votes": [
+      "h2026-337"
+     ],
+     "result": "Passed",
+     "tally": "231-187, House Roll Call 337"
     },
     {
      "id": "pn1272-13",
@@ -1131,7 +1146,7 @@
      "id": "hres1679",
      "ch": "House",
      "num": "H.Res. 1679",
-     "day": "TBD",
+     "day": "Wed",
      "proc": "Rule",
      "title": "Providing for consideration of the bill (H.R. 11142) to amend chapter 131 of title 5 to require certain restrictions on stocks for Members of Congress and their spouses and dependents, and for other purposes; providing for consideration of the bill (H.R. 3495) to amend the Fair Labor Standards Act of 1938 to clarify the definition of employee as it relates to direct sellers and real estate agents, and for other purposes; providing for consideration of the bill (H.R. 5267) to preserve the franchise business model; and for other purposes.",
      "plain": "Providing for consideration of the bill (H.R. 11142) to amend chapter 131 of title 5 to require certain restrictions on stocks for Members of Congress and their spouses and dependents, and for other purposes; providing for consideration of the bill (H.R. 3495) to amend the Fair Labor Standards Act of 1938 to clarify the definition of employee as it relates to direct sellers and real estate agents, and for other purposes; providing for consideration of the bill (H.R. 5267) to preserve the franchise business model; and for other purposes.",
@@ -1156,7 +1171,13 @@
       "R": 0,
       "I": 0
      },
-     "official": "Providing for consideration of the bill (H.R. 11142) to amend chapter 131 of title 5 to require certain restrictions on stocks for Members of Congress and their spouses and dependents, and for other purposes; providing for consideration of the bill (H.R. 3495) to amend the Fair Labor Standards Act of 1938 to clarify the definition of employee as it relates to direct sellers and real estate agents, and for other purposes; providing for consideration of the bill (H.R. 5267) to preserve the franchise business model; and for other purposes."
+     "official": "Providing for consideration of the bill (H.R. 11142) to amend chapter 131 of title 5 to require certain restrictions on stocks for Members of Congress and their spouses and dependents, and for other purposes; providing for consideration of the bill (H.R. 3495) to amend the Fair Labor Standards Act of 1938 to clarify the definition of employee as it relates to direct sellers and real estate agents, and for other purposes; providing for consideration of the bill (H.R. 5267) to preserve the franchise business model; and for other purposes.",
+     "votes": [
+      "h2026-335",
+      "h2026-336"
+     ],
+     "result": "Passed",
+     "tally": "212-206, House Roll Call 336"
     }
    ],
    "scheduleSrc": "https://docs.house.gov/billsthisweek/20261130/20261130.xml"
@@ -1419,6 +1440,161 @@
    "docTitle": "Peter M. Mansfield, of Louisiana, to be United States District Judge for the Eastern District of Louisiana",
    "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00283.xml",
    "item": "pn1272-8"
+  },
+  "h2026-338": {
+   "ch": "House",
+   "num": "Roll Call 338",
+   "date": "2026-12-02",
+   "time": "4:17 p.m.",
+   "q": "On Motion to Suspend the Rules and Pass: H R 4382",
+   "type": "Suspension",
+   "threshold": "Two-thirds (2/3)",
+   "result": "Passed",
+   "tally": [
+    410,
+    0,
+    0,
+    23
+   ],
+   "legis": "H R 4382",
+   "src": "https://clerk.house.gov/evs/2026/roll338.xml",
+   "item": "hr4382"
+  },
+  "h2026-337": {
+   "ch": "House",
+   "num": "Roll Call 337",
+   "date": "2026-12-02",
+   "time": "4:08 p.m.",
+   "q": "On Passage: H R 5267",
+   "type": "Passage",
+   "threshold": "Simple majority (1/2)",
+   "result": "Passed",
+   "tally": [
+    231,
+    187,
+    0,
+    15
+   ],
+   "legis": "H R 5267",
+   "src": "https://clerk.house.gov/evs/2026/roll337.xml",
+   "item": "hr5267"
+  },
+  "h2026-336": {
+   "ch": "House",
+   "num": "Roll Call 336",
+   "date": "2026-12-02",
+   "time": "3:02 p.m.",
+   "q": "On Agreeing to the Resolution: H RES 1679",
+   "type": "Adopt resolution",
+   "threshold": "Simple majority (1/2)",
+   "result": "Passed",
+   "tally": [
+    212,
+    206,
+    0,
+    15
+   ],
+   "legis": "H RES 1679",
+   "src": "https://clerk.house.gov/evs/2026/roll336.xml",
+   "item": "hres1679"
+  },
+  "h2026-335": {
+   "ch": "House",
+   "num": "Roll Call 335",
+   "date": "2026-12-02",
+   "time": "2:53 p.m.",
+   "q": "On Ordering the Previous Question: H RES 1679",
+   "type": "Previous question",
+   "threshold": "Simple majority (1/2)",
+   "result": "Passed",
+   "tally": [
+    210,
+    207,
+    0,
+    16
+   ],
+   "legis": "H RES 1679",
+   "src": "https://clerk.house.gov/evs/2026/roll335.xml",
+   "item": "hres1679"
+  },
+  "h2026-334": {
+   "ch": "House",
+   "num": "Roll Call 334",
+   "date": "2026-12-02",
+   "time": "2:44 p.m.",
+   "q": "On Motion to Suspend the Rules and Pass: S 162",
+   "type": "Suspension",
+   "threshold": "Two-thirds (2/3)",
+   "result": "Passed",
+   "tally": [
+    382,
+    42,
+    0,
+    9
+   ],
+   "legis": "S 162",
+   "src": "https://clerk.house.gov/evs/2026/roll334.xml",
+   "item": "s162"
+  },
+  "s1192-287": {
+   "ch": "Senate",
+   "num": "Roll Call 287",
+   "date": "2026-12-02",
+   "time": "3:44 p.m.",
+   "q": "Motion to Proceed to S.J. Res. 209",
+   "type": "On the Motion to Proceed",
+   "threshold": "Simple majority (1/2)",
+   "result": "Motion to Proceed Agreed to",
+   "tally": [
+    51,
+    48,
+    0,
+    1
+   ],
+   "legis": "S.J.Res. 209",
+   "docType": "S.J.Res.",
+   "docTitle": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Nonroad Engine Pollution Control Standards; Ocean-Going Vessels At-Berth; Notice of Decision\".",
+   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00287.xml"
+  },
+  "s1192-286": {
+   "ch": "Senate",
+   "num": "Roll Call 286",
+   "date": "2026-12-02",
+   "time": "2:52 p.m.",
+   "q": "Motion to Table Padilla Point of Order Re: S.J. Res. 209",
+   "type": "Motion to table",
+   "threshold": "Simple majority (1/2)",
+   "result": "Motion to Table Agreed to",
+   "tally": [
+    52,
+    47,
+    0,
+    1
+   ],
+   "legis": "S.J.Res. 209",
+   "docType": "S.J.Res.",
+   "docTitle": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Nonroad Engine Pollution Control Standards; Ocean-Going Vessels At-Berth; Notice of Decision\".",
+   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00286.xml"
+  },
+  "s1192-285": {
+   "ch": "Senate",
+   "num": "Roll Call 285",
+   "date": "2026-12-02",
+   "time": "2:00 p.m.",
+   "q": "Motion to Proceed to S. J. Res. 213",
+   "type": "On the Motion to Proceed",
+   "threshold": "Simple majority (1/2)",
+   "result": "Motion to Proceed Rejected",
+   "tally": [
+    46,
+    52,
+    0,
+    2
+   ],
+   "legis": "S.J.Res. 213",
+   "docType": "S.J.Res.",
+   "docTitle": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by U.S. Immigration and Customs Enforcement of the Department of Homeland Security relating to \"Establishing a Fixed Time Period of Admission and an Extension of Stay Procedure for Nonimmigrant Academic Students, Exchange Visitors, and Representatives of Foreign Information Media\".",
+   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00285.xml"
   }
  },
  "reasons": {
@@ -1460,7 +1636,7 @@
   "House member lookup by district is not available until a House roll call is loaded."
  ],
  "meta": {
-  "houseLastRoll": 333,
+  "houseLastRoll": 338,
   "houseYear": 2026
  },
  "rosters": {

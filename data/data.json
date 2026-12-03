@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-03T01:27-05:00",
- "asOfLabel": "Thu Dec 3, 2026, 1:27 a.m. ET",
+ "asOf": "2026-12-03T09:22-05:00",
+ "asOfLabel": "Thu Dec 3, 2026, 9:22 a.m. ET",
  "congress": "119th Congress, 2nd Session",
  "weeks": {
   "2026-11-30": {
@@ -440,9 +440,9 @@
      "steps": {
       "Introduced": "2026-06-22",
       "Committee": "2026-06-22",
-      "Floor vote (first chamber)": "2026-08-07"
+      "Floor vote (first chamber)": "2026-08-07",
+      "Second chamber": "2026-12-02"
      },
-     "current": "Second chamber",
      "note": "Committee discharged; Senate passed without amendment by unanimous consent (2026-08-07).",
      "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4850.xml",
      "text": "https://www.congress.gov/bill/119th-congress/senate-bill/4850/text"
@@ -475,9 +475,9 @@
      ],
      "steps": {
       "Introduced": "2026-05-21",
-      "Floor vote (first chamber)": "2026-05-21"
+      "Floor vote (first chamber)": "2026-05-21",
+      "Second chamber": "2026-12-02"
      },
-     "current": "Second chamber",
      "note": "Senate passed without amendment by unanimous consent the day it was introduced (2026-05-21). CRS notes its summary used House draft text.",
      "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4631.xml",
      "text": "https://www.congress.gov/bill/119th-congress/senate-bill/4631/text"
@@ -544,9 +544,9 @@
      "steps": {
       "Introduced": "2025-01-21",
       "Committee": "2025-01-21",
-      "Floor vote (first chamber)": "2026-06-11"
+      "Floor vote (first chamber)": "2026-06-11",
+      "Second chamber": "2026-12-02"
      },
-     "current": "Second chamber",
      "note": "Committee discharged; Senate passed with an amendment by unanimous consent (2026-06-11).",
      "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s162.xml",
      "text": "https://www.congress.gov/bill/119th-congress/senate-bill/162/text",
@@ -583,7 +583,8 @@
      ],
      "steps": {
       "Introduced": "2025-05-20",
-      "Committee": "2025-05-20"
+      "Committee": "2025-05-20",
+      "Floor vote (first chamber)": "2026-12-02"
      },
      "note": "Ways and Means ordered reported, 42-0 (2026-07-15). Formal report filing not shown.",
      "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3514.xml",
@@ -617,9 +618,9 @@
      "steps": {
       "Introduced": "2025-02-20",
       "Committee": "2025-02-20",
-      "Floor vote (first chamber)": "2026-06-08"
+      "Floor vote (first chamber)": "2026-06-08",
+      "Second chamber": "2026-12-02"
      },
-     "current": "Second chamber",
      "note": "Committee discharged; Senate passed without amendment by unanimous consent (2026-06-08).",
      "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s645.xml",
      "text": "https://www.congress.gov/bill/119th-congress/senate-bill/645/text"
@@ -650,7 +651,8 @@
      ],
      "steps": {
       "Introduced": "2025-07-14",
-      "Committee": "2025-07-14"
+      "Committee": "2025-07-14",
+      "Floor vote (first chamber)": "2026-12-02"
      },
      "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4382.xml",
      "text": "https://www.congress.gov/bill/119th-congress/house-bill/4382/text",
@@ -686,7 +688,8 @@
      ],
      "steps": {
       "Introduced": "2025-02-26",
-      "Committee": "2025-02-26"
+      "Committee": "2025-02-26",
+      "Floor vote (first chamber)": "2026-12-02"
      },
      "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1628.xml",
      "text": "https://www.congress.gov/bill/119th-congress/house-bill/1628/text"
@@ -720,7 +723,8 @@
      "steps": {
       "Introduced": "2025-07-16",
       "Committee": "2025-07-16",
-      "Reported": "2025-09-08"
+      "Reported": "2025-09-08",
+      "Floor vote (first chamber)": "2026-12-02"
      },
      "note": "Financial Services Committee vote: 50-4 (2025-07-22).",
      "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4449.xml",
@@ -922,7 +926,8 @@
       "Introduced": "2025-09-10",
       "Committee": "2025-09-10",
       "Reported": "2026-09-08",
-      "Rule (House)": "2026-11-17"
+      "Rule (House)": "2026-11-17",
+      "Floor vote (first chamber)": "2026-12-02"
      },
      "note": "Education and Workforce Committee vote: 18-15 (2026-07-21).",
      "sides": null,
@@ -1080,7 +1085,8 @@
      "steps": {
       "Introduced": "2025-01-03",
       "Committee": "2025-01-03",
-      "Floor vote (first chamber)": "2026-12-01"
+      "Floor vote (first chamber)": "2026-12-01",
+      "Second chamber": "2026-12-02"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/house-bill/185/text",
@@ -1156,7 +1162,8 @@
       "Plain-language summary not written yet. Read the full text link."
      ],
      "steps": {
-      "Introduced": "2026-12-01"
+      "Introduced": "2026-12-01",
+      "Floor vote (first chamber)": "2026-12-02"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/house-resolution/1679/text",

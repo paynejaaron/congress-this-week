@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-04T00:21-05:00",
- "asOfLabel": "Fri Dec 4, 2026, 12:21 a.m. ET",
+ "asOf": "2026-12-04T08:30-05:00",
+ "asOfLabel": "Fri Dec 4, 2026, 8:30 a.m. ET",
  "congress": "119th Congress, 2nd Session",
  "weeks": {
   "2026-11-30": {
@@ -128,7 +128,9 @@
       "Reported": "2026-02-25",
       "Floor vote (first chamber)": "2026-03-24",
       "Second chamber": "2026-11-19",
-      "Conference / ping-pong": "2026-11-30"
+      "Conference / ping-pong": "2026-11-30",
+      "President": "2026-12-03",
+      "Enrolled": "2026-12-03"
      },
      "note": "House passed by voice vote (2026-03-24). Senate passed with an amendment by unanimous consent (2026-11-19). The House now votes on the Senate changes.",
      "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4624.xml",
@@ -777,7 +779,9 @@
       "Reported": "2026-04-09",
       "Floor vote (first chamber)": "2026-04-27",
       "Second chamber": "2026-11-19",
-      "Conference / ping-pong": "2026-12-01"
+      "Conference / ping-pong": "2026-12-01",
+      "President": "2026-12-03",
+      "Enrolled": "2026-12-03"
      },
      "note": "House passed the original bill by voice vote (2026-04-27). Senate passed its version 62-33 (2026-11-19, Roll Call 270).",
      "prior": [
@@ -880,7 +884,8 @@
       "Introduced": "2025-05-19",
       "Committee": "2025-05-19",
       "Reported": "2026-02-11",
-      "Rule (House)": "2026-11-17"
+      "Rule (House)": "2026-11-17",
+      "Floor vote (first chamber)": "2026-12-03"
      },
      "note": "Education and Workforce Committee vote: 19-16 (2025-09-17). Supplemental report H. Rept. 119-494, Part II (2026-09-08).",
      "sides": null,
@@ -1207,7 +1212,8 @@
       "Plain-language summary not written yet. See the official record."
      ],
      "steps": {
-      "Introduced": "2026-12-01"
+      "Introduced": "2026-12-01",
+      "Floor vote (first chamber)": "2026-12-02"
      },
      "cbo": [],
      "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00293.xml",

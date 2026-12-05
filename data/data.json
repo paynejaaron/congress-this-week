@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-04T08:30-05:00",
- "asOfLabel": "Fri Dec 4, 2026, 8:30 a.m. ET",
+ "asOf": "2026-12-05T00:11-05:00",
+ "asOfLabel": "Sat Dec 5, 2026, 12:11 a.m. ET",
  "congress": "119th Congress, 2nd Session",
  "weeks": {
   "2026-11-30": {
@@ -129,8 +129,8 @@
       "Floor vote (first chamber)": "2026-03-24",
       "Second chamber": "2026-11-19",
       "Conference / ping-pong": "2026-11-30",
-      "President": "2026-12-03",
-      "Enrolled": "2026-12-03"
+      "Enrolled": "2026-12-03",
+      "President": "2026-12-03"
      },
      "note": "House passed by voice vote (2026-03-24). Senate passed with an amendment by unanimous consent (2026-11-19). The House now votes on the Senate changes.",
      "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4624.xml",
@@ -780,6 +780,7 @@
       "Floor vote (first chamber)": "2026-04-27",
       "Second chamber": "2026-11-19",
       "Conference / ping-pong": "2026-12-01",
+      "Public law": "2026-12-03",
       "President": "2026-12-03",
       "Enrolled": "2026-12-03"
      },
@@ -2721,13 +2722,6 @@
     "CA",
     "33",
     "A000371"
-   ],
-   [
-    "Jimmy Gomez",
-    "D",
-    "CA",
-    "34",
-    "G000585"
    ],
    [
     "Norma J. Torres",

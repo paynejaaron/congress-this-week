@@ -3,6 +3,60 @@
  "label": "119th Congress",
  "items": [
   {
+   "law": "119-155",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "2347",
+   "title": "Bipartisan American Affordability and Jobs Act of 2026",
+   "date": "2026-12-03",
+   "origin": "House"
+  },
+  {
+   "law": "119-154",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "8454",
+   "title": "To provide for the transfer of administrative jurisdiction over certain Federal land in the State of California, and for other purposes.",
+   "date": "2026-12-02",
+   "origin": "House"
+  },
+  {
+   "law": "119-153",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "7834",
+   "title": "Safe Cloud Storage Act",
+   "date": "2026-12-02",
+   "origin": "House"
+  },
+  {
+   "law": "119-152",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "5254",
+   "title": "Gateway Partnership Act",
+   "date": "2026-12-02",
+   "origin": "House"
+  },
+  {
+   "law": "119-151",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "2400",
+   "title": "Pit River Land Transfer Act of 2026",
+   "date": "2026-12-02",
+   "origin": "House"
+  },
+  {
+   "law": "119-150",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "2302",
+   "title": "Shingle Springs Band of Miwok Indians Land Transfer Act of 2025",
+   "date": "2026-12-02",
+   "origin": "House"
+  },
+  {
    "law": "119-149",
    "kind": "Public Law",
    "t": "HR",

@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-05T00:11-05:00",
- "asOfLabel": "Sat Dec 5, 2026, 12:11 a.m. ET",
+ "asOf": "2026-12-07T08:32-05:00",
+ "asOfLabel": "Mon Dec 7, 2026, 8:32 a.m. ET",
  "congress": "119th Congress, 2nd Session",
  "weeks": {
   "2026-11-30": {
@@ -1236,6 +1236,2280 @@
     }
    ],
    "scheduleSrc": "https://docs.house.gov/billsthisweek/20261130/20261130.xml"
+  },
+  "2026-12-07": {
+   "houseNote": "",
+   "senateNote": "",
+   "houseSrc": "https://www.majorityleader.gov/schedule/weekly-schedule.htm",
+   "senateSrc": "https://www.dailypress.senate.gov/",
+   "items": [
+    {
+     "id": "hr3334",
+     "ch": "House",
+     "num": "H.R. 3334",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "USCP Empowerment Act of 2025, as amended",
+     "plain": "USCP Empowerment Act of 2025, as amended",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.",
+      "USCP Empowerment Act of 2026 This bill authorizes the U.S.",
+      "Capitol Police (USCP) to respond to credible threats posed by drones (i.e., unmanned aircraft systems) to the safety or security of the U.S.",
+      "Capitol and Supreme Court buildings and grounds, as well as Members of Congress, congressional officers, and their immediate family members.",
+      "Specifically, the bill authorizes the USCP to detect, identify, monitor, and track drone operations or disrupt control of a drone, without prior consent; warn a drone operator; seize, exercise control of, or confiscate a drone; or use reasonable force to disable, damage, or destroy a drone."
+     ],
+     "steps": {
+      "Introduced": "2025-05-13",
+      "Committee": "2025-05-13"
+     },
+     "cbo": [
+      {
+       "t": "H.R. 3334, USCP Empowerment Act of 2025",
+       "d": "2026-09-10",
+       "u": "https://www.cbo.gov/publication/62769"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/3334/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3334.xml",
+     "sp": [
+      "Elijah Crane",
+      "R",
+      "AZ-2"
+     ],
+     "co": {
+      "D": 0,
+      "R": 4,
+      "I": 0
+     },
+     "official": "USCP Empowerment Act of 2025",
+     "whatFromCRS": true
+    },
+    {
+     "id": "s2682",
+     "ch": "House",
+     "num": "S. 2682",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Captain Paul W. 'Bud' Bucha VA Medical Center Act of 2025",
+     "plain": "Captain Paul W. 'Bud' Bucha VA Medical Center Act of 2025",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Captain Paul W. “Bud” Bucha VA Medical Center Act of 2025 This bill designates the medical center of the Department of Veterans Affairs in West Haven, Connecticut, as the Captain Paul W. “Bud” Bucha Department of Veterans Affairs Medical Center or the Captain Paul W. “Bud” Bucha VA Medical Center."
+     ],
+     "steps": {
+      "Introduced": "2025-08-02",
+      "Floor vote (first chamber)": "2025-08-02"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/2682/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2682.xml",
+     "sp": [
+      "Richard Blumenthal",
+      "D",
+      "CT"
+     ],
+     "co": {
+      "D": 1,
+      "R": 0,
+      "I": 0
+     },
+     "official": "Captain Paul W. 'Bud' Bucha VA Medical Center Act of 2025",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr1964",
+     "ch": "House",
+     "num": "H.R. 1964",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Las Cruces Bataan Memorial Clinic Act",
+     "plain": "Las Cruces Bataan Memorial Clinic Act",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Las Cruces Bataan Memorial Clinic Act This bill designates the community-based outpatient clinic of the Department of Veterans Affairs in Las Cruces, New Mexico, as the Las Cruces Bataan Memorial Clinic."
+     ],
+     "steps": {
+      "Introduced": "2025-03-06",
+      "Committee": "2025-03-06"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/1964/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1964.xml",
+     "sp": [
+      "Gabe Vasquez",
+      "D",
+      "NM-2"
+     ],
+     "co": {
+      "D": 1,
+      "R": 0,
+      "I": 0
+     },
+     "official": "Las Cruces Bataan Memorial Clinic Act",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr8597",
+     "ch": "House",
+     "num": "H.R. 8597",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Air Traffic Situational Awareness Enhancement Act, as amended",
+     "plain": "Air Traffic Situational Awareness Enhancement Act, as amended",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.",
+      "Air Traffic Situational Awareness Enhancement Act This bill requires that the Federal Aviation Administration (FAA) acquire and install supplemental surveillance tools at contract air traffic control towers that are not equipped with situational awareness tools.",
+      "(Operating as part of the FAA Contract Tower Program, these FAA-regulated air traffic control towers are staffed by private company employees rather than federal workers.) Specifically, the FAA must acquire and install approved Airborne Position Reference Tools (APRTs) at contract towers that are not equipped with Standard Terminal Automation Replacement Systems (STARS) or other situational awareness tools.",
+      "(APRTs are supplemental surveillance tools that enhance situational awareness.) The Department of Transportation (DOT) must reimburse an airport sponsor or air traffic control tower for the cost of any approved situational awareness system (including APRT) that was independently acquired and installed before the FAA installs the required equipment under this bill.",
+      "Further, for contract towers that, on the date of the bill's enactment, are not equipped with STARS or other situational awareness tools, the FAA must purchase, install, and maintain STARS using services provided directly from an original equipment manufacturer or by the FAA."
+     ],
+     "steps": {
+      "Introduced": "2026-04-30",
+      "Committee": "2026-04-30"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/8597/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8597.xml",
+     "sp": [
+      "Nicholas Begich",
+      "R",
+      "AK"
+     ],
+     "co": {
+      "D": 1,
+      "R": 2,
+      "I": 0
+     },
+     "official": "Air Traffic Situational Awareness Enhancement Act",
+     "whatFromCRS": true
+    },
+    {
+     "id": "s3257",
+     "ch": "House",
+     "num": "S. 3257",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "John A. Hauser Mental Health in Aviation Act",
+     "plain": "John A. Hauser Mental Health in Aviation Act",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Hauser Mental Health in Aviation Act This bill requires the Federal Aviation Administration (FAA) to review and update its regulations and policies on mental health for pilots and air traffic controllers.",
+      "In general, the FAA must update regulations to encourage individuals carrying out aviation activities to seek help for and disclose mental health conditions or symptoms of mental health conditions.",
+      "Further, the FAA must implement the 2024 recommendations of the Mental Health and Aviation Medical Clearances Aviation Rulemaking Committee.",
+      "The FAA must also periodically review and update the applicable regulations, policies, orders, and guidance on mental health-related special issuance for pilots and air traffic controllers.",
+      "A special issuance is a discretionary document from the FAA which allows a pilot or air traffic controller with a disqualifying medical condition to serve."
+     ],
+     "steps": {
+      "Introduced": "2025-11-20",
+      "Committee": "2025-11-20",
+      "Reported": "2026-09-14",
+      "Floor vote (first chamber)": "2026-09-24"
+     },
+     "cbo": [
+      {
+       "t": "S. 3257, Mental Health in Aviation Act of 2026",
+       "d": "2026-05-26",
+       "u": "https://www.cbo.gov/publication/62475"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/3257/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3257.xml",
+     "sp": [
+      "John Hoeven",
+      "R",
+      "ND"
+     ],
+     "co": {
+      "D": 19,
+      "R": 14,
+      "I": 0
+     },
+     "official": "John A. Hauser Mental Health in Aviation Act",
+     "whatFromCRS": true
+    },
+    {
+     "id": "s3258",
+     "ch": "House",
+     "num": "S. 3258",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Aviation Medication Transparency Act of 2026",
+     "plain": "Aviation Medication Transparency Act of 2026",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Aviation Medication Transparency Act of 2026 This bill directs the Federal Aviation Administration (FAA) to compile, publish, and annually update a list of medications that may be safely prescribed to or purchased over the counter by pilots and air traffic controllers for the purposes of issuing a medical certification or medical clearance.",
+      "The list must be publicly available on the FAA website and distributed to those seeking a license and medical certification.",
+      "Currently, the FAA does not have a list of approved medications.",
+      "However, the FAA does have lists for Aviation Medical Examiners of Do Not Issue medications and Do Not Fly medications."
+     ],
+     "steps": {
+      "Introduced": "2025-11-20",
+      "Committee": "2025-11-20",
+      "Reported": "2026-09-14",
+      "Floor vote (first chamber)": "2026-09-24"
+     },
+     "cbo": [
+      {
+       "t": "S. 3258, Aviation Medication Transparency Act of 2026",
+       "d": "2026-08-18",
+       "u": "https://www.cbo.gov/publication/62702"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/3258/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3258.xml",
+     "sp": [
+      "Tammy Duckworth",
+      "D",
+      "IL"
+     ],
+     "co": {
+      "D": 11,
+      "R": 3,
+      "I": 0
+     },
+     "official": "Aviation Medication Transparency Act of 2026",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr5645",
+     "ch": "House",
+     "num": "H.R. 5645",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Pray Safe Act of 2025, as amended",
+     "plain": "Pray Safe Act of 2025, as amended",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.",
+      "Pray Safe Act of 2025 This bill temporarily establishes within the Department of Homeland Security (DHS) a centralized federal clearinghouse to provide information and resources (e.g., best practices and grant information) on safety and security for nonprofit organizations, including faith-based organizations, and houses of worship regarding natural or manmade disasters, terrorist attacks, and other threats or incidents.",
+      "DHS must annually update the clearinghouse and periodically report these updates to Congress.",
+      "Additionally, the bill requires the Government Accountability Office to report to Congress on the status of federal grants and other resources devoted to the safety and security of nonprofit organizations, including faith-based organizations, and houses of worship.",
+      "The bill's requirements sunset four years after the bill's enactment."
+     ],
+     "steps": {
+      "Introduced": "2025-09-30",
+      "Committee": "2025-09-30"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/5645/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5645.xml",
+     "sp": [
+      "Grace Meng",
+      "D",
+      "NY-6"
+     ],
+     "co": {
+      "D": 25,
+      "R": 26,
+      "I": 0
+     },
+     "official": "Pray Safe Act of 2025",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr8225",
+     "ch": "House",
+     "num": "H.R. 8225",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "To designate the facility of the United States Postal Service located at 111 South Tremont Street in Tremonton, Utah, as the \"Sorensen-Estrada Post Office\".",
+     "plain": "To designate the facility of the United States Postal Service located at 111 South Tremont Street in Tremonton, Utah, as the \"Sorensen-Estrada Post Office\".",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "This bill designates the facility of the United States Postal Service located at 111 South Tremont Street in Tremonton, Utah, as the \"Sorensen-Estrada Post Office\"."
+     ],
+     "steps": {
+      "Introduced": "2026-04-09",
+      "Committee": "2026-04-09",
+      "Reported": "2026-04-29"
+     },
+     "cbo": [
+      {
+       "t": "H.R. 8225, a bill to designate the facility of the United States Postal Service located at 111 South Tremont Street in Tremonton, Utah, as the “Sorensen-Estrada Post Office”",
+       "d": "2026-05-14",
+       "u": "https://www.cbo.gov/publication/62433"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/8225/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8225.xml",
+     "sp": [
+      "Blake Moore",
+      "R",
+      "UT-1"
+     ],
+     "co": {
+      "D": 0,
+      "R": 3,
+      "I": 0
+     },
+     "official": "To designate the facility of the United States Postal Service located at 111 South Tremont Street in Tremonton, Utah, as the \"Sorensen-Estrada Post Office\".",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr6099",
+     "ch": "House",
+     "num": "H.R. 6099",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "To designate the facility of the United States Postal Service located at 2200 South Salina Street in Syracuse, New York, as the \"Wallie Howard Jr. Post Office Building\".",
+     "plain": "To designate the facility of the United States Postal Service located at 2200 South Salina Street in Syracuse, New York, as the \"Wallie Howard Jr. Post Office Building\".",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "This bill designates the facility of the United States Postal Service located at 2200 South Salina Street in Syracuse, New York, as the \"Wallie Howard Jr.",
+      "Post Office Building\"."
+     ],
+     "steps": {
+      "Introduced": "2025-11-18",
+      "Committee": "2025-11-18",
+      "Reported": "2026-04-29"
+     },
+     "cbo": [
+      {
+       "t": "H. R. 6099, a bill to designate the facility of the United States Postal Service located at 2200 South Salina Street in Syracuse, New York, as the “Wallie Howard Jr. Post Office Building”",
+       "d": "2026-05-14",
+       "u": "https://www.cbo.gov/publication/62430"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/6099/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6099.xml",
+     "sp": [
+      "John Mannion",
+      "D",
+      "NY-22"
+     ],
+     "co": {
+      "D": 15,
+      "R": 5,
+      "I": 0
+     },
+     "official": "To designate the facility of the United States Postal Service located at 2200 South Salina Street in Syracuse, New York, as the \"Wallie Howard Jr. Post Office Building\".",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr2488",
+     "ch": "House",
+     "num": "H.R. 2488",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "To designate the facility of the United States Postal Service located at 3817 Marysville Boulevard in Sacramento, California, as the \"Grantland Johnson Post Office\".",
+     "plain": "To designate the facility of the United States Postal Service located at 3817 Marysville Boulevard in Sacramento, California, as the \"Grantland Johnson Post Office\".",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "This bill designates the facility of the United States Postal Service located at 3817 Marysville Boulevard in Sacramento, California, as the \"Grantland Johnson Post Office\"."
+     ],
+     "steps": {
+      "Introduced": "2025-03-31",
+      "Committee": "2025-03-31",
+      "Reported": "2026-04-29"
+     },
+     "cbo": [
+      {
+       "t": "H. R. 2488, a bill to designate the facility of the United States Postal Service located at 3817 Marysville Boulevard in Sacramento, California, as the “Grantland Johnson Post Office”",
+       "d": "2026-05-14",
+       "u": "https://www.cbo.gov/publication/62429"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/2488/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2488.xml",
+     "sp": [
+      "Ami Bera",
+      "D",
+      "CA-6"
+     ],
+     "co": {
+      "D": 42,
+      "R": 7,
+      "I": 1
+     },
+     "official": "To designate the facility of the United States Postal Service located at 3817 Marysville Boulevard in Sacramento, California, as the \"Grantland Johnson Post Office\".",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr9026",
+     "ch": "House",
+     "num": "H.R. 9026",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "To designate the facility of the United States Postal Service located at 80 Atlantic Avenue in Oceanside, New York, as the \"Detective Luis G. Alvarez Post Office\".",
+     "plain": "To designate the facility of the United States Postal Service located at 80 Atlantic Avenue in Oceanside, New York, as the \"Detective Luis G. Alvarez Post Office\".",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "This bill designates the facility of the United States Postal Service located at 80 Atlantic Avenue in Oceanside, New York, as the \"Detective Luis G.",
+      "Alvarez Post Office\"."
+     ],
+     "steps": {
+      "Introduced": "2026-05-26",
+      "Committee": "2026-05-26",
+      "Reported": "2026-07-22"
+     },
+     "cbo": [
+      {
+       "t": "H.R. 9026, a bill to designate the facility of the United States Postal Service located at 80 Atlantic Avenue in Oceanside, New York, as the &quot;Detective Luis G. Alvarez Post Office&quot;",
+       "d": "2026-08-04",
+       "u": "https://www.cbo.gov/publication/62625"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/9026/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9026.xml",
+     "sp": [
+      "Laura Gillen",
+      "D",
+      "NY-4"
+     ],
+     "co": {
+      "D": 18,
+      "R": 7,
+      "I": 0
+     },
+     "official": "To designate the facility of the United States Postal Service located at 80 Atlantic Avenue in Oceanside, New York, as the \"Detective Luis G. Alvarez Post Office\".",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr8359",
+     "ch": "House",
+     "num": "H.R. 8359",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "To change the address of the postal facility designated in honor of Specialist Jeffrey L. White, Jr.",
+     "plain": "To change the address of the postal facility designated in honor of Specialist Jeffrey L. White, Jr.",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "This bill updates in statute the address of the Specialist Jeffrey L.",
+      "Post Office in Pacific, Missouri, since the post office has moved to a new building."
+     ],
+     "steps": {
+      "Introduced": "2026-04-16",
+      "Committee": "2026-04-16",
+      "Reported": "2026-07-22"
+     },
+     "cbo": [
+      {
+       "t": "H.R. 8359, a bill to change the address of the postal facility designated in honor of Specialist Jeffrey L. White, Jr.",
+       "d": "2026-08-04",
+       "u": "https://www.cbo.gov/publication/62627"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/8359/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8359.xml",
+     "sp": [
+      "Ann Wagner",
+      "R",
+      "MO-2"
+     ],
+     "co": {
+      "D": 2,
+      "R": 5,
+      "I": 0
+     },
+     "official": "To change the address of the postal facility designated in honor of Specialist Jeffrey L. White, Jr.",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr8945",
+     "ch": "House",
+     "num": "H.R. 8945",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "To designate the facility of the United States Postal Service located at 86-014 Farrington Highway in Wai'anae, Hawai'i, as the \"U.S. Representative Colleen Hanabusa Post Office Building\".",
+     "plain": "To designate the facility of the United States Postal Service located at 86-014 Farrington Highway in Wai'anae, Hawai'i, as the \"U.S. Representative Colleen Hanabusa Post Office Building\".",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "This bill designates the facility of the United States Postal Service located at 86-014 Farrington Highway in Wai'anae, Hawai'i, as the \"U.S Representative Colleen Hanabusa Post Office Building\"."
+     ],
+     "steps": {
+      "Introduced": "2026-05-20",
+      "Committee": "2026-05-20",
+      "Reported": "2026-07-22"
+     },
+     "cbo": [
+      {
+       "t": "H.R. 8945, a bill to designate the facility of the United States Postal Service located at 86–014 Farrington Highway in Wai’anae, Hawai’i, as the &quot;U.S. Representative Colleen Hanabusa Post Office Building&quot;",
+       "d": "2026-08-04",
+       "u": "https://www.cbo.gov/publication/62623"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/8945/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8945.xml",
+     "sp": [
+      "Jill Tokuda",
+      "D",
+      "HI-2"
+     ],
+     "co": {
+      "D": 5,
+      "R": 5,
+      "I": 0
+     },
+     "official": "To designate the facility of the United States Postal Service located at 86-014 Farrington Highway in Wai'anae, Hawai'i, as the \"U.S. Representative Colleen Hanabusa Post Office Building\".",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr4283",
+     "ch": "House",
+     "num": "H.R. 4283",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "To designate the facility of the United States Postal Service located at 1157 West Mission Avenue in Escondido, California, as the \"Captain E. Royce Williams Post Office Building\".",
+     "plain": "To designate the facility of the United States Postal Service located at 1157 West Mission Avenue in Escondido, California, as the \"Captain E. Royce Williams Post Office Building\".",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "This bill designates the facility of the United States Postal Service located at 1157 West Mission Avenue in Escondido, California, as the \"Captain E.",
+      "Royce Williams Post Office Building\"."
+     ],
+     "steps": {
+      "Introduced": "2025-07-02",
+      "Committee": "2025-07-02",
+      "Reported": "2026-07-22"
+     },
+     "cbo": [
+      {
+       "t": "H.R. 4283, a bill to designate the facility of the United States Postal Service located at 1157 West Mission Avenue in Escondido, California, as the &quot;Captain E. Royce Williams Post Office Building&quot;",
+       "d": "2026-08-04",
+       "u": "https://www.cbo.gov/publication/62618"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/4283/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4283.xml",
+     "sp": [
+      "Darrell Issa",
+      "R",
+      "CA-48"
+     ],
+     "co": {
+      "D": 9,
+      "R": 5,
+      "I": 0
+     },
+     "official": "To designate the facility of the United States Postal Service located at 1157 West Mission Avenue in Escondido, California, as the \"Captain E. Royce Williams Post Office Building\".",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr8419",
+     "ch": "House",
+     "num": "H.R. 8419",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "To designate the facility of the United States Postal Service located at 3255 Northwest 94th Avenue in Coral Springs, Florida, as the \"Nancy Metayer Post Office Building\".",
+     "plain": "To designate the facility of the United States Postal Service located at 3255 Northwest 94th Avenue in Coral Springs, Florida, as the \"Nancy Metayer Post Office Building\".",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "This bill designates the facility of the United States Postal Service located at 3255 Northwest 94th Avenue in Coral Springs, Florida, as the \"Nancy Metayer Post Office Building\"."
+     ],
+     "steps": {
+      "Introduced": "2026-04-21",
+      "Committee": "2026-04-21",
+      "Reported": "2026-07-22"
+     },
+     "cbo": [
+      {
+       "t": "H.R. 8419, a bill to designate the facility of the United States Postal Service located at 3255 Northwest 94th Avenue in Coral Springs, Florida, as the &quot;Nancy Metayer Post Office Building&quot;",
+       "d": "2026-08-04",
+       "u": "https://www.cbo.gov/publication/62622"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/8419/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8419.xml",
+     "sp": [
+      "Jared Moskowitz",
+      "D",
+      "FL-23"
+     ],
+     "co": {
+      "D": 7,
+      "R": 5,
+      "I": 0
+     },
+     "official": "To designate the facility of the United States Postal Service located at 3255 Northwest 94th Avenue in Coral Springs, Florida, as the \"Nancy Metayer Post Office Building\".",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr8326",
+     "ch": "House",
+     "num": "H.R. 8326",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "To designate the facility of the United States Postal Service located at 16 Rev Dr Martin Luther King Jr Drive in Willingboro, New Jersey, as the \"James A. Cotten Post Office\".",
+     "plain": "To designate the facility of the United States Postal Service located at 16 Rev Dr Martin Luther King Jr Drive in Willingboro, New Jersey, as the \"James A. Cotten Post Office\".",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "This bill designates the facility of the United States Postal Service located at 16 Rev Dr Martin Luther King Jr Drive in Willingboro, New Jersey, as the \"James A."
+     ],
+     "steps": {
+      "Introduced": "2026-04-16",
+      "Committee": "2026-04-16",
+      "Reported": "2026-07-22"
+     },
+     "cbo": [
+      {
+       "t": "H.R. 8326, a bill to designate the facility of the United States Postal Service located at 16 Rev Dr Martin Luther King Jr Drive in Willingboro, New Jersey, as the &quot;James A. Cotten Post Office&quot;",
+       "d": "2026-08-04",
+       "u": "https://www.cbo.gov/publication/62621"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/8326/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8326.xml",
+     "sp": [
+      "Herbert Conaway",
+      "D",
+      "NJ-3"
+     ],
+     "co": {
+      "D": 9,
+      "R": 3,
+      "I": 0
+     },
+     "official": "To designate the facility of the United States Postal Service located at 16 Rev Dr Martin Luther King Jr Drive in Willingboro, New Jersey, as the \"James A. Cotten Post Office\".",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr8999",
+     "ch": "House",
+     "num": "H.R. 8999",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "To designate the facility of the United States Postal Service located at 324 Washington Avenue, Suite 1 in Grand Haven, Michigan, as the \"Ell Thomas Simantz Post Office Building\".",
+     "plain": "To designate the facility of the United States Postal Service located at 324 Washington Avenue, Suite 1 in Grand Haven, Michigan, as the \"Ell Thomas Simantz Post Office Building\".",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "This bill designates the facility of the United States Postal Service located at 324 Washington Avenue, Suite 1 in Grand Haven, Michigan, as the \"Ell Thomas Simantz Post Office Building\"."
+     ],
+     "steps": {
+      "Introduced": "2026-05-21",
+      "Committee": "2026-05-21",
+      "Reported": "2026-07-22"
+     },
+     "cbo": [
+      {
+       "t": "H.R. 8999, a bill to designate the facility of the United States Postal Service located at 324 Washington Avenue, Suite 1 in Grand Haven, Michigan, as the &quot;Ell Thomas Simantz Post Office Building&quot;",
+       "d": "2026-08-04",
+       "u": "https://www.cbo.gov/publication/62624"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/8999/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8999.xml",
+     "sp": [
+      "Hillary Scholten",
+      "D",
+      "MI-3"
+     ],
+     "co": {
+      "D": 5,
+      "R": 7,
+      "I": 0
+     },
+     "official": "To designate the facility of the United States Postal Service located at 324 Washington Avenue, Suite 1 in Grand Haven, Michigan, as the \"Ell Thomas Simantz Post Office Building\".",
+     "whatFromCRS": true
+    },
+    {
+     "id": "s675",
+     "ch": "House",
+     "num": "S. 675",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Theodore Roosevelt Presidential Library Act",
+     "plain": "Theodore Roosevelt Presidential Library Act",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Theodore Roosevelt Presidential Library Act This bill authorizes the Department of the Interior to provide grants and loan objects to the Theodore Roosevelt Presidential Library Foundation to establish a presidential library.",
+      "Specifically, Interior may provide grants to the foundation for establishing the Theodore Roosevelt Presidential Library in Medora, North Dakota, to provide materials and educational services to the public regarding the life of Theodore Roosevelt.",
+      "The foundation must receive certain matching funds from North Dakota or other nonfederal sources before Interior may provide the grants.",
+      "The bill prohibits the use of these grants for the maintenance or operations of the presidential library.",
+      "The bill also authorizes Interior to loan from its agencies to the foundation federal museum artifacts and objects relating to Theodore Roosevelt."
+     ],
+     "steps": {
+      "Introduced": "2025-02-20",
+      "Committee": "2025-02-20",
+      "Floor vote (first chamber)": "2026-06-22",
+      "Reported": "2026-09-15"
+     },
+     "cbo": [
+      {
+       "t": "S. 675, Theodore Roosevelt Presidential Library Act",
+       "d": "2026-10-08",
+       "u": "https://www.cbo.gov/publication/62845"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/675/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s675.xml",
+     "sp": [
+      "John Hoeven",
+      "R",
+      "ND"
+     ],
+     "co": {
+      "D": 1,
+      "R": 1,
+      "I": 0
+     },
+     "official": "Theodore Roosevelt Presidential Library Act",
+     "whatFromCRS": true
+    },
+    {
+     "id": "s257",
+     "ch": "House",
+     "num": "S. 257",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Promoting Resilient Supply Chains Act of 2025",
+     "plain": "Promoting Resilient Supply Chains Act of 2025",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Promoting Resilient Supply Chains Act of 2025 This bill requires the Industry and Analysis office of the International Trade Administration of the Department of Commerce to promote the resilience of critical industries and supply chains and respond to disruptions.",
+      "Specifically, the office must (1) establish the Supply Chain Resilience Working Group;",
+      "(2) assess, map, and model critical supply chains;",
+      "(3) identify high-priority supply chain gaps and vulnerabilities in critical industries;",
+      "(4) identify and evaluate the effect of potential supply chain disruptions on market stability; and (5) collaborate with other governmental bodies and key international partners to identify opportunities to reduce supply chain gaps and vulnerabilities."
+     ],
+     "steps": {
+      "Introduced": "2025-01-27",
+      "Committee": "2025-01-27",
+      "Reported": "2025-04-28",
+      "Floor vote (first chamber)": "2025-06-26"
+     },
+     "cbo": [
+      {
+       "t": "S. 257, Promoting Resilient Supply Chains Act of 2025",
+       "d": "2025-02-19",
+       "u": "https://www.cbo.gov/publication/61206"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/257/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s257.xml",
+     "sp": [
+      "Maria Cantwell",
+      "D",
+      "WA"
+     ],
+     "co": {
+      "D": 2,
+      "R": 2,
+      "I": 0
+     },
+     "official": "Promoting Resilient Supply Chains Act of 2025",
+     "whatFromCRS": true
+    },
+    {
+     "id": "s289",
+     "ch": "House",
+     "num": "S. 289",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Youth Poisoning Protection Act",
+     "plain": "Youth Poisoning Protection Act",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Youth Poisoning Protection Act This bill makes a consumer product with a concentration of sodium nitrite of 10% or greater a banned hazardous product.",
+      "The restriction does not apply to specified drugs, medical devices, cosmetics, or food products."
+     ],
+     "steps": {
+      "Introduced": "2025-01-29",
+      "Committee": "2025-01-29",
+      "Reported": "2025-07-29",
+      "Floor vote (first chamber)": "2026-08-03"
+     },
+     "cbo": [
+      {
+       "t": "S. 289, Youth Poisoning Protection Act",
+       "d": "2025-07-29",
+       "u": "https://www.cbo.gov/publication/61597"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/289/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s289.xml",
+     "sp": [
+      "Tammy Duckworth",
+      "D",
+      "IL"
+     ],
+     "co": {
+      "D": 1,
+      "R": 2,
+      "I": 0
+     },
+     "official": "Youth Poisoning Protection Act",
+     "whatFromCRS": true
+    },
+    {
+     "id": "s2563",
+     "ch": "House",
+     "num": "S. 2563",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Global Investment in American Jobs Act of 2025",
+     "plain": "Global Investment in American Jobs Act of 2025",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Global Investment in American Jobs Act of 2025 This bill requires the Department of Commerce and the Government Accountability Office to review and report on the global competitiveness of the United States in attracting foreign direct investment from responsible private sector entities based in trusted countries.",
+      "The review must address foreign trade barriers faced by advanced technology firms.",
+      "Among other elements, the review must include an assessment of (1) the current economic impact of foreign direct investment in the United States;",
+      "(2) federal policies that facilitate foreign direct investment;",
+      "(3) challenges posed by foreign direct investment, particularly acquisitions, in the United States by state-owned or state-backed enterprises, including by companies or entities owned by foreign countries of concern (e.g., China); and (4) the adequacy of federal efforts to encourage and facilitate foreign direct investment in the United States."
+     ],
+     "steps": {
+      "Introduced": "2025-07-31",
+      "Committee": "2025-07-31",
+      "Reported": "2026-03-12",
+      "Floor vote (first chamber)": "2026-03-22"
+     },
+     "cbo": [
+      {
+       "t": "S. 2563, Global Investment in American Jobs Act of 2025",
+       "d": "2026-01-13",
+       "u": "https://www.cbo.gov/publication/62017"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/2563/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2563.xml",
+     "sp": [
+      "Todd Young",
+      "R",
+      "IN"
+     ],
+     "co": {
+      "D": 1,
+      "R": 0,
+      "I": 0
+     },
+     "official": "Global Investment in American Jobs Act of 2025",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr8730",
+     "ch": "House",
+     "num": "H.R. 8730",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Connected Vehicle Security Act of 2026, as amended",
+     "plain": "Connected Vehicle Security Act of 2026, as amended",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.",
+      "Connected Vehicle Security Act of 2026 This bill prohibits the importation, manufacture, sale, resale, or introduction into U.S. interstate commerce of motor vehicles and related software and vehicle connectivity system hardware components associated with China, Russia, Iran, or North Korea.",
+      "Current regulations administered by the Department of Commerce's Bureau of Industry and Security (BIS) prohibit transactions involving vehicle connectivity system hardware and covered software designed, developed, manufactured, or supplied by persons owned by, controlled by, or subject to the jurisdiction or direction of China or Russia.",
+      "The bill expands the BIS regulatory framework, including by expanding the countries covered by the prohibition to include China, Russia, Iran, and North Korea.",
+      "(Current BIS regulations apply only to China and Russia.) BIS must update its regulations in accordance with the bill."
+     ],
+     "steps": {
+      "Introduced": "2026-05-11",
+      "Committee": "2026-05-11"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/8730/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8730.xml",
+     "sp": [
+      "John Moolenaar",
+      "R",
+      "MI-2"
+     ],
+     "co": {
+      "D": 71,
+      "R": 97,
+      "I": 0
+     },
+     "official": "Connected Vehicle Security Act of 2026",
+     "whatFromCRS": true
+    },
+    {
+     "id": "s4460",
+     "ch": "House",
+     "num": "S. 4460",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Rural Community Hospital Demonstration Program Reauthorization",
+     "plain": "Rural Community Hospital Demonstration Program Reauthorization",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Rural Community Hospital Demonstration Program Reauthorization This bill extends the Rural Community Hospital Demonstration Program for an additional five years.",
+      "The program tests the feasibility of cost-based reimbursement under Medicare for small rural hospitals that are too large to qualify for special payment as critical access hospitals.",
+      "The bill specifies that hospitals that participate in the program between December 30, 2024, and January 1, 2027, may continue to participate during the five-year extension period."
+     ],
+     "steps": {
+      "Introduced": "2026-04-30",
+      "Committee": "2026-04-30",
+      "Floor vote (first chamber)": "2026-05-20"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/4460/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4460.xml",
+     "sp": [
+      "Chuck Grassley",
+      "R",
+      "IA"
+     ],
+     "co": {
+      "D": 7,
+      "R": 8,
+      "I": 1
+     },
+     "official": "Rural Community Hospital Demonstration Program Reauthorization",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr8409",
+     "ch": "House",
+     "num": "H.R. 8409",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Post-Disaster Protection Act",
+     "plain": "Post-Disaster Protection Act",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Post-Disaster Protection Act This bill extends from 60 days to 90 days the period during which an applicant for federal disaster assistance may appeal a decision relating to such assistance (e.g., eligibility or funding amounts).",
+      "The period begins on the day the applicant receives notice of the decision.",
+      "This administrative appeals process generally applies to public entities, individuals, households, and certain eligible nonprofits that apply for assistance from the Federal Emergency Management Agency (FEMA) pursuant to a major disaster or emergency declaration."
+     ],
+     "steps": {
+      "Introduced": "2026-04-21",
+      "Committee": "2026-04-21",
+      "Reported": "2026-09-15"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/8409/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8409.xml",
+     "sp": [
+      "Maxwell Frost",
+      "D",
+      "FL-10"
+     ],
+     "co": {
+      "D": 6,
+      "R": 11,
+      "I": 0
+     },
+     "official": "Post-Disaster Protection Act",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr10443",
+     "ch": "House",
+     "num": "H.R. 10443",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "American Procurement Improvement Act of 2026",
+     "plain": "American Procurement Improvement Act of 2026",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Plain-language summary not written yet. Read the full text link."
+     ],
+     "steps": {
+      "Introduced": "2026-09-16",
+      "Committee": "2026-09-16"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/10443/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10443.xml",
+     "sp": [
+      "Steny Hoyer",
+      "D",
+      "MD-5"
+     ],
+     "co": {
+      "D": 7,
+      "R": 4,
+      "I": 0
+     },
+     "official": "American Procurement Improvement Act of 2026"
+    },
+    {
+     "id": "s861",
+     "ch": "House",
+     "num": "S. 861",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Disaster Assistance Simplification Act",
+     "plain": "Disaster Assistance Simplification Act",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Disaster Assistance Simplification Act This bill directs the Federal Emergency Management Agency (FEMA) to develop and establish a unified intake process and system for applicants for assistance provided by a disaster assistance agency.",
+      "The system must facilitate a consolidated application for any form of disaster assistance provided by a disaster assistance agency when appropriate to support the nature and purposes of the assistance; carry out the purposes of disaster assistance programs swiftly, efficiently, equitably, and in accordance with specified laws and privacy and data protections; and support the detection, prevention, and investigation of waste, fraud, abuse, or discrimination in the administration of disaster assistance programs.",
+      "Further, the system must, among other things accept applications for disaster assistance programs; permit applicants to receive status updates on such applications; allow applicants to update disaster assistance information throughout their recovery journeys; permit the distribution of information on additional recovery resources to disaster survivors that may be available in a disaster-stricken jurisdiction in coordination with appropriate federal, state, local, and tribal partners; and permit disaster assistance agencies to communicate directly with disaster survivors.",
+      "Not later than 30 days after receiving a request from a disaster assistance agency to update questions in the consolidated application needed to administer the disaster assistance programs of the agency, FEMA must make those updates.",
+      "The bill requires reports and congressional briefings from FEMA, and a report from the Government Accountability Office, relating to the bill's implementation."
+     ],
+     "steps": {
+      "Introduced": "2025-03-05",
+      "Committee": "2025-03-05",
+      "Reported": "2025-11-07",
+      "Floor vote (first chamber)": "2025-12-16"
+     },
+     "cbo": [
+      {
+       "t": "S. 861, Disaster Assistance Simplification Act",
+       "d": "2026-04-13",
+       "u": "https://www.cbo.gov/publication/62325"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/861/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s861.xml",
+     "sp": [
+      "Gary Peters",
+      "D",
+      "MI"
+     ],
+     "co": {
+      "D": 0,
+      "R": 5,
+      "I": 0
+     },
+     "official": "Disaster Assistance Simplification Act",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr3286",
+     "ch": "House",
+     "num": "H.R. 3286",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Mammoth Cave National Park Boundary Adjustment Act of 2025, as amended",
+     "plain": "Mammoth Cave National Park Boundary Adjustment Act of 2025, as amended",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.",
+      "Mammoth Cave National Park Boundary Adjustment Act of 2026 This bill authorizes the National Park Service (NPS) to expand the boundary of Mammoth Cave National Park in Kentucky.",
+      "Specifically, the bill authorizes the NPS to acquire approximately 551.14 acres of land and land interests for the park.",
+      "The NPS may only obtain such land and interests from a willing seller, donation, or exchange."
+     ],
+     "steps": {
+      "Introduced": "2025-05-08",
+      "Committee": "2025-05-08"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/3286/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3286.xml",
+     "sp": [
+      "Brett Guthrie",
+      "R",
+      "KY-2"
+     ],
+     "co": {
+      "D": 1,
+      "R": 4,
+      "I": 0
+     },
+     "official": "Mammoth Cave National Park Boundary Adjustment Act of 2025",
+     "whatFromCRS": true
+    },
+    {
+     "id": "s432",
+     "ch": "House",
+     "num": "S. 432",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Fort Ontario Holocaust Refugee Shelter National Historical Park Establishment Act, as amended",
+     "plain": "Fort Ontario Holocaust Refugee Shelter National Historical Park Establishment Act, as amended",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Plain-language summary not written yet. Read the full text link."
+     ],
+     "steps": {
+      "Introduced": "2025-02-05",
+      "Committee": "2025-02-05",
+      "Floor vote (first chamber)": "2026-11-12"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/432/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s432.xml",
+     "sp": [
+      "Kirsten Gillibrand",
+      "D",
+      "NY"
+     ],
+     "co": {
+      "D": 1,
+      "R": 0,
+      "I": 0
+     },
+     "official": "Fort Ontario Holocaust Refugee Shelter National Historical Park Establishment Act"
+    },
+    {
+     "id": "s2887",
+     "ch": "House",
+     "num": "S. 2887",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Route 66 National Historic Trail Designation Act",
+     "plain": "Route 66 National Historic Trail Designation Act",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Route 66 National Historic Trail Designation Act This bill designates a trail of approximately 2,400 miles extending from Chicago, Illinois, to Santa Monica, California, as the Route 66 National Historic Trail.",
+      "The trail must be administered by the Department of the Interior in a manner that respects and maintains its idiosyncratic nature.",
+      "Interior must also consult with affected Indian tribes prior to undertaking an activity that would have substantial direct impacts on the tribes.",
+      "Interior may not use eminent domain or condemnation in carrying out this bill."
+     ],
+     "steps": {
+      "Introduced": "2025-09-18",
+      "Committee": "2025-09-18",
+      "Reported": "2026-09-17",
+      "Floor vote (first chamber)": "2026-11-12"
+     },
+     "cbo": [
+      {
+       "t": "S. 2887, Route 66 National Historic Trail Designation Act",
+       "d": "2026-11-24",
+       "u": "https://www.cbo.gov/publication/62930"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/2887/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2887.xml",
+     "sp": [
+      "Ted Cruz",
+      "R",
+      "TX"
+     ],
+     "co": {
+      "D": 4,
+      "R": 1,
+      "I": 0
+     },
+     "official": "Route 66 National Historic Trail Designation Act",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr8674",
+     "ch": "House",
+     "num": "H.R. 8674",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Geese House Site Conveyance Act",
+     "plain": "Geese House Site Conveyance Act",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.",
+      "Geese House Site Conveyance Act This bill directs the Department of the Interior to convey approximately 21,578 acres within Denali National Park and Preserve in Alaska to Doyon, Limited.",
+      "(Doyon is an Alaska Native regional corporation with headquarters in Fairbanks, Alaska.) The bill identifies the federal land to be conveyed to Doyon and excludes certain lots and lakebed areas from the conveyance.",
+      "Interior must reserve public easements when conveying the land.",
+      "The bill prohibits Doyon from (1) alienating or transferring the conveyed land to any person or entity other than the United States, (2) authorizing mining or mineral activities on the conveyed land, or (3) permitting development of the conveyed land for any use that would derogate the cultural value or significance of the Geese House."
+     ],
+     "steps": {
+      "Introduced": "2026-05-07",
+      "Committee": "2026-05-07",
+      "Reported": "2026-11-18"
+     },
+     "cbo": [
+      {
+       "t": "H.R. 8674, Geese House Site Conveyance Act",
+       "d": "2026-11-23",
+       "u": "https://www.cbo.gov/publication/62929"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/8674/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8674.xml",
+     "sp": [
+      "Nicholas Begich",
+      "R",
+      "AK"
+     ],
+     "co": {
+      "D": 0,
+      "R": 0,
+      "I": 0
+     },
+     "official": "Geese House Site Conveyance Act",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr7031",
+     "ch": "House",
+     "num": "H.R. 7031",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Making National Parks Safer Act, as amended",
+     "plain": "Making National Parks Safer Act, as amended",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.",
+      "Making National Parks Safer Act This bill directs the National Park Service (NPS) to assess the implementation status and estimated costs of Next Generation 911 (NG911) systems at existing emergency communications centers in NPS units.",
+      "NG911 systems are certain interoperable, digital, and secure Internet Protocol-based systems for receiving 9-1-1 calls."
+     ],
+     "steps": {
+      "Introduced": "2026-01-13",
+      "Committee": "2026-01-13"
+     },
+     "cbo": [
+      {
+       "t": "H.R. 7031, Making National Parks Safer Act",
+       "d": "2026-11-23",
+       "u": "https://www.cbo.gov/publication/62928"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/7031/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7031.xml",
+     "sp": [
+      "Russ Fulcher",
+      "R",
+      "ID-1"
+     ],
+     "co": {
+      "D": 0,
+      "R": 1,
+      "I": 0
+     },
+     "official": "Making National Parks Safer Act",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr9416",
+     "ch": "House",
+     "num": "H.R. 9416",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Ocmulgee Mounds National Park Redesignation Act, as amended",
+     "plain": "Ocmulgee Mounds National Park Redesignation Act, as amended",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.",
+      "Ocmulgee Mounds National Park Redesignation Act This bill redesignates the Ocmulgee Mounds National Historical Park in Georgia as the Ocmulgee Mounds National Park.",
+      "Additionally, the bill provides for land to be taken into trust for the benefit of the Muscogee (Creek) Nation.",
+      "The National Park Service (NPS) must allow fishing on the waters of the national park.",
+      "However, the NPS may limit fishing in certain zones or periods for reasons of public safety, administration, fish or wildlife management, or emergencies."
+     ],
+     "steps": {
+      "Introduced": "2026-06-24",
+      "Committee": "2026-06-24"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/9416/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9416.xml",
+     "sp": [
+      "Austin Scott",
+      "R",
+      "GA-8"
+     ],
+     "co": {
+      "D": 4,
+      "R": 7,
+      "I": 0
+     },
+     "official": "Ocmulgee Mounds National Park Redesignation Act",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr7882",
+     "ch": "House",
+     "num": "H.R. 7882",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "To provide for the leasing of certain deposits of minerals located within the City of Carlsbad, New Mexico, as amended",
+     "plain": "To provide for the leasing of certain deposits of minerals located within the City of Carlsbad, New Mexico, as amended",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.",
+      "This bill authorizes the Bureau of Land Management (BLM) to lease deposits of minerals located on federal land within the city of Carlsbad, New Mexico, if the city provides written consent.",
+      "When issuing a lease, the BLM must include a no surface occupancy stipulation in it.",
+      "A lessee or operator of such lease must provide certain financial assurances before commencing operations under the lease."
+     ],
+     "steps": {
+      "Introduced": "2026-03-09",
+      "Committee": "2026-03-09"
+     },
+     "cbo": [
+      {
+       "t": "H.R. 7882, a bill to provide for the leasing of certain deposits of minerals located within the City of Carlsbad, New Mexico",
+       "d": "2026-09-29",
+       "u": "https://www.cbo.gov/publication/62816"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/7882/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7882.xml",
+     "sp": [
+      "Pete Stauber",
+      "R",
+      "MN-8"
+     ],
+     "co": {
+      "D": 0,
+      "R": 2,
+      "I": 0
+     },
+     "official": "To provide for the leasing of certain deposits of minerals located within the City of Carlsbad, New Mexico.",
+     "whatFromCRS": true
+    },
+    {
+     "id": "s1112",
+     "ch": "House",
+     "num": "S. 1112",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Big Bend National Park Boundary Adjustment Act",
+     "plain": "Big Bend National Park Boundary Adjustment Act",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Big Bend National Park Boundary Adjustment Act This bill authorizes the Department of the Interior to acquire, by donation or exchange, approximately 6,100 acres of land or interests in land generally identified as Tracts to Include in Boundary on the map titled Big Bend National Park, Proposed Boundary Adjustment and dated November 2022.",
+      "Upon the acquisition of any land or interests in land, Interior shall revise the boundary of the park to include the acquired land or interests in land and shall administer them as part of the park.",
+      "Interior, in carrying out this bill, may not use eminent domain or condemnation."
+     ],
+     "steps": {
+      "Introduced": "2025-03-25",
+      "Committee": "2025-03-25",
+      "Floor vote (first chamber)": "2025-06-18"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/1112/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1112.xml",
+     "sp": [
+      "John Cornyn",
+      "R",
+      "TX"
+     ],
+     "co": {
+      "D": 1,
+      "R": 0,
+      "I": 0
+     },
+     "official": "Big Bend National Park Boundary Adjustment Act",
+     "whatFromCRS": true
+    },
+    {
+     "id": "s2754",
+     "ch": "House",
+     "num": "S. 2754",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Crystal Reservoir Conveyance Act",
+     "plain": "Crystal Reservoir Conveyance Act",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Crystal Reservoir Conveyance Act This bill directs the Forest Service to convey specified property and water rights in Ouray County, Colorado, to the City of Ouray, Colorado, for use as open space for recreational activities (such as fishing) at no cost to the public.",
+      "The property and water rights include the site known as Crystal Reservoir and the associated lake and infrastructure, Full Moon Dam and the associated facilities, and the approximately 45-acre parcel of land underlying and surrounding Crystal Reservoir.",
+      "The conveyance must (1) convey fee simple title to the land;",
+      "(2) be subject to existing valid rights and easements; and (3) be completed at no cost to the city, except for costs related to necessary surveys.",
+      "The conveyance must also be subject to a reversionary interest whereby if the land is used in a manner that violates the conveyance, the land shall revert to the United States, subject to the discretion of the Forest Service."
+     ],
+     "steps": {
+      "Introduced": "2025-09-10",
+      "Committee": "2025-09-10",
+      "Reported": "2026-09-17",
+      "Floor vote (first chamber)": "2026-09-30"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/2754/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2754.xml",
+     "sp": [
+      "Michael Bennet",
+      "D",
+      "CO"
+     ],
+     "co": {
+      "D": 1,
+      "R": 0,
+      "I": 0
+     },
+     "official": "Crystal Reservoir Conveyance Act",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr8546",
+     "ch": "House",
+     "num": "H.R. 8546",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Pechanga Band of Indians Water Rights Settlement Technical Amendments Act",
+     "plain": "Pechanga Band of Indians Water Rights Settlement Technical Amendments Act",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.",
+      "Pechanga Band of Indians Water Rights Settlement Technical Amendments Act This bill revises a specified water rights settlement agreement entered into by the Pechanga Band of Luiseño Mission Indians (a Tribe with a reservation located near Temecula, California), the United States, and others.",
+      "The Pechanga Settlement Agreement, enacted in 2016, resolved the Tribe's claims to water rights in the Santa Margarita River Watershed in Riverside County, California.",
+      "The settlement agreement became enforceable on October 1, 2020.",
+      "First, the bill revises the definition of reservation under the settlement agreement to include (1) any contiguous land held in trust by the United States for the Tribe on the enforceability date, and (2) any contiguous land located within the Santa Margarita River Watershed and placed into trust by the United States for the Tribe after the enforceability date."
+     ],
+     "steps": {
+      "Introduced": "2026-04-28",
+      "Committee": "2026-04-28",
+      "Reported": "2026-11-18"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/8546/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8546.xml",
+     "sp": [
+      "Darrell Issa",
+      "R",
+      "CA-48"
+     ],
+     "co": {
+      "D": 0,
+      "R": 1,
+      "I": 0
+     },
+     "official": "Pechanga Band of Indians Water Rights Settlement Technical Amendments Act",
+     "whatFromCRS": true
+    },
+    {
+     "id": "s1377",
+     "ch": "House",
+     "num": "S. 1377",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Theodore Roosevelt National Park Wild Horses Protection Act",
+     "plain": "Theodore Roosevelt National Park Wild Horses Protection Act",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Theodore Roosevelt National Park Wild Horses Protection Act This bill directs the Department of the Interior to maintain a genetically diverse herd of horses, with a population of no fewer than 150 horses, in the South Unit of Theodore Roosevelt National Park in North Dakota.",
+      "Interior must develop a management plan to protect the horses while ensuring that the natural resources within the park are not adversely impacted.",
+      "The bill also prohibits Interior from removing horses from the park unless the removal is (1) to maintain a genetically diverse herd of horses, (2) in the case of an emergency, or (3) to protect public health and safety.",
+      "Interior must annually monitor, assess, and publish findings regarding the population, structure, and health of the horses in the park."
+     ],
+     "steps": {
+      "Introduced": "2025-04-09",
+      "Committee": "2025-04-09",
+      "Floor vote (first chamber)": "2026-06-11",
+      "Reported": "2026-11-18"
+     },
+     "cbo": [
+      {
+       "t": "S. 1377, Theodore Roosevelt National Park Wild Horses Protection Act",
+       "d": "2026-02-17",
+       "u": "https://www.cbo.gov/publication/62138"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/1377/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1377.xml",
+     "sp": [
+      "John Hoeven",
+      "R",
+      "ND"
+     ],
+     "co": {
+      "D": 1,
+      "R": 0,
+      "I": 0
+     },
+     "official": "Theodore Roosevelt National Park Wild Horses Protection Act",
+     "whatFromCRS": true
+    },
+    {
+     "id": "s1051",
+     "ch": "House",
+     "num": "S. 1051",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Historic Greenwood District—Black Wall Street National Monument Establishment Act, as amended",
+     "plain": "Historic Greenwood District—Black Wall Street National Monument Establishment Act, as amended",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as passed by the Senate.",
+      "Historic Greenwood District—Black Wall Street National Monument Establishment Act This bill establishes the Historic Greenwood District—Black Wall Street National Monument in Tulsa, Oklahoma, contingent on the acquisition of sufficient land by the Department of the Interior.",
+      "The monument is established to preserve and interpret resources associated with Black Wall Street, the Historic Greenwood District, and the Tulsa Race Massacre of 1921.",
+      "(The Tulsa Race Massacre of 1921 occurred in the neighborhood of Greenwood in Tulsa, Oklahoma, referred to as America's Black Wall Street.",
+      "Racial violence resulted in the deaths of hundreds of Black residents and the displacement of thousands, in what came to be known as one of the worst racial attacks in U.S. history.) Under the bill, Interior may acquire up to five acres of land within a specified area to constitute the monument."
+     ],
+     "steps": {
+      "Introduced": "2025-03-13",
+      "Committee": "2025-03-13",
+      "Floor vote (first chamber)": "2025-05-22"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/1051/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1051.xml",
+     "sp": [
+      "James Lankford",
+      "R",
+      "OK"
+     ],
+     "co": {
+      "D": 1,
+      "R": 0,
+      "I": 0
+     },
+     "official": "Historic Greenwood District—Black Wall Street National Monument Establishment Act",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr9148",
+     "ch": "House",
+     "num": "H.R. 9148",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Scipio Jones House Assessment Act, as amended",
+     "plain": "Scipio Jones House Assessment Act, as amended",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.",
+      "Scipio Jones House Assessment Act This bill requires the Department of the Interior to study and determine the suitability and feasibility of (1) designating the Scipio A.",
+      "Jones House in Little Rock, Arkansas, as a a National Historic Landmark or affiliated area of the National Park System; and (2) including the house as a part of the Little Rock Central High School National Historic Site.",
+      "In conducting the study, Interior must evaluate the national significance of the house and consider alternatives for preservation."
+     ],
+     "steps": {
+      "Introduced": "2026-06-04",
+      "Committee": "2026-06-04"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/9148/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9148.xml",
+     "sp": [
+      "J. Hill",
+      "R",
+      "AR-2"
+     ],
+     "co": {
+      "D": 0,
+      "R": 0,
+      "I": 0
+     },
+     "official": "Scipio Jones House Assessment Act",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr7495",
+     "ch": "House",
+     "num": "H.R. 7495",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "To authorize the establishment of memorials to the Wisconsin infantry officers and enlisted men who fought in the Battle of Antietam and the Second Battle of Bull Run, and for other purposes, as amended",
+     "plain": "To authorize the establishment of memorials to the Wisconsin infantry officers and enlisted men who fought in the Battle of Antietam and the Second Battle of Bull Run, and for other purposes, as amended",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.",
+      "This bill directs the Department of the Interior to authorize the establishment of memorials to the Wisconsin infantry officers and enlisted men who fought in the Battle of Antietam and the Second Battle of Bull Run in 1862 during the Civil War.",
+      "Specifically, Interior may establish a memorial within the boundaries of Antietam National Battlefield in Maryland to honor the officers and enlisted men of the Second, Third, Fifth, Sixth, and Seventh Wisconsin Infantry Regiments who fought in the Battle of Antietam; and a memorial within the boundaries of Manassas National Battlefield Park in Virginia to honor the officers and enlisted men of the Second, Sixth, and Seventh Wisconsin Infantry Regiments who fought in the Second Battle of Bull Run.",
+      "The bill prohibits federal funds from being used to pay any expense to establish the memorials."
+     ],
+     "steps": {
+      "Introduced": "2026-02-11",
+      "Committee": "2026-02-11"
+     },
+     "cbo": [
+      {
+       "t": "H.R. 7495, a bill to authorize the establishment of memorials to the Wisconsin infantry officers and enlisted men who fought in the Battle of Antietam and the Second Battle of Bull Run, and for other purposes",
+       "d": "2026-11-24",
+       "u": "https://www.cbo.gov/publication/62931"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/7495/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7495.xml",
+     "sp": [
+      "Scott Fitzgerald",
+      "R",
+      "WI-5"
+     ],
+     "co": {
+      "D": 2,
+      "R": 5,
+      "I": 0
+     },
+     "official": "To authorize the establishment of memorials to the Wisconsin infantry officers and enlisted men who fought in the Battle of Antietam and the Second Battle of Bull Run, and for other purposes.",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr8276",
+     "ch": "House",
+     "num": "H.R. 8276",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Quindaro Townsite National Historic Landmark Act, as amended",
+     "plain": "Quindaro Townsite National Historic Landmark Act, as amended",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.",
+      "Quindaro Townsite National Historic Landmark Act This bill designates the Quindaro Townsite in Kansas City, Kansas, as the Quindaro Townsite National Historic Landmark.",
+      "The Department of the Interior may enter into cooperative agreements with public or private entities for the purposes of (1) protecting historic resources at the landmark, and (2) providing educational and interpretive facilities and programs at the landmark for the public.",
+      "Interior may provide technical and financial assistance to such entities."
+     ],
+     "steps": {
+      "Introduced": "2026-04-14",
+      "Committee": "2026-04-14"
+     },
+     "cbo": [
+      {
+       "t": "H.R. 8276, Quindaro Townsite National Historic Landmark Act",
+       "d": "2026-11-30",
+       "u": "https://www.cbo.gov/publication/62937"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/8276/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8276.xml",
+     "sp": [
+      "Derek Schmidt",
+      "R",
+      "KS-2"
+     ],
+     "co": {
+      "D": 2,
+      "R": 1,
+      "I": 0
+     },
+     "official": "Quindaro Townsite National Historic Landmark Act",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr8735",
+     "ch": "House",
+     "num": "H.R. 8735",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "American Sovereignty and Monterey Historic Military Site Study Act, as amended",
+     "plain": "American Sovereignty and Monterey Historic Military Site Study Act, as amended",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.",
+      "American Sovereignty and Monterey Historic Military Site Study Act This bill directs the Department of the Interior to study the suitability and feasibility of designating the Lower Presidio Historic Park in Monterey, California, as a unit of the National Park System.",
+      "In conducting the study, Interior must evaluate the national significance of the park and consider alternatives for preservation."
+     ],
+     "steps": {
+      "Introduced": "2026-05-12",
+      "Committee": "2026-05-12"
+     },
+     "cbo": [
+      {
+       "t": "H.R. 8735, American Sovereignty and Monterey Historic Military Site  Study Act",
+       "d": "2026-11-30",
+       "u": "https://www.cbo.gov/publication/62936"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/8735/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8735.xml",
+     "sp": [
+      "Jimmy Panetta",
+      "D",
+      "CA-19"
+     ],
+     "co": {
+      "D": 0,
+      "R": 0,
+      "I": 0
+     },
+     "official": "American Sovereignty and Monterey Historic Military Site Study Act",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr2785",
+     "ch": "House",
+     "num": "H.R. 2785",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "New Mexico Land Grant-Mercedes Historical or Traditional Use Cooperation and Coordination Act, as amended",
+     "plain": "New Mexico Land Grant-Mercedes Historical or Traditional Use Cooperation and Coordination Act, as amended",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "New Mexico Land Grant-Mercedes Historical or Traditional Use Cooperation and Coordination Act This bill directs the Bureau of Land Management (BLM) and the Forest Service to enter a memorandum of understanding with the New Mexico Land Grant Council to describe existing processes that land grants-mercedes may use to obtain authorization for historical, traditional, or other uses of federal lands.",
+      "Land grants-mercedes were created when Spain and Mexico issued grants of land to communities or individuals.",
+      "When the United States acquired the land, including New Mexico, a process was created for adjudicating and recognizing these property rights.",
+      "During that process, most land grants-mercedes lands became federal lands.",
+      "Today, New Mexico recognizes 27 community land grants-mercedes as political subdivisions."
+     ],
+     "steps": {
+      "Introduced": "2025-04-09",
+      "Committee": "2025-04-09"
+     },
+     "cbo": [
+      {
+       "t": "H.R. 2785, New Mexico Land Grant-Mercedes Historical or Traditional Use Cooperation and Coordination Act",
+       "d": "2026-12-01",
+       "u": "https://www.cbo.gov/publication/62941"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/2785/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2785.xml",
+     "sp": [
+      "Teresa Leger Fernandez",
+      "D",
+      "NM-3"
+     ],
+     "co": {
+      "D": 1,
+      "R": 0,
+      "I": 0
+     },
+     "official": "New Mexico Land Grant-Mercedes Historical or Traditional Use Cooperation and Coordination Act",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr6869",
+     "ch": "House",
+     "num": "H.R. 6869",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "To amend the Aamodt Litigation Settlement Act to modify a provision relating to the extension of certain dates for the completion of the Regional Water System, and for other purposes.",
+     "plain": "To amend the Aamodt Litigation Settlement Act to modify a provision relating to the extension of certain dates for the completion of the Regional Water System, and for other purposes.",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.",
+      "This bill allows the parties to the Aamodt Litigation Settlement Act to mutually agree to extend certain dates for the completion of the Pojoaque Basin Regional Water System in New Mexico.",
+      "The Aamodt Litigation Settlement Act was enacted to resolve water rights claims of the Pueblos of Pojoaque, Nambé, Tesuque, and San Ildefonso in the Pojoaque River Basin in New Mexico.",
+      "The settlement act also authorized and directed the Bureau of Reclamation to construct the Pojoaque Basin Regional Water System to serve the pueblos and non-Indian water users in the basin.",
+      "Currently, the statutory deadline for substantial completion of the regional water system is June 30, 2028."
+     ],
+     "steps": {
+      "Introduced": "2025-12-18",
+      "Committee": "2025-12-18",
+      "Reported": "2026-11-18"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/6869/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6869.xml",
+     "sp": [
+      "Teresa Leger Fernandez",
+      "D",
+      "NM-3"
+     ],
+     "co": {
+      "D": 0,
+      "R": 0,
+      "I": 0
+     },
+     "official": "To amend the Aamodt Litigation Settlement Act to modify a provision relating to the extension of certain dates for the completion of the Regional Water System, and for other purposes.",
+     "whatFromCRS": true
+    },
+    {
+     "id": "s546",
+     "ch": "House",
+     "num": "S. 546",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Technical Correction to the Shoshone-Paiute Tribes of the Duck Valley Reservation Water Rights Settlement Act of 2025, as amended",
+     "plain": "Technical Correction to the Shoshone-Paiute Tribes of the Duck Valley Reservation Water Rights Settlement Act of 2025, as amended",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.",
+      "Technical Correction to the Shoshone-Paiute Tribes of the Duck Valley Reservation Water Rights Settlement Act of 2025 This bill authorizes for FY2027-FY2033 deposit of an amount into the Shoshone-Paiute Tribes Water Rights Development Fund.",
+      "This fund was established in 2009 under the water rights settlement agreement for the Shoshone-Paiute Tribes of the Duck Valley Reservation.",
+      "(The reservation extends across the Idaho-Nevada state line.) Specifically, the bill authorizes the deposit of an amount not to exceed the amount of interest that would have accrued to the fund between March 30, 2009, and January 25, 2016, and compound interest calculated as specified in the bill."
+     ],
+     "steps": {
+      "Introduced": "2025-02-12",
+      "Committee": "2025-02-12",
+      "Reported": "2025-11-04",
+      "Floor vote (first chamber)": "2025-12-11"
+     },
+     "cbo": [
+      {
+       "t": "S. 546, Technical Correction to the Shoshone-Paiute Tribes of the Duck Valley Reservation Water Rights Settlement Act of 2025",
+       "d": "2025-03-28",
+       "u": "https://www.cbo.gov/publication/61276"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/546/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s546.xml",
+     "sp": [
+      "Catherine Cortez Masto",
+      "D",
+      "NV"
+     ],
+     "co": {
+      "D": 1,
+      "R": 2,
+      "I": 0
+     },
+     "official": "Technical Correction to the Shoshone-Paiute Tribes of the Duck Valley Reservation Water Rights Settlement Act of 2025",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr7254",
+     "ch": "House",
+     "num": "H.R. 7254",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "To amend the National Trails System Act to direct the Secretary of the Interior to conduct a study on the feasibility of designating the Bay Area Ridge National Scenic Trail, and for other purposes., as amended",
+     "plain": "To amend the National Trails System Act to direct the Secretary of the Interior to conduct a study on the feasibility of designating the Bay Area Ridge National Scenic Trail, and for other purposes., as amended",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "This bill requires the Department of the Interior to study the feasibility of designating the Bay Area Ridge Trail as a national scenic trail.",
+      "The trail extends approximately 550 miles in the San Francisco Bay Area of California.",
+      "Interior must complete the feasibility study no later than three years after this bill's enactment."
+     ],
+     "steps": {
+      "Introduced": "2026-01-27",
+      "Committee": "2026-01-27",
+      "Reported": "2026-10-29"
+     },
+     "cbo": [
+      {
+       "t": "H.R. 7254, a bill to amend the National Trails System Act to direct the Secretary of the Interior to conduct a study on the feasibility of designating the Bay Area Ridge National Scenic Trail, and for other purposes",
+       "d": "2026-10-16",
+       "u": "https://www.cbo.gov/publication/62859"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/7254/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7254.xml",
+     "sp": [
+      "Jared Huffman",
+      "D",
+      "CA-2"
+     ],
+     "co": {
+      "D": 11,
+      "R": 0,
+      "I": 0
+     },
+     "official": "To amend the National Trails System Act to direct the Secretary of the Interior to conduct a study on the feasibility of designating the Bay Area Ridge National Scenic Trail, and for other purposes.",
+     "whatFromCRS": true
+    },
+    {
+     "id": "s2245",
+     "ch": "House",
+     "num": "S. 2245",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "A bill to amend the Digital Coast Act to improve the acquisition, integration, and accessibility of data of the Digital Coast program and to extend the program.",
+     "plain": "A bill to amend the Digital Coast Act to improve the acquisition, integration, and accessibility of data of the Digital Coast program and to extend the program.",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "This bill reauthorizes through FY2030 the Digital Coast program managed by the National Oceanic and Atmospheric Administration (NOAA) and makes other changes to the program.",
+      "Through the program, NOAA administers a digital platform with data, tools, training, and other information to support coastal management needs.",
+      "The bill requires NOAA to ensure that data and resulting integrated products developed under the program are fully and freely available on the program website and via other sources.",
+      "Further, NOAA must support existing efforts to acquire and integrate data related to underground infrastructure and subsurface utilities.",
+      "Finally, NOAA must limit trainings carried out under the program to technical instruction on the use of data and tools provided by the program."
+     ],
+     "steps": {
+      "Introduced": "2025-07-10",
+      "Committee": "2025-07-10",
+      "Reported": "2026-01-30",
+      "Floor vote (first chamber)": "2026-02-26"
+     },
+     "cbo": [
+      {
+       "t": "S. 2245, a bill to amend the Digital Coast Act to improve the acquisition, integration, and accessibility of data of the Digital Coast program and to extend the program",
+       "d": "2025-12-16",
+       "u": "https://www.cbo.gov/publication/61961"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/2245/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2245.xml",
+     "sp": [
+      "Tammy Baldwin",
+      "D",
+      "WI"
+     ],
+     "co": {
+      "D": 0,
+      "R": 2,
+      "I": 0
+     },
+     "official": "A bill to amend the Digital Coast Act to improve the acquisition, integration, and accessibility of data of the Digital Coast program and to extend the program.",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr6685",
+     "ch": "House",
+     "num": "H.R. 6685",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "To amend the Internal Revenue Code of 1986 to establish an exception for multiemployer plan participants to the requirements for automatic enrollment., as amended",
+     "plain": "To amend the Internal Revenue Code of 1986 to establish an exception for multiemployer plan participants to the requirements for automatic enrollment., as amended",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.",
+      "This bill exempts certain multiemployer retirement plans that are sponsored by more than one employer and maintained as part of a collective bargaining agreement from the automatic enrollment requirements.",
+      "Under current law, certain retirement plans, such as 401(k) and 403(b) plans (types of defined contribution retirement plans) are required to allow employers to automatically enroll employees and contribute a portion of employees’ wages to such plans (unless the employee makes an election not to contribute or to contribute a different amount to the plan).",
+      "Exceptions apply for defined contribution plans maintained by government entities and churches.",
+      "The bill expands the types of retirement plans that are exempt from the automatic enrollment requirements to include multiemployer defined contribution retirement plans that are sponsored by more than one employer and maintained as part of a collective bargaining agreement."
+     ],
+     "steps": {
+      "Introduced": "2025-12-12",
+      "Committee": "2025-12-12"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/6685/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6685.xml",
+     "sp": [
+      "Brad Finstad",
+      "R",
+      "MN-1"
+     ],
+     "co": {
+      "D": 8,
+      "R": 10,
+      "I": 0
+     },
+     "official": "To amend the Internal Revenue Code of 1986 to establish an exception for multiemployer plan participants to the requirements for automatic enrollment.",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr9489",
+     "ch": "House",
+     "num": "H.R. 9489",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "GRACE for Military Survivors Act, as amended",
+     "plain": "GRACE for Military Survivors Act, as amended",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.",
+      "GRACE for Military Survivors Act This bill extends the period of time by which a military death gratuity or Servicemembers’ Group Life Insurance (SGLI) payment may be contributed to a Roth individual retirement account (Roth IRA) or Coverdell education savings account from one year to three years.",
+      "As background, an individual may contribute a military death gratuity or a SGLI payment (up to the sum of the gratuity and payment amount) to a Roth IRA or Coverdell education savings account.",
+      "Under current law, such contributions will not count toward statutory contribution limits if the contribution is made within one year from the date the payment was received.",
+      "(This is commonly referred to as a qualified rollover.) The bill treats a contribution of a military death gratuity or SGLI payment to a Roth IRA or Coverdell education savings account as a qualified rollover if the contribution is made within three years of the date the payment was received."
+     ],
+     "steps": {
+      "Introduced": "2026-06-25",
+      "Committee": "2026-06-25"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/9489/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9489.xml",
+     "sp": [
+      "Mike Thompson",
+      "D",
+      "CA-4"
+     ],
+     "co": {
+      "D": 54,
+      "R": 55,
+      "I": 0
+     },
+     "official": "GRACE for Military Survivors Act",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr1493-sa",
+     "ch": "House",
+     "num": "H.R. 1493 (Senate amendment)",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "To reauthorize and make improvements to Federal programs relating to the prevention, detection, and treatment of traumatic brain injuries, and for other purposes.",
+     "plain": "To reauthorize and make improvements to Federal programs relating to the prevention, detection, and treatment of traumatic brain injuries, and for other purposes.",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Dennis John Benigno Traumatic Brain Injury Program Reauthorization Act of 2026 This bill reauthorizes from FY2027-FY2031 and expands Department of Health and Human Services (HHS) programs relating to traumatic brain injuries.",
+      "It also requires HHS to conduct a study and report to Congress on traumatic brain injuries.",
+      "Specifically, the bill reauthorizes Centers for Disease Control and Prevention (CDC) grants to states for traumatic brain injury surveillance and registries (renaming the program after the late Representative Bill Pascrell, Jr.), CDC research and public awareness activities to reduce traumatic brain injuries, Administration for Community Living (ACL) grants to states and American Indian consortiums for services and support for individuals living with traumatic brain injuries, and ACL grants for protection and advocacy agencies supporting individuals with traumatic brain injuries.",
+      "Also, the bill generally expands the scope and requirements of these programs, including by requiring the CDC to publish information on populations at higher risk for traumatic brain injuries and strategies for preventing such injuries in these populations.",
+      "Additionally, HHS must conduct a study on long-term symptoms or conditions in people who experience traumatic brain injuries and report the findings to Congress."
+     ],
+     "steps": {
+      "Introduced": "2025-02-21",
+      "Committee": "2025-02-21",
+      "Reported": "2026-05-21",
+      "Floor vote (first chamber)": "2026-07-20",
+      "Second chamber": "2026-12-03"
+     },
+     "cbo": [],
+     "motion": "Motion to concur in the Senate amendment",
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/1493/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1493.xml",
+     "sp": [
+      "Frank Pallone",
+      "D",
+      "NJ-6"
+     ],
+     "co": {
+      "D": 3,
+      "R": 3,
+      "I": 0
+     },
+     "official": "Dennis John Benigno Traumatic Brain Injury Program Reauthorization Act of 2026",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr2001-sa",
+     "ch": "House",
+     "num": "H.R. 2001 (Senate amendment)",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Action for Dental Health Act",
+     "plain": "Action for Dental Health Act",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Action for Dental Health Act This bill reauthorizes through FY2031 grants to states for developing the dental workforce and increasing access to oral health services in designated dental health professional shortage areas.",
+      "This program is administered by the Bureau of Health Workforce within the Health Resources and Services Administration."
+     ],
+     "steps": {
+      "Introduced": "2025-03-10",
+      "Committee": "2025-03-10",
+      "Reported": "2026-07-02",
+      "Floor vote (first chamber)": "2026-07-20",
+      "Second chamber": "2026-12-03"
+     },
+     "cbo": [],
+     "motion": "Motion to concur in the Senate amendment",
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/2001/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2001.xml",
+     "sp": [
+      "Robin Kelly",
+      "D",
+      "IL-2"
+     ],
+     "co": {
+      "D": 7,
+      "R": 2,
+      "I": 0
+     },
+     "official": "Action for Dental Health Act",
+     "whatFromCRS": true
+    },
+    {
+     "id": "s2339",
+     "ch": "House",
+     "num": "S. 2339",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "EARLY Act Reauthorization of 2025",
+     "plain": "EARLY Act Reauthorization of 2025",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "EARLY Act Reauthorization of 2025 This bill reauthorizes through FY2031 programs relating to young women’s awareness of breast health and breast cancer, which are administered by the Centers for Disease Control and Prevention.",
+      "These programs include campaigns to educate young women and health care professionals, research on preventing breast cancer in younger women, and grants for resources and services to young women diagnosed with breast cancer and precancerous conditions."
+     ],
+     "steps": {
+      "Introduced": "2025-07-17",
+      "Committee": "2025-07-17",
+      "Reported": "2026-07-16",
+      "Floor vote (first chamber)": "2026-09-28"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/2339/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2339.xml",
+     "sp": [
+      "Amy Klobuchar",
+      "D",
+      "MN"
+     ],
+     "co": {
+      "D": 0,
+      "R": 1,
+      "I": 0
+     },
+     "official": "EARLY Act Reauthorization of 2025",
+     "whatFromCRS": true
+    },
+    {
+     "id": "s4395",
+     "ch": "House",
+     "num": "S. 4395",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Terrorism Risk Insurance Program Reauthorization Act of 2026",
+     "plain": "Terrorism Risk Insurance Program Reauthorization Act of 2026",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Terrorism Risk Insurance Program Reauthorization Act of 2026 This bill reauthorizes the Terrorism Risk Insurance Program through 2034.",
+      "The program covers a portion of the losses incurred by private insurers for property and casualty insurance coverage for terrorism risk."
+     ],
+     "steps": {
+      "Introduced": "2026-04-27",
+      "Committee": "2026-04-27",
+      "Reported": "2026-09-22",
+      "Floor vote (first chamber)": "2026-09-28"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/4395/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4395.xml",
+     "sp": [
+      "David McCormick",
+      "R",
+      "PA"
+     ],
+     "co": {
+      "D": 20,
+      "R": 21,
+      "I": 1
+     },
+     "official": "Terrorism Risk Insurance Program Reauthorization Act of 2026",
+     "whatFromCRS": true
+    },
+    {
+     "id": "s388",
+     "ch": "House",
+     "num": "S. 388",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Promoting Resilient Buildings Act",
+     "plain": "Promoting Resilient Buildings Act",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Promoting Resilient Buildings Act This bill increases flexibility for predisaster mitigation assistance for building code activities, prohibits using certain loan funds for building code activities, and establishes a pilot program to fund residential resilience retrofits.",
+      "Under current law, the Federal Emergency Management Agency (FEMA) may provide predisaster hazard mitigation assistance to government entities for implementing the latest published editions of relevant building codes and standards.",
+      "Also, FEMA must consider a government entity’s adoption of such building codes when determining whether to award it predisaster hazard mitigation assistance.",
+      "The bill specifies that the building codes applicable in such instances are the two most recently published editions (i.e., either the current edition or the previous one).",
+      "Also, currently, under FEMA's Safeguarding Tomorrow Revolving Loan Fund (STRLF) program, states and Indian tribal governments may provide loans to local governments for establishing and carrying out building codes and standards."
+     ],
+     "steps": {
+      "Introduced": "2025-02-04",
+      "Committee": "2025-02-04",
+      "Reported": "2026-09-15",
+      "Floor vote (first chamber)": "2026-12-03"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/388/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s388.xml",
+     "sp": [
+      "John Cornyn",
+      "R",
+      "TX"
+     ],
+     "co": {
+      "D": 1,
+      "R": 0,
+      "I": 0
+     },
+     "official": "Promoting Resilient Buildings Act",
+     "whatFromCRS": true
+    },
+    {
+     "id": "s2934",
+     "ch": "House",
+     "num": "S. 2934",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Protecting Americans from Russian Litigation Act of 2025",
+     "plain": "Protecting Americans from Russian Litigation Act of 2025",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Protecting Americans from Russian Litigation Act of 2025 This bill generally prohibits private parties from filing civil claims in federal or state court to enforce certain judgments or arbitration awards issued by foreign courts.",
+      "The prohibition applies if (1) the foreign judgment or arbitration award arose from a claim where actions to comply with U.S. sanctions impeded the performance of a contract, or (2) the foreign court or tribunal asserted jurisdiction based on the imposition of U.S. sanctions or export controls (or a foreign law enacted in response to U.S. sanctions or export controls).",
+      "The bill provides an exception for the federal government, which may continue to file these claims.",
+      "The general prohibition established by this bill applies to claims that are pending on or after this bill's date of enactment."
+     ],
+     "steps": {
+      "Introduced": "2025-09-29",
+      "Committee": "2025-09-29",
+      "Reported": "2026-03-26",
+      "Floor vote (first chamber)": "2026-04-28"
+     },
+     "cbo": [
+      {
+       "t": "S. 2934, Protecting Americans from Russian Litigation Act of 2025",
+       "d": "2026-06-02",
+       "u": "https://www.cbo.gov/publication/62496"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/2934/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2934.xml",
+     "sp": [
+      "John Cornyn",
+      "R",
+      "TX"
+     ],
+     "co": {
+      "D": 1,
+      "R": 0,
+      "I": 0
+     },
+     "official": "Protecting Americans from Russian Litigation Act of 2025",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr8463-sa",
+     "ch": "House",
+     "num": "H.R. 8463 (Senate amendment)",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Pre-Payment Fraud Prevention and Treasury Data Access Act",
+     "plain": "Pre-Payment Fraud Prevention and Treasury Data Access Act",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Pre-Payment Fraud Prevention and Treasury Data Access Act This bill expands efforts to identify, prevent, and recover improper payments of federal funds (e.g., overpayments, underpayments, payments to ineligible recipients).",
+      "Specifically, the Department of the Treasury must establish certain requirements that agencies must meet before directing Treasury to make a payment of federal funds.",
+      "These pre-payment requirements must include verification of payee information, payment details, and fund availability.",
+      "Further, agencies must, to the extent practicable, verify the accuracy of payee bank account information before directing Treasury to make a payment.",
+      "The bill also expands the Do Not Pay system, which provides agencies with access to centralized data for the purpose of verifying payee eligibility, and provides statutory authority for Treasury’s role as administrator of the system."
+     ],
+     "steps": {
+      "Introduced": "2026-04-23",
+      "Committee": "2026-04-23",
+      "Floor vote (first chamber)": "2026-06-08",
+      "Reported": "2026-06-08",
+      "Second chamber": "2026-12-03"
+     },
+     "cbo": [],
+     "motion": "Motion to concur in the Senate amendment",
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/8463/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8463.xml",
+     "sp": [
+      "James Comer",
+      "R",
+      "KY-1"
+     ],
+     "co": {
+      "D": 1,
+      "R": 2,
+      "I": 0
+     },
+     "official": "Pre-Payment Fraud Prevention and Treasury Data Access Act",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr11236",
+     "ch": "House",
+     "num": "H.R. 11236",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Banning Congressional, Presidential and Judicial Stock Trading Act",
+     "plain": "Banning Congressional, Presidential and Judicial Stock Trading Act",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Plain-language summary not written yet. Read the full text link."
+     ],
+     "steps": {
+      "Introduced": "2026-12-04",
+      "Committee": "2026-12-04"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/11236/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11236.xml",
+     "sp": [
+      "Anna Paulina Luna",
+      "R",
+      "FL-13"
+     ],
+     "co": {
+      "D": 0,
+      "R": 4,
+      "I": 0
+     },
+     "official": "Banning Congressional, Presidential and Judicial Stock Trading Act"
+    }
+   ],
+   "scheduleSrc": "https://docs.house.gov/billsthisweek/20261207/20261207.xml"
   }
  },
  "votes": {
@@ -5406,5 +7680,26 @@
    ]
   ]
  },
- "log": []
+ "log": [
+  "Added House item S. 1051.",
+  "Added House item H.R. 9148.",
+  "Added House item H.R. 7495.",
+  "Added House item H.R. 8276.",
+  "Added House item H.R. 8735.",
+  "Added House item H.R. 2785.",
+  "Added House item H.R. 6869.",
+  "Added House item S. 546.",
+  "Added House item H.R. 7254.",
+  "Added House item S. 2245.",
+  "Added House item H.R. 6685.",
+  "Added House item H.R. 9489.",
+  "Added House item H.R. 1493 (Senate amendment).",
+  "Added House item H.R. 2001 (Senate amendment).",
+  "Added House item S. 2339.",
+  "Added House item S. 4395.",
+  "Added House item S. 388.",
+  "Added House item S. 2934.",
+  "Added House item H.R. 8463 (Senate amendment).",
+  "Added House item H.R. 11236."
+ ]
 }

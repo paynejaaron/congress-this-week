@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-08T00:15-05:00",
- "asOfLabel": "Tue Dec 8, 2026, 12:15 a.m. ET",
+ "asOf": "2026-12-08T08:29-05:00",
+ "asOfLabel": "Tue Dec 8, 2026, 8:29 a.m. ET",
  "congress": "119th Congress, 2nd Session",
  "weeks": {
   "2026-11-30": {
@@ -7837,9 +7837,5 @@
    ]
   ]
  },
- "log": [
-  "Added House item S. 3897.",
-  "Added House item S. 5848.",
-  "Added House item S. 4668."
- ]
+ "log": []
 }

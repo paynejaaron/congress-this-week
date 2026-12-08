@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-07T08:32-05:00",
- "asOfLabel": "Mon Dec 7, 2026, 8:32 a.m. ET",
+ "asOf": "2026-12-08T00:15-05:00",
+ "asOfLabel": "Tue Dec 8, 2026, 12:15 a.m. ET",
  "congress": "119th Congress, 2nd Session",
  "weeks": {
   "2026-11-30": {
@@ -2216,7 +2216,11 @@
      "draft": true,
      "congress": 119,
      "what": [
-      "Plain-language summary not written yet. Read the full text link."
+      "American Procurement Improvement Act of 2026 This bill revises the AbilityOne program, including by (1) allowing a broader range of individuals with disabilities to participate and a broader range of roles for participants, (2) lowering the minimum blind or significantly disabled work-hour percentage for employer participation, and (3) incorporating the goal of maximum employment of the blind and significantly disabled when setting prices for goods and services.",
+      "The AbilityOne program currently provides employment opportunities for blind or severely disabled individuals who supply products and services to federal agencies.",
+      "Employment is provided through nonprofit agencies (under the bill, nonprofit entities and state agencies) that meet certain requirements, including the proportion of work hours performed by blind or severely disabled employees.",
+      "The bill expands the program to include additional individuals with disabilities, such as those who face barriers to employment because of their disabilities.",
+      "(Currently, qualifying disabilities must prevent the individual from engaging in competitive employment.) The bill allows participating employees to work in supervisory and administrative roles in addition to current roles."
      ],
      "steps": {
       "Introduced": "2026-09-16",
@@ -2235,7 +2239,8 @@
       "R": 4,
       "I": 0
      },
-     "official": "American Procurement Improvement Act of 2026"
+     "official": "American Procurement Improvement Act of 2026",
+     "whatFromCRS": true
     },
     {
      "id": "s861",
@@ -2329,7 +2334,11 @@
      "draft": true,
      "congress": 119,
      "what": [
-      "Plain-language summary not written yet. Read the full text link."
+      "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as passed by the Senate.",
+      "Fort Ontario Holocaust Refugee Shelter National Historical Park Establishment Act This bill establishes the Fort Ontario Holocaust Refugee Shelter National Historical Park in New York, contingent on the acquisition of sufficient land by the Department of the Interior.",
+      "The park is established to preserve and interpret the stories of World War II refugees housed at Fort Ontario.",
+      "Under the bill, Interior may (1) acquire land within the proposed park boundary; and (2) enter into agreements concerning significant historic or cultural resources on nonfederal land in or near the park, provided the agreements ensure reasonable public access.",
+      "Interior may also enter into cooperative agreements for the provision of interpretive and educational resources in the park."
      ],
      "steps": {
       "Introduced": "2025-02-05",
@@ -2349,7 +2358,8 @@
       "R": 0,
       "I": 0
      },
-     "official": "Fort Ontario Holocaust Refugee Shelter National Historical Park Establishment Act"
+     "official": "Fort Ontario Holocaust Refugee Shelter National Historical Park Establishment Act",
+     "whatFromCRS": true
     },
     {
      "id": "s2887",
@@ -3487,7 +3497,11 @@
      "draft": true,
      "congress": 119,
      "what": [
-      "Plain-language summary not written yet. Read the full text link."
+      "Banning Congressional, Presidential and Judicial Stock Trading Act This bill generally prohibits Members of Congress, Supreme Court Justices and federal judges, the President and the Vice President, and their spouses and dependent children, as well as Cabinet and other senior federal officials, from purchasing covered investments (e.g., stocks and cryptocurrencies).",
+      "Specifically, these individuals may not (1) purchase a covered investment; or (2) enter into, or offer to enter into, an agreement that provides for any purchase, sale, payment, or delivery of an excluded commodity that is dependent on a specific event or contingency.",
+      "An individual may only sell a covered investment if the individual (1) requests a waiver due to a qualifying life event, as specified; and (2) files a public notice of the intent to sell with the applicable supervising ethics office between 7 to 14 days before the sale.",
+      "The supervising ethics office must publish this notice online, and any notice must be withdrawn if the sale does not occur.",
+      "A covered investment is an investment in a cryptocurrency, digital asset, security, commodity, future, or comparable economic interest."
      ],
      "steps": {
       "Introduced": "2026-12-04",
@@ -3506,7 +3520,130 @@
       "R": 4,
       "I": 0
      },
-     "official": "Banning Congressional, Presidential and Judicial Stock Trading Act"
+     "official": "Banning Congressional, Presidential and Judicial Stock Trading Act",
+     "whatFromCRS": true
+    },
+    {
+     "id": "s3897",
+     "ch": "House",
+     "num": "S. 3897",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Officer John Barnes and Chief Michael Ansbro Public Safety Officers' Benefit Program Expansion Act of 2026",
+     "plain": "Officer John Barnes and Chief Michael Ansbro Public Safety Officers' Benefit Program Expansion Act of 2026",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Officer John Barnes and Chief Michael Ansbro Public Safety Officers' Benefit Program Expansion Act of 2026 This bill establishes processing timelines and expands claims assistance, outreach, and reporting requirements pertaining to claims for benefits under the Public Safety Officers' Benefits (PSOB) program.",
+      "The PSOB program provides death, disability, and education benefits to public safety officers who are killed or injured in the line of duty and their survivors.",
+      "This bill requires the Department of Justice's Bureau of Justice Assistance (BJA) to notify a claimant of any missing information required to process a claim within 90 days of receiving the claim and generally requires the BJA to determine eligibility within 270 days of a completed claim.",
+      "In addition, the bill requires the BJA to use its subpoena authority to obtain information or documentation that is necessary to adjudicate a claim if a public agency fails to provide it 30 days after a request.",
+      "Under the bill, the BJA must conduct ongoing outreach to promote awareness of the PSOB program."
+     ],
+     "steps": {
+      "Introduced": "2026-02-24",
+      "Committee": "2026-02-24",
+      "Reported": "2026-05-19",
+      "Floor vote (first chamber)": "2026-08-07"
+     },
+     "cbo": [
+      {
+       "t": "S. 3897, Officer John Barnes and Chief Michael Ansbro Public Safety Officers’ Benefit Program Expansion Act of 2026",
+       "d": "2026-10-22",
+       "u": "https://www.cbo.gov/publication/62875"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/3897/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3897.xml",
+     "sp": [
+      "Kirsten Gillibrand",
+      "D",
+      "NY"
+     ],
+     "co": {
+      "D": 10,
+      "R": 4,
+      "I": 0
+     },
+     "official": "Officer John Barnes and Chief Michael Ansbro Public Safety Officers' Benefit Program Expansion Act of 2026",
+     "whatFromCRS": true
+    },
+    {
+     "id": "s5848",
+     "ch": "House",
+     "num": "S. 5848",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "A bill to make technical changes to the Bipartisan American Affordability and Jobs Act of 2026 and the amendments made by that Act, and for other purposes.",
+     "plain": "A bill to make technical changes to the Bipartisan American Affordability and Jobs Act of 2026 and the amendments made by that Act, and for other purposes.",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Plain-language summary not written yet. Read the full text link."
+     ],
+     "steps": {
+      "Introduced": "2026-12-03",
+      "Floor vote (first chamber)": "2026-12-03"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/5848/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5848.xml",
+     "sp": [
+      "Brian Schatz",
+      "D",
+      "HI"
+     ],
+     "co": {
+      "D": 8,
+      "R": 5,
+      "I": 0
+     },
+     "official": "A bill to make technical changes to the Bipartisan American Affordability and Jobs Act of 2026 and the amendments made by that Act, and for other purposes."
+    },
+    {
+     "id": "s4668",
+     "ch": "House",
+     "num": "S. 4668",
+     "day": "TBD",
+     "proc": "Rule",
+     "title": "Protect College Sports Act of 2026",
+     "plain": "Protect College Sports Act of 2026",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as passed by the Senate.",
+      "Protect College Sports Act of 2026 This bill establishes requirements for name, image, or likeness (NIL) agreements for college student athletes and provides a limited antitrust exemption for schools and conferences to pool and sell certain college sports media rights.",
+      "The requirements address elements of the court-approved agreement to settle In re College Athlete NIL Litigation (i.e., House settlement ).",
+      "The bill also provides competitive grants to eligible Historically Black Colleges and Universities for improvements to broadband, information technology, and media infrastructure.",
+      "First, the bill statutorily prohibits institutions, conferences, or intercollegiate athletic associations (e.g., the National Collegiate Athletic Association [NCAA]) from restricting student athletes from entering NIL agreements (subject to specified limitations)."
+     ],
+     "steps": {
+      "Introduced": "2026-06-02",
+      "Committee": "2026-06-02",
+      "Reported": "2026-06-24",
+      "Floor vote (first chamber)": "2026-09-17"
+     },
+     "cbo": [
+      {
+       "t": "S. 4668, Protect College Sports Act of 2026",
+       "d": "2026-07-31",
+       "u": "https://www.cbo.gov/publication/62630"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/4668/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4668.xml",
+     "sp": [
+      "Ted Cruz",
+      "R",
+      "TX"
+     ],
+     "co": {
+      "D": 5,
+      "R": 4,
+      "I": 0
+     },
+     "official": "Protect College Sports Act of 2026",
+     "whatFromCRS": true
     }
    ],
    "scheduleSrc": "https://docs.house.gov/billsthisweek/20261207/20261207.xml"
@@ -4064,6 +4201,26 @@
    "docType": "H.J.Res.",
    "docTitle": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Nonroad Engine Pollution Control Standards; Ocean-Going Vessels At-Berth; Notice of Decision\".",
    "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00288.xml"
+  },
+  "s1192-294": {
+   "ch": "Senate",
+   "num": "Roll Call 294",
+   "date": "2026-12-07",
+   "time": "5:19 p.m.",
+   "q": "S.Res. 979",
+   "type": "On the Resolution",
+   "threshold": "Simple majority (1/2)",
+   "result": "Resolution Agreed to",
+   "tally": [
+    51,
+    43,
+    0,
+    6
+   ],
+   "legis": "S.Res. 979",
+   "docType": "S.Res.",
+   "docTitle": "An executive resolution authorizing the en bloc consideration in Executive Session of certain nominations on the Executive Calendar.",
+   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00294.xml"
   }
  },
  "reasons": {
@@ -7681,25 +7838,8 @@
   ]
  },
  "log": [
-  "Added House item S. 1051.",
-  "Added House item H.R. 9148.",
-  "Added House item H.R. 7495.",
-  "Added House item H.R. 8276.",
-  "Added House item H.R. 8735.",
-  "Added House item H.R. 2785.",
-  "Added House item H.R. 6869.",
-  "Added House item S. 546.",
-  "Added House item H.R. 7254.",
-  "Added House item S. 2245.",
-  "Added House item H.R. 6685.",
-  "Added House item H.R. 9489.",
-  "Added House item H.R. 1493 (Senate amendment).",
-  "Added House item H.R. 2001 (Senate amendment).",
-  "Added House item S. 2339.",
-  "Added House item S. 4395.",
-  "Added House item S. 388.",
-  "Added House item S. 2934.",
-  "Added House item H.R. 8463 (Senate amendment).",
-  "Added House item H.R. 11236."
+  "Added House item S. 3897.",
+  "Added House item S. 5848.",
+  "Added House item S. 4668."
  ]
 }

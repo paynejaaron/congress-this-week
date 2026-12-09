@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-08T08:29-05:00",
- "asOfLabel": "Tue Dec 8, 2026, 8:29 a.m. ET",
+ "asOf": "2026-12-09T00:43-05:00",
+ "asOfLabel": "Wed Dec 9, 2026, 12:43 a.m. ET",
  "congress": "119th Congress, 2nd Session",
  "weeks": {
   "2026-11-30": {
@@ -3330,7 +3330,7 @@
      "id": "s4395",
      "ch": "House",
      "num": "S. 4395",
-     "day": "TBD",
+     "day": "Tue",
      "proc": "Suspension",
      "title": "Terrorism Risk Insurance Program Reauthorization Act of 2026",
      "plain": "Terrorism Risk Insurance Program Reauthorization Act of 2026",
@@ -3360,7 +3360,12 @@
       "I": 1
      },
      "official": "Terrorism Risk Insurance Program Reauthorization Act of 2026",
-     "whatFromCRS": true
+     "whatFromCRS": true,
+     "votes": [
+      "h2026-341"
+     ],
+     "result": "Passed",
+     "tally": "379-23, House Roll Call 341"
     },
     {
      "id": "s388",
@@ -3527,7 +3532,7 @@
      "id": "s3897",
      "ch": "House",
      "num": "S. 3897",
-     "day": "TBD",
+     "day": "Tue",
      "proc": "Suspension",
      "title": "Officer John Barnes and Chief Michael Ansbro Public Safety Officers' Benefit Program Expansion Act of 2026",
      "plain": "Officer John Barnes and Chief Michael Ansbro Public Safety Officers' Benefit Program Expansion Act of 2026",
@@ -3566,7 +3571,12 @@
       "I": 0
      },
      "official": "Officer John Barnes and Chief Michael Ansbro Public Safety Officers' Benefit Program Expansion Act of 2026",
-     "whatFromCRS": true
+     "whatFromCRS": true,
+     "votes": [
+      "h2026-340"
+     ],
+     "result": "Passed",
+     "tally": "392-8, House Roll Call 340"
     },
     {
      "id": "s5848",
@@ -3644,6 +3654,101 @@
      },
      "official": "Protect College Sports Act of 2026",
      "whatFromCRS": true
+    },
+    {
+     "id": "hr11244",
+     "ch": "House",
+     "num": "H.R. 11244",
+     "day": "TBD",
+     "proc": "Rule",
+     "title": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
+     "plain": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Plain-language summary not written yet. Read the full text link."
+     ],
+     "steps": {},
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/11244/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11244.xml"
+    },
+    {
+     "id": "hres1684",
+     "ch": "House",
+     "num": "H.Res. 1684",
+     "day": "TBD",
+     "proc": "Rule",
+     "title": "Impeaching President Donald J. Trump for high crimes and misdemeanors.",
+     "plain": "Impeaching President Donald J. Trump for high crimes and misdemeanors.",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "This resolution sets forth three articles of impeachment against President Donald Trump for high crimes and misdemeanors on charges of (1) waging war in contravention of section 2(c) of the War Powers Resolution of 1973, (2) waging war in contravention of section 5(c) of the War Powers Resolution of 1973, and (3) waging war in contravention of section 5(b) of the War Powers Resolution of 1973.",
+      "For more information on the War Powers Resolution, see CRS In Focus 13134 ."
+     ],
+     "steps": {
+      "Introduced": "2026-12-03",
+      "Committee": "2026-12-03"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-resolution/1684/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1684.xml",
+     "sp": [
+      "Al Green",
+      "D",
+      "TX-9"
+     ],
+     "co": {
+      "D": 0,
+      "R": 0,
+      "I": 0
+     },
+     "official": "Impeaching President Donald J. Trump for high crimes and misdemeanors.",
+     "whatFromCRS": true
+    },
+    {
+     "id": "pn1272-11",
+     "ch": "Senate",
+     "num": "PN1272-11",
+     "nom": true,
+     "day": "Tue",
+     "proc": "Nomination",
+     "title": "Trevor Scott Pemberton, of Oklahoma, to be United States District Judge for the Northern District of Oklahoma",
+     "plain": "Motion to Invoke Cloture: Trevor Scott Pemberton to be U.S. District Judge for the Northern District of Oklahoma",
+     "draft": true,
+     "what": [
+      "Plain-language summary not written yet. See the official record."
+     ],
+     "steps": {},
+     "cbo": [],
+     "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00295.xml",
+     "votes": [
+      "s1192-295",
+      "s1192-296"
+     ],
+     "result": "Confirmed",
+     "tally": "53-43, Senate Roll Call 296"
+    },
+    {
+     "id": "pn1272-16",
+     "ch": "Senate",
+     "num": "PN1272-16",
+     "nom": true,
+     "day": "Tue",
+     "proc": "Nomination",
+     "title": "Zachary Paul West, of Oklahoma, to be United States District Judge for the Eastern District of Oklahoma",
+     "plain": "Motion to Invoke Cloture: Zachary Paul West to be U.S. District Judge for the Eastern District of Oklahoma",
+     "draft": true,
+     "what": [
+      "Plain-language summary not written yet. See the official record."
+     ],
+     "steps": {},
+     "cbo": [],
+     "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00297.xml",
+     "votes": [
+      "s1192-297"
+     ]
     }
    ],
    "scheduleSrc": "https://docs.house.gov/billsthisweek/20261207/20261207.xml"
@@ -4221,6 +4326,127 @@
    "docType": "S.Res.",
    "docTitle": "An executive resolution authorizing the en bloc consideration in Executive Session of certain nominations on the Executive Calendar.",
    "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00294.xml"
+  },
+  "h2026-341": {
+   "ch": "House",
+   "num": "Roll Call 341",
+   "date": "2026-12-08",
+   "time": "7:09 p.m.",
+   "q": "On Motion to Suspend the Rules and Pass: S 4395",
+   "type": "Suspension",
+   "threshold": "Two-thirds (2/3)",
+   "result": "Passed",
+   "tally": [
+    379,
+    23,
+    0,
+    30
+   ],
+   "legis": "S 4395",
+   "src": "https://clerk.house.gov/evs/2026/roll341.xml",
+   "item": "s4395"
+  },
+  "h2026-340": {
+   "ch": "House",
+   "num": "Roll Call 340",
+   "date": "2026-12-08",
+   "time": "6:58 p.m.",
+   "q": "On Motion to Suspend the Rules and Pass: S 3897",
+   "type": "Suspension",
+   "threshold": "Two-thirds (2/3)",
+   "result": "Passed",
+   "tally": [
+    392,
+    8,
+    0,
+    32
+   ],
+   "legis": "S 3897",
+   "src": "https://clerk.house.gov/evs/2026/roll340.xml",
+   "item": "s3897"
+  },
+  "s1192-298": {
+   "ch": "Senate",
+   "num": "Roll Call 298",
+   "date": "2026-12-08",
+   "time": "5:43 p.m.",
+   "q": "Motion to Proceed to S.J.Res. 221",
+   "type": "On the Motion to Proceed",
+   "threshold": "Simple majority (1/2)",
+   "result": "Motion to Proceed Rejected",
+   "tally": [
+    49,
+    50,
+    0,
+    1
+   ],
+   "legis": "S.J.Res. 221",
+   "docType": "S.J.Res.",
+   "docTitle": "A joint resolution providing for congressional disapproval of the agreement for civilian nuclear cooperation between the United States and the Kingdom of Saudi Arabia pursuant to section 123 of the Atomic Energy Act of 1954.",
+   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00298.xml"
+  },
+  "s1192-297": {
+   "ch": "Senate",
+   "num": "Roll Call 297",
+   "date": "2026-12-08",
+   "time": "2:58 p.m.",
+   "q": "Motion to Invoke Cloture: Zachary Paul West to be U.S. District Judge for the Eastern District of Oklahoma",
+   "type": "Cloture",
+   "threshold": "Simple majority (1/2)",
+   "result": "Cloture Motion Agreed to",
+   "tally": [
+    53,
+    44,
+    0,
+    3
+   ],
+   "legis": "PN1272-16",
+   "docType": "PN",
+   "docTitle": "Zachary Paul West, of Oklahoma, to be United States District Judge for the Eastern District of Oklahoma",
+   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00297.xml",
+   "item": "pn1272-16"
+  },
+  "s1192-296": {
+   "ch": "Senate",
+   "num": "Roll Call 296",
+   "date": "2026-12-08",
+   "time": "2:15 p.m.",
+   "q": "Confirmation: Trevor Scott Pemberton, of Oklahoma, to be U.S. District Judge for the Northern District of Oklahoma",
+   "type": "Confirmation",
+   "threshold": "Simple majority (1/2)",
+   "result": "Nomination Confirmed",
+   "tally": [
+    53,
+    43,
+    0,
+    4
+   ],
+   "legis": "PN1272-11",
+   "docType": "PN",
+   "docTitle": "Trevor Scott Pemberton, of Oklahoma, to be United States District Judge for the Northern District of Oklahoma",
+   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00296.xml",
+   "item": "pn1272-11"
+  },
+  "s1192-295": {
+   "ch": "Senate",
+   "num": "Roll Call 295",
+   "date": "2026-12-08",
+   "time": "11:32 a.m.",
+   "q": "Motion to Invoke Cloture: Trevor Scott Pemberton to be U.S. District Judge for the Northern District of Oklahoma",
+   "type": "Cloture",
+   "threshold": "Simple majority (1/2)",
+   "result": "Cloture Motion Agreed to",
+   "tally": [
+    53,
+    46,
+    0,
+    1
+   ],
+   "legis": "PN1272-11",
+   "docType": "PN",
+   "docTitle": "Trevor Scott Pemberton, of Oklahoma, to be United States District Judge for the Northern District of Oklahoma",
+   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00295.xml",
+   "item": "pn1272-11"
   }
  },
  "reasons": {
@@ -4262,7 +4488,7 @@
   "House member lookup by district is not available until a House roll call is loaded."
  ],
  "meta": {
-  "houseLastRoll": 339,
+  "houseLastRoll": 341,
   "houseYear": 2026
  },
  "rosters": {
@@ -7837,5 +8063,9 @@
    ]
   ]
  },
- "log": []
+ "log": [
+  "Congress.gov has no record for H.R. 11244.",
+  "Added House item H.R. 11244.",
+  "Added House item H.Res. 1684."
+ ]
 }

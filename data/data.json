@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-10T00:51-05:00",
- "asOfLabel": "Thu Dec 10, 2026, 12:51 a.m. ET",
+ "asOf": "2026-12-10T08:58-05:00",
+ "asOfLabel": "Thu Dec 10, 2026, 8:58 a.m. ET",
  "congress": "119th Congress, 2nd Session",
  "weeks": {
   "2026-11-30": {
@@ -1374,7 +1374,8 @@
      "steps": {
       "Introduced": "2026-04-30",
       "Committee": "2026-04-30",
-      "Reported": "2026-12-08"
+      "Reported": "2026-12-08",
+      "Floor vote (first chamber)": "2026-12-09"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/house-bill/8597/text",
@@ -1413,7 +1414,8 @@
       "Introduced": "2025-11-20",
       "Committee": "2025-11-20",
       "Reported": "2026-09-14",
-      "Floor vote (first chamber)": "2026-09-24"
+      "Floor vote (first chamber)": "2026-09-24",
+      "Second chamber": "2026-12-09"
      },
      "cbo": [
       {
@@ -1457,7 +1459,8 @@
       "Introduced": "2025-11-20",
       "Committee": "2025-11-20",
       "Reported": "2026-09-14",
-      "Floor vote (first chamber)": "2026-09-24"
+      "Floor vote (first chamber)": "2026-09-24",
+      "Second chamber": "2026-12-09"
      },
      "cbo": [
       {
@@ -1501,7 +1504,8 @@
      "steps": {
       "Introduced": "2025-09-30",
       "Committee": "2025-09-30",
-      "Reported": "2026-12-08"
+      "Reported": "2026-12-08",
+      "Floor vote (first chamber)": "2026-12-09"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/house-bill/5645/text",
@@ -1954,7 +1958,8 @@
       "Introduced": "2025-02-20",
       "Committee": "2025-02-20",
       "Floor vote (first chamber)": "2026-06-22",
-      "Reported": "2026-09-15"
+      "Reported": "2026-09-15",
+      "Second chamber": "2026-12-09"
      },
      "cbo": [
       {
@@ -2004,7 +2009,8 @@
       "Introduced": "2025-01-27",
       "Committee": "2025-01-27",
       "Reported": "2025-04-28",
-      "Floor vote (first chamber)": "2025-06-26"
+      "Floor vote (first chamber)": "2025-06-26",
+      "Second chamber": "2026-12-09"
      },
      "cbo": [
       {
@@ -2046,7 +2052,8 @@
       "Introduced": "2025-01-29",
       "Committee": "2025-01-29",
       "Reported": "2025-07-29",
-      "Floor vote (first chamber)": "2026-08-03"
+      "Floor vote (first chamber)": "2026-08-03",
+      "Second chamber": "2026-12-09"
      },
      "cbo": [
       {
@@ -2091,7 +2098,8 @@
       "Introduced": "2025-07-31",
       "Committee": "2025-07-31",
       "Reported": "2026-03-12",
-      "Floor vote (first chamber)": "2026-03-22"
+      "Floor vote (first chamber)": "2026-03-22",
+      "Second chamber": "2026-12-09"
      },
      "cbo": [
       {
@@ -2134,7 +2142,8 @@
      ],
      "steps": {
       "Introduced": "2026-05-11",
-      "Committee": "2026-05-11"
+      "Committee": "2026-05-11",
+      "Floor vote (first chamber)": "2026-12-09"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/house-bill/8730/text",
@@ -2207,7 +2216,8 @@
      "steps": {
       "Introduced": "2026-04-21",
       "Committee": "2026-04-21",
-      "Reported": "2026-09-15"
+      "Reported": "2026-09-15",
+      "Floor vote (first chamber)": "2026-12-09"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/house-bill/8409/text",
@@ -2284,7 +2294,8 @@
       "Introduced": "2025-03-05",
       "Committee": "2025-03-05",
       "Reported": "2025-11-07",
-      "Floor vote (first chamber)": "2025-12-16"
+      "Floor vote (first chamber)": "2025-12-16",
+      "Second chamber": "2026-12-09"
      },
      "cbo": [
       {
@@ -2327,7 +2338,8 @@
      "steps": {
       "Introduced": "2025-05-08",
       "Committee": "2025-05-08",
-      "Reported": "2026-12-08"
+      "Reported": "2026-12-08",
+      "Floor vote (first chamber)": "2026-12-09"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/house-bill/3286/text",
@@ -2365,7 +2377,8 @@
      "steps": {
       "Introduced": "2025-02-05",
       "Committee": "2025-02-05",
-      "Floor vote (first chamber)": "2026-11-12"
+      "Floor vote (first chamber)": "2026-11-12",
+      "Second chamber": "2026-12-09"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/senate-bill/432/text",
@@ -2448,7 +2461,8 @@
      "steps": {
       "Introduced": "2026-05-07",
       "Committee": "2026-05-07",
-      "Reported": "2026-11-18"
+      "Reported": "2026-11-18",
+      "Floor vote (first chamber)": "2026-12-09"
      },
      "cbo": [
       {
@@ -2490,7 +2504,8 @@
      "steps": {
       "Introduced": "2026-01-13",
       "Committee": "2026-01-13",
-      "Reported": "2026-12-08"
+      "Reported": "2026-12-08",
+      "Floor vote (first chamber)": "2026-12-09"
      },
      "cbo": [
       {
@@ -2534,7 +2549,8 @@
      "steps": {
       "Introduced": "2026-06-24",
       "Committee": "2026-06-24",
-      "Reported": "2026-12-08"
+      "Reported": "2026-12-08",
+      "Floor vote (first chamber)": "2026-12-09"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/house-bill/9416/text",
@@ -2571,7 +2587,8 @@
      "steps": {
       "Introduced": "2026-03-09",
       "Committee": "2026-03-09",
-      "Reported": "2026-12-08"
+      "Reported": "2026-12-08",
+      "Floor vote (first chamber)": "2026-12-09"
      },
      "cbo": [
       {
@@ -2613,7 +2630,8 @@
      "steps": {
       "Introduced": "2025-03-25",
       "Committee": "2025-03-25",
-      "Floor vote (first chamber)": "2025-06-18"
+      "Floor vote (first chamber)": "2025-06-18",
+      "Second chamber": "2026-12-09"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/senate-bill/1112/text",
@@ -2652,7 +2670,8 @@
       "Introduced": "2025-09-10",
       "Committee": "2025-09-10",
       "Reported": "2026-09-17",
-      "Floor vote (first chamber)": "2026-09-30"
+      "Floor vote (first chamber)": "2026-09-30",
+      "Second chamber": "2026-12-09"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/senate-bill/2754/text",
@@ -2690,7 +2709,8 @@
      "steps": {
       "Introduced": "2026-04-28",
       "Committee": "2026-04-28",
-      "Reported": "2026-11-18"
+      "Reported": "2026-11-18",
+      "Floor vote (first chamber)": "2026-12-09"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/house-bill/8546/text",
@@ -2728,7 +2748,8 @@
       "Introduced": "2025-04-09",
       "Committee": "2025-04-09",
       "Floor vote (first chamber)": "2026-06-11",
-      "Reported": "2026-11-18"
+      "Reported": "2026-11-18",
+      "Second chamber": "2026-12-09"
      },
      "cbo": [
       {
@@ -2811,7 +2832,8 @@
      "steps": {
       "Introduced": "2026-06-04",
       "Committee": "2026-06-04",
-      "Reported": "2026-12-08"
+      "Reported": "2026-12-08",
+      "Floor vote (first chamber)": "2026-12-09"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/house-bill/9148/text",
@@ -2848,7 +2870,8 @@
      "steps": {
       "Introduced": "2026-02-11",
       "Committee": "2026-02-11",
-      "Reported": "2026-12-08"
+      "Reported": "2026-12-08",
+      "Floor vote (first chamber)": "2026-12-09"
      },
      "cbo": [
       {
@@ -2891,7 +2914,8 @@
      "steps": {
       "Introduced": "2026-04-14",
       "Committee": "2026-04-14",
-      "Reported": "2026-12-08"
+      "Reported": "2026-12-08",
+      "Floor vote (first chamber)": "2026-12-09"
      },
      "cbo": [
       {
@@ -2933,7 +2957,8 @@
      "steps": {
       "Introduced": "2026-05-12",
       "Committee": "2026-05-12",
-      "Reported": "2026-12-08"
+      "Reported": "2026-12-08",
+      "Floor vote (first chamber)": "2026-12-09"
      },
      "cbo": [
       {
@@ -2977,7 +3002,8 @@
      "steps": {
       "Introduced": "2025-04-09",
       "Committee": "2025-04-09",
-      "Reported": "2026-12-08"
+      "Reported": "2026-12-08",
+      "Floor vote (first chamber)": "2026-12-09"
      },
      "cbo": [
       {
@@ -3103,7 +3129,8 @@
      "steps": {
       "Introduced": "2026-01-27",
       "Committee": "2026-01-27",
-      "Reported": "2026-10-29"
+      "Reported": "2026-10-29",
+      "Floor vote (first chamber)": "2026-12-09"
      },
      "cbo": [
       {
@@ -3148,7 +3175,8 @@
       "Introduced": "2025-07-10",
       "Committee": "2025-07-10",
       "Reported": "2026-01-30",
-      "Floor vote (first chamber)": "2026-02-26"
+      "Floor vote (first chamber)": "2026-02-26",
+      "Second chamber": "2026-12-09"
      },
      "cbo": [
       {
@@ -3270,7 +3298,8 @@
       "Committee": "2025-02-21",
       "Reported": "2026-05-21",
       "Floor vote (first chamber)": "2026-07-20",
-      "Second chamber": "2026-12-03"
+      "Second chamber": "2026-12-03",
+      "Conference / ping-pong": "2026-12-09"
      },
      "cbo": [],
      "motion": "Motion to concur in the Senate amendment",
@@ -3308,7 +3337,8 @@
       "Committee": "2025-03-10",
       "Reported": "2026-07-02",
       "Floor vote (first chamber)": "2026-07-20",
-      "Second chamber": "2026-12-03"
+      "Second chamber": "2026-12-03",
+      "Conference / ping-pong": "2026-12-09"
      },
      "cbo": [],
      "motion": "Motion to concur in the Senate amendment",
@@ -3345,7 +3375,8 @@
       "Introduced": "2025-07-17",
       "Committee": "2025-07-17",
       "Reported": "2026-07-16",
-      "Floor vote (first chamber)": "2026-09-28"
+      "Floor vote (first chamber)": "2026-09-28",
+      "Second chamber": "2026-12-09"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/senate-bill/2339/text",
@@ -3426,7 +3457,8 @@
       "Introduced": "2025-02-04",
       "Committee": "2025-02-04",
       "Reported": "2026-09-15",
-      "Floor vote (first chamber)": "2026-12-03"
+      "Floor vote (first chamber)": "2026-12-03",
+      "Second chamber": "2026-12-09"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/senate-bill/388/text",
@@ -3511,7 +3543,8 @@
       "Committee": "2026-04-23",
       "Floor vote (first chamber)": "2026-06-08",
       "Reported": "2026-06-08",
-      "Second chamber": "2026-12-03"
+      "Second chamber": "2026-12-03",
+      "Conference / ping-pong": "2026-12-09"
      },
      "cbo": [],
      "motion": "Motion to concur in the Senate amendment",
@@ -3549,7 +3582,8 @@
      ],
      "steps": {
       "Introduced": "2026-12-04",
-      "Committee": "2026-12-04"
+      "Committee": "2026-12-04",
+      "Floor vote (first chamber)": "2026-12-09"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/house-bill/11236/text",
@@ -3642,7 +3676,8 @@
      ],
      "steps": {
       "Introduced": "2026-12-03",
-      "Floor vote (first chamber)": "2026-12-03"
+      "Floor vote (first chamber)": "2026-12-03",
+      "Second chamber": "2026-12-09"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/senate-bill/5848/text",
@@ -3681,7 +3716,8 @@
       "Introduced": "2026-06-02",
       "Committee": "2026-06-02",
       "Reported": "2026-06-24",
-      "Floor vote (first chamber)": "2026-09-17"
+      "Floor vote (first chamber)": "2026-09-17",
+      "Rule (House)": "2026-12-09"
      },
      "cbo": [
       {
@@ -3720,7 +3756,8 @@
      ],
      "steps": {
       "Introduced": "2026-12-08",
-      "Committee": "2026-12-08"
+      "Committee": "2026-12-08",
+      "Rule (House)": "2026-12-09"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/house-bill/11244/text",
@@ -3833,7 +3870,8 @@
      ],
      "steps": {
       "Introduced": "2026-12-08",
-      "Committee": "2026-12-08"
+      "Committee": "2026-12-08",
+      "Rule (House)": "2026-12-09"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/house-bill/11245/text",
@@ -3866,7 +3904,8 @@
      ],
      "steps": {
       "Introduced": "2026-12-04",
-      "Committee": "2026-12-04"
+      "Committee": "2026-12-04",
+      "Floor vote (first chamber)": "2026-12-09"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/house-bill/11235/text",
@@ -3901,10 +3940,25 @@
      "what": [
       "Plain-language summary not written yet. Read the full text link."
      ],
-     "steps": {},
+     "steps": {
+      "Introduced": "2026-12-09",
+      "Rule (House)": "2026-12-09",
+      "Committee": "2026-12-09"
+     },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/house-bill/11270/text",
-     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11270.xml"
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11270.xml",
+     "sp": [
+      "Glenn Thompson",
+      "R",
+      "PA-15"
+     ],
+     "co": {
+      "D": 1,
+      "R": 0,
+      "I": 0
+     },
+     "official": "Farm, Food, and National Security Act of 2026"
     },
     {
      "id": "hres1691",
@@ -3919,10 +3973,23 @@
      "what": [
       "Plain-language summary not written yet. Read the full text link."
      ],
-     "steps": {},
+     "steps": {
+      "Introduced": "2026-12-09"
+     },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/house-resolution/1691/text",
-     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1691.xml"
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1691.xml",
+     "sp": [
+      "Austin Scott",
+      "R",
+      "GA-8"
+     ],
+     "co": {
+      "D": 0,
+      "R": 0,
+      "I": 0
+     },
+     "official": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes; providing for consideration of the bill (H.R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes."
     },
     {
      "id": "hres1692",
@@ -3937,10 +4004,23 @@
      "what": [
       "Plain-language summary not written yet. Read the full text link."
      ],
-     "steps": {},
+     "steps": {
+      "Introduced": "2026-12-09"
+     },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/house-resolution/1692/text",
-     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1692.xml"
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1692.xml",
+     "sp": [
+      "Brian Jack",
+      "R",
+      "GA-3"
+     ],
+     "co": {
+      "D": 0,
+      "R": 0,
+      "I": 0
+     },
+     "official": "Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes."
     },
     {
      "id": "hres1693",
@@ -3955,10 +4035,23 @@
      "what": [
       "Plain-language summary not written yet. Read the full text link."
      ],
-     "steps": {},
+     "steps": {
+      "Introduced": "2026-12-09"
+     },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/house-resolution/1693/text",
-     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1693.xml"
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1693.xml",
+     "sp": [
+      "Michelle Fischbach",
+      "R",
+      "MN-7"
+     ],
+     "co": {
+      "D": 0,
+      "R": 0,
+      "I": 0
+     },
+     "official": "Providing for consideration of the bill (H.R. 11270) to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes."
     },
     {
      "id": "hconres126",
@@ -8480,16 +8573,5 @@
    ]
   ]
  },
- "log": [
-  "Added House item H.R. 11235.",
-  "Congress.gov has no record for H.R. 11270.",
-  "Added House item H.R. 11270.",
-  "Congress.gov has no record for H.Res. 1691.",
-  "Added House item H.Res. 1691.",
-  "Congress.gov has no record for H.Res. 1692.",
-  "Added House item H.Res. 1692.",
-  "Congress.gov has no record for H.Res. 1693.",
-  "Added House item H.Res. 1693.",
-  "Added House item H.Con.Res. 126."
- ]
+ "log": []
 }

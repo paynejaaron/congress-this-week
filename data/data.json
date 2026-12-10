@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-09T08:49-05:00",
- "asOfLabel": "Wed Dec 9, 2026, 8:49 a.m. ET",
+ "asOf": "2026-12-10T00:51-05:00",
+ "asOfLabel": "Thu Dec 10, 2026, 12:51 a.m. ET",
  "congress": "119th Congress, 2nd Session",
  "weeks": {
   "2026-11-30": {
@@ -1937,7 +1937,7 @@
      "id": "s675",
      "ch": "House",
      "num": "S. 675",
-     "day": "TBD",
+     "day": "Wed",
      "proc": "Suspension",
      "title": "Theodore Roosevelt Presidential Library Act",
      "plain": "Theodore Roosevelt Presidential Library Act",
@@ -1976,7 +1976,12 @@
       "I": 0
      },
      "official": "Theodore Roosevelt Presidential Library Act",
-     "whatFromCRS": true
+     "whatFromCRS": true,
+     "votes": [
+      "h2026-342"
+     ],
+     "result": "Passed",
+     "tally": "390-31, House Roll Call 342"
     },
     {
      "id": "s257",
@@ -3529,7 +3534,7 @@
      "id": "hr11236",
      "ch": "House",
      "num": "H.R. 11236",
-     "day": "TBD",
+     "day": "Wed",
      "proc": "Suspension",
      "title": "Banning Congressional, Presidential and Judicial Stock Trading Act",
      "plain": "Banning Congressional, Presidential and Judicial Stock Trading Act",
@@ -3560,7 +3565,12 @@
       "I": 0
      },
      "official": "Banning Congressional, Presidential and Judicial Stock Trading Act",
-     "whatFromCRS": true
+     "whatFromCRS": true,
+     "votes": [
+      "h2026-345"
+     ],
+     "result": "Failed",
+     "tally": "242-177, House Roll Call 345"
     },
     {
      "id": "s3897",
@@ -3624,7 +3634,11 @@
      "draft": true,
      "congress": 119,
      "what": [
-      "Plain-language summary not written yet. Read the full text link."
+      "This bill makes a variety of changes to permitting requirements under the Bipartisan American Affordability and Jobs Act of 2026 , including by exempting certain services from provisions designed to make large computational load sites (e.g., data centers) pay more for electricity infrastructure.",
+      "The bill exempts facilities or equipment that are primarily used to provide certain internet access, cable access, or telecommunications services from ratepayer protections that require large computational load sites (rather than consumers) to pay for grid infrastructure.",
+      "The bill also (1) allows the Federal Energy Regulatory Commission (FERC) to condition permits for constructing electric transmission facilities on permit holders restoring land following construction;",
+      "(2) directs FERC to require corrective action if permit holders fail to comply with land preservation, restoration, or mitigation requirements or conditions; and (3) establishes standards of conduct that permit applicants must follow when communicating with affected landowners, including holding public meetings.",
+      "The bill requires federal authorizations or permits under the National Environmental Policy Act (NEPA) to be made public."
      ],
      "steps": {
       "Introduced": "2026-12-03",
@@ -3643,7 +3657,8 @@
       "R": 5,
       "I": 0
      },
-     "official": "A bill to make technical changes to the Bipartisan American Affordability and Jobs Act of 2026 and the amendments made by that Act, and for other purposes."
+     "official": "A bill to make technical changes to the Bipartisan American Affordability and Jobs Act of 2026 and the amendments made by that Act, and for other purposes.",
+     "whatFromCRS": true
     },
     {
      "id": "s4668",
@@ -3810,7 +3825,11 @@
      "draft": true,
      "congress": 119,
      "what": [
-      "Plain-language summary not written yet. Read the full text link."
+      "Foreign Intelligence Accountability Act This bill reauthorizes Title VII of the Foreign Intelligence Surveillance Act (FISA) until December 31, 2029.",
+      "(Among other things, Title VII authorizes the United States to conduct programmatic surveillance [i.e., surveillance without individual court orders] targeting non-U.S. persons abroad.) The bill also expands related privacy and civil liberties protections.",
+      "In general, Title VII addresses electronic surveillance and other methods of acquiring foreign intelligence information that are directed at targets outside the United States.",
+      "This includes Section 702, which concerns surveillance of non-U.S. persons believed to be abroad.",
+      "Information about U.S. persons may incidentally be acquired by this type of surveillance and subsequently queried (searched) under certain circumstances."
      ],
      "steps": {
       "Introduced": "2026-12-08",
@@ -3829,7 +3848,190 @@
       "R": 0,
       "I": 0
      },
-     "official": "Foreign Intelligence Accountability Act"
+     "official": "Foreign Intelligence Accountability Act",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr11235",
+     "ch": "House",
+     "num": "H.R. 11235",
+     "day": "Wed",
+     "proc": "Suspension",
+     "title": "Stop Insider Trading Act",
+     "plain": "Stop Insider Trading Act",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Plain-language summary not written yet. Read the full text link."
+     ],
+     "steps": {
+      "Introduced": "2026-12-04",
+      "Committee": "2026-12-04"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/11235/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11235.xml",
+     "sp": [
+      "Bryan Steil",
+      "R",
+      "WI-1"
+     ],
+     "co": {
+      "D": 0,
+      "R": 1,
+      "I": 0
+     },
+     "official": "Stop Insider Trading Act",
+     "votes": [
+      "h2026-346"
+     ],
+     "result": "Passed",
+     "tally": "296-126, House Roll Call 346"
+    },
+    {
+     "id": "hr11270",
+     "ch": "House",
+     "num": "H.R. 11270",
+     "day": "TBD",
+     "proc": "Rule",
+     "title": "Farm, Food, and National Security Act of 2026",
+     "plain": "Farm, Food, and National Security Act of 2026",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Plain-language summary not written yet. Read the full text link."
+     ],
+     "steps": {},
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/11270/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11270.xml"
+    },
+    {
+     "id": "hres1691",
+     "ch": "House",
+     "num": "H.Res. 1691",
+     "day": "TBD",
+     "proc": "Rule",
+     "title": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes; providing for consideration of the bill (H.R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes.",
+     "plain": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes; providing for consideration of the bill (H.R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes.",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Plain-language summary not written yet. Read the full text link."
+     ],
+     "steps": {},
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-resolution/1691/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1691.xml"
+    },
+    {
+     "id": "hres1692",
+     "ch": "House",
+     "num": "H.Res. 1692",
+     "day": "TBD",
+     "proc": "Rule",
+     "title": "Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
+     "plain": "Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Plain-language summary not written yet. Read the full text link."
+     ],
+     "steps": {},
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-resolution/1692/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1692.xml"
+    },
+    {
+     "id": "hres1693",
+     "ch": "House",
+     "num": "H.Res. 1693",
+     "day": "TBD",
+     "proc": "Rule",
+     "title": "Providing for consideration of the bill (H.R. 11270) to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.",
+     "plain": "Providing for consideration of the bill (H.R. 11270) to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Plain-language summary not written yet. Read the full text link."
+     ],
+     "steps": {},
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-resolution/1693/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1693.xml"
+    },
+    {
+     "id": "hconres126",
+     "ch": "House",
+     "num": "H.Con.Res. 126",
+     "day": "TBD",
+     "proc": "Rule",
+     "title": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.",
+     "plain": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Plain-language summary not written yet. Read the full text link."
+     ],
+     "steps": {
+      "Introduced": "2026-11-10",
+      "Committee": "2026-11-10"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/126/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hconres/BILLSTATUS-119hconres126.xml",
+     "sp": [
+      "Thomas Massie",
+      "R",
+      "KY-4"
+     ],
+     "co": {
+      "D": 1,
+      "R": 0,
+      "I": 0
+     },
+     "official": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran."
+    },
+    {
+     "id": "hr2913",
+     "ch": "Senate",
+     "num": "H.R. 2913",
+     "nom": false,
+     "day": "Wed",
+     "proc": "Passage",
+     "title": "A bill to authorize support for Ukraine, and for other purposes.",
+     "plain": "Motion to Invoke Cloture on the Motion to Proceed to H.R. 2913",
+     "draft": true,
+     "what": [
+      "Ukraine Support Act This bill addresses the war between Russia and Ukraine by (1) providing assistance to Ukraine and certain European countries, and (2) establishing penalties for Russia and certain foreign persons (individuals and entities).",
+      "Assistance provided under the bill includes establishing a reconstruction trust fund for Ukraine, requiring the U.S.",
+      "International Development Finance Corporation to prioritize support for Ukraine, reviving the President’s authority to lend or lease defense articles to Ukraine or Eastern European countries affected by the war through FY2028, extending through 2027 the Department of Defense’s authority to provide security assistance and intelligence support to Ukrainian forces, and requiring the Department of State to take certain actions to build the capacity of the militaries and border forces of Baltic countries.",
+      "Additionally, the President must periodically determine if the Russian government or any proxy is waging a war of aggression against Ukraine, refusing to sincerely negotiate a peace agreement with Ukraine, or acting in violation of a negotiated peace agreement with Ukraine.",
+      "If the President makes such a determination, the President must impose certain penalties including property- and visa-blocking sanctions on certain Russian officials; property-blocking sanctions on Russian companies in the oil and mining sectors, Rosatom (Russia's state-owned nuclear enterprise) and its subsidiaries, and certain Russian financial institutions; and increasing the rate of duty on all goods and services imported from Russia into the United States to at least 500% relative to the value of such goods and services."
+     ],
+     "steps": {
+      "Introduced": "2025-04-14",
+      "Committee": "2025-04-14",
+      "Floor vote (first chamber)": "2026-06-04"
+     },
+     "cbo": [],
+     "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00300.xml",
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/2913/text",
+     "sp": [
+      "Gregory Meeks",
+      "D",
+      "NY-5"
+     ],
+     "co": {
+      "D": 42,
+      "R": 1,
+      "I": 0
+     },
+     "official": "Ukraine Support Act",
+     "whatFromCRS": true,
+     "votes": [
+      "s1192-300"
+     ]
     }
    ],
    "scheduleSrc": "https://docs.house.gov/billsthisweek/20261207/20261207.xml"
@@ -4528,6 +4730,140 @@
    "docTitle": "Trevor Scott Pemberton, of Oklahoma, to be United States District Judge for the Northern District of Oklahoma",
    "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00295.xml",
    "item": "pn1272-11"
+  },
+  "h2026-346": {
+   "ch": "House",
+   "num": "Roll Call 346",
+   "date": "2026-12-09",
+   "time": "5:49 p.m.",
+   "q": "On Motion to Suspend the Rules and Pass: H R 11235",
+   "type": "Suspension",
+   "threshold": "Two-thirds (2/3)",
+   "result": "Passed",
+   "tally": [
+    296,
+    126,
+    0,
+    10
+   ],
+   "legis": "H R 11235",
+   "src": "https://clerk.house.gov/evs/2026/roll346.xml",
+   "item": "hr11235"
+  },
+  "h2026-345": {
+   "ch": "House",
+   "num": "Roll Call 345",
+   "date": "2026-12-09",
+   "time": "5:42 p.m.",
+   "q": "On Motion to Suspend the Rules and Pass: H R 11236",
+   "type": "Suspension",
+   "threshold": "Two-thirds (2/3)",
+   "result": "Failed",
+   "tally": [
+    242,
+    177,
+    1,
+    11
+   ],
+   "legis": "H R 11236",
+   "src": "https://clerk.house.gov/evs/2026/roll345.xml",
+   "item": "hr11236"
+  },
+  "h2026-344": {
+   "ch": "House",
+   "num": "Roll Call 344",
+   "date": "2026-12-09",
+   "time": "5:35 p.m.",
+   "q": "On Motion to Table: H RES 1690",
+   "type": "Motion to table",
+   "threshold": "Simple majority (1/2)",
+   "result": "Passed",
+   "tally": [
+    232,
+    149,
+    44,
+    7
+   ],
+   "legis": "H RES 1690",
+   "src": "https://clerk.house.gov/evs/2026/roll344.xml"
+  },
+  "h2026-343": {
+   "ch": "House",
+   "num": "Roll Call 343",
+   "date": "2026-12-09",
+   "time": "1:37 p.m.",
+   "q": "On Motion to Suspend the Rules and Agree: H RES 1689",
+   "type": "Suspension",
+   "threshold": "Two-thirds (2/3)",
+   "result": "Passed",
+   "tally": [
+    344,
+    74,
+    0,
+    14
+   ],
+   "legis": "H RES 1689",
+   "src": "https://clerk.house.gov/evs/2026/roll343.xml"
+  },
+  "h2026-342": {
+   "ch": "House",
+   "num": "Roll Call 342",
+   "date": "2026-12-09",
+   "time": "1:28 p.m.",
+   "q": "On Motion to Suspend the Rules and Pass: S 675",
+   "type": "Suspension",
+   "threshold": "Two-thirds (2/3)",
+   "result": "Passed",
+   "tally": [
+    390,
+    31,
+    0,
+    11
+   ],
+   "legis": "S 675",
+   "src": "https://clerk.house.gov/evs/2026/roll342.xml",
+   "item": "s675"
+  },
+  "s1192-300": {
+   "ch": "Senate",
+   "num": "Roll Call 300",
+   "date": "2026-12-09",
+   "time": "5:48 p.m.",
+   "q": "Motion to Invoke Cloture on the Motion to Proceed to H.R. 2913",
+   "type": "Cloture",
+   "threshold": "Three-fifths (3/5)",
+   "result": "Cloture on the Motion to Proceed Rejected",
+   "tally": [
+    45,
+    50,
+    0,
+    5
+   ],
+   "legis": "H.R. 2913",
+   "docType": "H.R.",
+   "docTitle": "A bill to authorize support for Ukraine, and for other purposes.",
+   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00300.xml",
+   "item": "hr2913"
+  },
+  "s1192-299": {
+   "ch": "Senate",
+   "num": "Roll Call 299",
+   "date": "2026-12-09",
+   "time": "11:54 a.m.",
+   "q": "Motion to Proceed to S.Con.Res. 40",
+   "type": "On the Motion to Proceed",
+   "threshold": "Simple majority (1/2)",
+   "result": "Motion to Proceed Rejected",
+   "tally": [
+    40,
+    58,
+    0,
+    2
+   ],
+   "legis": "S.Con.Res. 40",
+   "docType": "S.Con.Res.",
+   "docTitle": "A concurrent resolution setting forth the congressional budget for the United States Government for fiscal year 2027 and setting forth the appropriate budgetary levels for fiscal years 2028 through 2036.",
+   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00299.xml"
   }
  },
  "reasons": {
@@ -4569,7 +4905,7 @@
   "House member lookup by district is not available until a House roll call is loaded."
  ],
  "meta": {
-  "houseLastRoll": 341,
+  "houseLastRoll": 346,
   "houseYear": 2026
  },
  "rosters": {
@@ -8145,6 +8481,15 @@
   ]
  },
  "log": [
-  "Added House item H.R. 11245."
+  "Added House item H.R. 11235.",
+  "Congress.gov has no record for H.R. 11270.",
+  "Added House item H.R. 11270.",
+  "Congress.gov has no record for H.Res. 1691.",
+  "Added House item H.Res. 1691.",
+  "Congress.gov has no record for H.Res. 1692.",
+  "Added House item H.Res. 1692.",
+  "Congress.gov has no record for H.Res. 1693.",
+  "Added House item H.Res. 1693.",
+  "Added House item H.Con.Res. 126."
  ]
 }

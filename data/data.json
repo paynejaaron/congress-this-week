@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-10T08:58-05:00",
- "asOfLabel": "Thu Dec 10, 2026, 8:58 a.m. ET",
+ "asOf": "2026-12-11T00:48-05:00",
+ "asOfLabel": "Fri Dec 11, 2026, 12:48 a.m. ET",
  "congress": "119th Congress, 2nd Session",
  "weeks": {
   "2026-11-30": {
@@ -3752,7 +3752,9 @@
      "draft": true,
      "congress": 119,
      "what": [
-      "Plain-language summary not written yet. Read the full text link."
+      "Rogers National Defense Authorization Act for Fiscal Year 2027 This bill sets forth policies and authorities for FY2027 covering Department of Defense (DOD) programs and activities, military construction, the national security programs of the Department of Energy (DOE), the intelligence and intelligence-related activities of the federal government, the Department of State, and several other federal agencies.",
+      "Among other provisions, the bill authorizes the procurement of aircraft, ships, and armored vehicles; sets active duty and reserve component personnel strength levels; sets policy related to military health care and military compensation; sets policy governing DOD acquisitions and acquisition management, including contracting authorities and the acquisition workforce; sets policy governing DOD interactions with foreign nations, including matters concerning the Middle East, Europe, and the Indo-Pacific; sets policy related to DOD cybersecurity and artificial intelligence; authorizes specified military construction projects and extends authorizations for certain projects from prior fiscal years; and authorizes the National Nuclear Security Administration, Defense Nuclear Facilities Safety Board, and Naval Petroleum Reserves.",
+      "The bill also authorizes sanctions against specified foreign individuals and entities, including those that knowingly provide facilities or services to certain vessels transporting Russian-origin petroleum products; addresses aviation safety by increasing requirements for aircraft tracking and communication using Automatic Dependent Surveillance-Broadcast (ADS-B) technology and expanding oversight; authorizes and modifies certain water resource infrastructure projects and programs, including clean water and drinking water state revolving funds; and establishes requirements for managing forests on federal land, including requirements for reducing wildfire threats."
      ],
      "steps": {
       "Introduced": "2026-12-08",
@@ -3772,7 +3774,8 @@
       "R": 0,
       "I": 0
      },
-     "official": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027"
+     "official": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
+     "whatFromCRS": true
     },
     {
      "id": "hres1684",
@@ -3848,8 +3851,11 @@
      "cbo": [],
      "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00297.xml",
      "votes": [
-      "s1192-297"
-     ]
+      "s1192-297",
+      "s1192-301"
+     ],
+     "result": "Confirmed",
+     "tally": "51-46, Senate Roll Call 301"
     },
     {
      "id": "hr11245",
@@ -3900,7 +3906,11 @@
      "draft": true,
      "congress": 119,
      "what": [
-      "Plain-language summary not written yet. Read the full text link."
+      "Stop Insider Trading Act This bill generally prohibits the President, Vice President, Members of Congress, Supreme Court Justices, their spouses, and their dependent children from purchasing stocks and requires public notice before these individuals may sell stocks.",
+      "Specifically, covered individuals may not purchase a security issued by a publicly traded company or a comparable economic interest.",
+      "Some investments are exempt, including (1) interest in a widely held investment fund and certain investments held in a trust, and (2) automatic reinvestment of dividends into the same stock or interest.",
+      "Covered spouses and dependents may trade covered investments if (1) the trade is performed as part of the individual's primary occupation, or (2) the investment is a part of employment compensation or related to fiduciary or occupational obligations.",
+      "Between 7 and 14 days before an official or their spouse or dependent sells a covered investment, the official must file notice of the intent to sell with a designated office (e.g., Secretary of the Senate) for publication online."
      ],
      "steps": {
       "Introduced": "2026-12-04",
@@ -3925,7 +3935,8 @@
       "h2026-346"
      ],
      "result": "Passed",
-     "tally": "296-126, House Roll Call 346"
+     "tally": "296-126, House Roll Call 346",
+     "whatFromCRS": true
     },
     {
      "id": "hr11270",
@@ -3938,7 +3949,8 @@
      "draft": true,
      "congress": 119,
      "what": [
-      "Plain-language summary not written yet. Read the full text link."
+      "Farm, Food, and National Security Act of 2026 This bill (commonly known as the farm bill) reauthorizes through FY2031 and modifies Department of Agriculture programs that address commodity support, conservation, trade and international food aid, nutrition assistance, farm credit, rural development, research and extension activities, forestry, energy, horticulture, crop insurance, livestock and other animals, and foreign investments in U.S. agricultural land.",
+      "The bill also delays by two years the Supplemental Nutrition Assistance Program (SNAP) requirement that states contribute a set percentage of SNAP benefit costs based on their payment error rate, allows for the year-round sale of E15 (an ethanol and gasoline fuel blend) and modifies the Renewable Fuel Standard, and reinstates mandatory country-of-origin labeling (COOL) for certain beef sold in U.S. retail stores."
      ],
      "steps": {
       "Introduced": "2026-12-09",
@@ -3958,13 +3970,14 @@
       "R": 0,
       "I": 0
      },
-     "official": "Farm, Food, and National Security Act of 2026"
+     "official": "Farm, Food, and National Security Act of 2026",
+     "whatFromCRS": true
     },
     {
      "id": "hres1691",
      "ch": "House",
      "num": "H.Res. 1691",
-     "day": "TBD",
+     "day": "Thu",
      "proc": "Rule",
      "title": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes; providing for consideration of the bill (H.R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes.",
      "plain": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes; providing for consideration of the bill (H.R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes.",
@@ -3989,13 +4002,19 @@
       "R": 0,
       "I": 0
      },
-     "official": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes; providing for consideration of the bill (H.R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes."
+     "official": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes; providing for consideration of the bill (H.R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes.",
+     "votes": [
+      "h2026-350",
+      "h2026-351"
+     ],
+     "result": "Failed",
+     "tally": "197-224, House Roll Call 351"
     },
     {
      "id": "hres1692",
      "ch": "House",
      "num": "H.Res. 1692",
-     "day": "TBD",
+     "day": "Thu",
      "proc": "Rule",
      "title": "Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
      "plain": "Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
@@ -4020,13 +4039,19 @@
       "R": 0,
       "I": 0
      },
-     "official": "Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes."
+     "official": "Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
+     "votes": [
+      "h2026-348",
+      "h2026-349"
+     ],
+     "result": "Failed",
+     "tally": "205-220, House Roll Call 349"
     },
     {
      "id": "hres1693",
      "ch": "House",
      "num": "H.Res. 1693",
-     "day": "TBD",
+     "day": "Thu",
      "proc": "Rule",
      "title": "Providing for consideration of the bill (H.R. 11270) to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.",
      "plain": "Providing for consideration of the bill (H.R. 11270) to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.",
@@ -4051,20 +4076,30 @@
       "R": 0,
       "I": 0
      },
-     "official": "Providing for consideration of the bill (H.R. 11270) to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes."
+     "official": "Providing for consideration of the bill (H.R. 11270) to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.",
+     "votes": [
+      "h2026-352",
+      "h2026-353"
+     ],
+     "result": "Passed",
+     "tally": "404-17, House Roll Call 353"
     },
     {
      "id": "hconres126",
      "ch": "House",
      "num": "H.Con.Res. 126",
-     "day": "TBD",
+     "day": "Thu",
      "proc": "Rule",
      "title": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.",
      "plain": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.",
      "draft": true,
      "congress": 119,
      "what": [
-      "Plain-language summary not written yet. Read the full text link."
+      "This concurrent resolution directs the President to remove U.S.",
+      "Armed Forces from hostilities against Iran unless explicitly authorized by a declaration of war or a congressional authorization for use of military force against Iran.",
+      "Armed Forces needed to defend the United States, an ally, or a partner from imminent attack are not covered by this requirement provided the President complies with a specified provision of the War Powers Resolution.",
+      "(The provision generally requires the President to remove U.S.",
+      "Armed Forces from hostilities no more than 60 days after the President notifies or is required to notify Congress of such involvement, unless Congress authorizes such use."
      ],
      "steps": {
       "Introduced": "2026-11-10",
@@ -4083,7 +4118,13 @@
       "R": 0,
       "I": 0
      },
-     "official": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran."
+     "official": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.",
+     "whatFromCRS": true,
+     "votes": [
+      "h2026-354"
+     ],
+     "result": "Passed",
+     "tally": "213-208, House Roll Call 354"
     },
     {
      "id": "hr2913",
@@ -4957,6 +4998,198 @@
    "docType": "S.Con.Res.",
    "docTitle": "A concurrent resolution setting forth the congressional budget for the United States Government for fiscal year 2027 and setting forth the appropriate budgetary levels for fiscal years 2028 through 2036.",
    "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00299.xml"
+  },
+  "h2026-354": {
+   "ch": "House",
+   "num": "Roll Call 354",
+   "date": "2026-12-10",
+   "time": "5:38 p.m.",
+   "q": "On Agreeing to the Resolution: H CON RES 126",
+   "type": "Adopt resolution",
+   "threshold": "Simple majority (1/2)",
+   "result": "Passed",
+   "tally": [
+    213,
+    208,
+    0,
+    11
+   ],
+   "legis": "H CON RES 126",
+   "src": "https://clerk.house.gov/evs/2026/roll354.xml",
+   "item": "hconres126"
+  },
+  "h2026-353": {
+   "ch": "House",
+   "num": "Roll Call 353",
+   "date": "2026-12-10",
+   "time": "3:55 p.m.",
+   "q": "On Agreeing to the Resolution: H RES 1693",
+   "type": "Adopt resolution",
+   "threshold": "Simple majority (1/2)",
+   "result": "Passed",
+   "tally": [
+    404,
+    17,
+    0,
+    11
+   ],
+   "legis": "H RES 1693",
+   "src": "https://clerk.house.gov/evs/2026/roll353.xml",
+   "item": "hres1693"
+  },
+  "h2026-352": {
+   "ch": "House",
+   "num": "Roll Call 352",
+   "date": "2026-12-10",
+   "time": "3:40 p.m.",
+   "q": "On Ordering the Previous Question: H RES 1693",
+   "type": "Previous question",
+   "threshold": "Simple majority (1/2)",
+   "result": "Passed",
+   "tally": [
+    409,
+    8,
+    0,
+    15
+   ],
+   "legis": "H RES 1693",
+   "src": "https://clerk.house.gov/evs/2026/roll352.xml",
+   "item": "hres1693"
+  },
+  "h2026-351": {
+   "ch": "House",
+   "num": "Roll Call 351",
+   "date": "2026-12-10",
+   "time": "3:32 p.m.",
+   "q": "On Agreeing to the Resolution: H RES 1691",
+   "type": "Adopt resolution",
+   "threshold": "Simple majority (1/2)",
+   "result": "Failed",
+   "tally": [
+    197,
+    224,
+    0,
+    11
+   ],
+   "legis": "H RES 1691",
+   "src": "https://clerk.house.gov/evs/2026/roll351.xml",
+   "item": "hres1691"
+  },
+  "h2026-350": {
+   "ch": "House",
+   "num": "Roll Call 350",
+   "date": "2026-12-10",
+   "time": "3:24 p.m.",
+   "q": "On Ordering the Previous Question: H RES 1691",
+   "type": "Previous question",
+   "threshold": "Simple majority (1/2)",
+   "result": "Passed",
+   "tally": [
+    212,
+    210,
+    0,
+    10
+   ],
+   "legis": "H RES 1691",
+   "src": "https://clerk.house.gov/evs/2026/roll350.xml",
+   "item": "hres1691"
+  },
+  "h2026-349": {
+   "ch": "House",
+   "num": "Roll Call 349",
+   "date": "2026-12-10",
+   "time": "3:00 p.m.",
+   "q": "On Agreeing to the Resolution: H RES 1692",
+   "type": "Adopt resolution",
+   "threshold": "Simple majority (1/2)",
+   "result": "Failed",
+   "tally": [
+    205,
+    220,
+    0,
+    7
+   ],
+   "legis": "H RES 1692",
+   "src": "https://clerk.house.gov/evs/2026/roll349.xml",
+   "item": "hres1692"
+  },
+  "h2026-348": {
+   "ch": "House",
+   "num": "Roll Call 348",
+   "date": "2026-12-10",
+   "time": "1:22 p.m.",
+   "q": "On Ordering the Previous Question: H RES 1692",
+   "type": "Previous question",
+   "threshold": "Simple majority (1/2)",
+   "result": "Passed",
+   "tally": [
+    212,
+    211,
+    0,
+    9
+   ],
+   "legis": "H RES 1692",
+   "src": "https://clerk.house.gov/evs/2026/roll348.xml",
+   "item": "hres1692"
+  },
+  "h2026-347": {
+   "ch": "House",
+   "num": "Roll Call 347",
+   "date": "2026-12-10",
+   "time": "11:35 a.m.",
+   "q": "On Motion to Adjourn: ADJOURN",
+   "type": "On Motion to Adjourn",
+   "threshold": "Simple majority (1/2)",
+   "result": "Failed",
+   "tally": [
+    12,
+    343,
+    0,
+    77
+   ],
+   "legis": "ADJOURN",
+   "src": "https://clerk.house.gov/evs/2026/roll347.xml"
+  },
+  "s1192-302": {
+   "ch": "Senate",
+   "num": "Roll Call 302",
+   "date": "2026-12-10",
+   "time": "4:59 p.m.",
+   "q": "Motion to Discharge S.Res. 932 from the Committee on Foreign Relations",
+   "type": "On the Motion to Discharge",
+   "threshold": "Simple majority (1/2)",
+   "result": "Motion to Discharge Rejected",
+   "tally": [
+    46,
+    50,
+    0,
+    4
+   ],
+   "legis": "S.Res. 932",
+   "docType": "S.Res.",
+   "docTitle": "A resolution requesting information on Venezuela's human rights practices pursuant to section 502B(c) of the Foreign Assistance Act of 1961.",
+   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00302.xml"
+  },
+  "s1192-301": {
+   "ch": "Senate",
+   "num": "Roll Call 301",
+   "date": "2026-12-10",
+   "time": "11:50 a.m.",
+   "q": "Confirmation: Zachary Paul West, of Oklahoma, to be U.S. District Judge for the Eastern District of Oklahoma",
+   "type": "Confirmation",
+   "threshold": "Simple majority (1/2)",
+   "result": "Nomination Confirmed",
+   "tally": [
+    51,
+    46,
+    0,
+    3
+   ],
+   "legis": "PN1272-16",
+   "docType": "PN",
+   "docTitle": "Zachary Paul West, of Oklahoma, to be United States District Judge for the Eastern District of Oklahoma",
+   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00301.xml",
+   "item": "pn1272-16"
   }
  },
  "reasons": {
@@ -4998,7 +5231,7 @@
   "House member lookup by district is not available until a House roll call is loaded."
  ],
  "meta": {
-  "houseLastRoll": 346,
+  "houseLastRoll": 354,
   "houseYear": 2026
  },
  "rosters": {

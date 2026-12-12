@@ -3,6 +3,69 @@
  "label": "119th Congress",
  "items": [
   {
+   "law": "119-162",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "4624",
+   "title": "Muhammad Ali American Boxing Revival Act of 2026",
+   "date": "2026-12-10",
+   "origin": "House"
+  },
+  {
+   "law": "119-161",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "9496",
+   "title": "End Tax Penalties on American Hostages Act",
+   "date": "2026-12-09",
+   "origin": "House"
+  },
+  {
+   "law": "119-160",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "5235",
+   "title": "Skills-Based Federal Contracting Act of 2025",
+   "date": "2026-12-09",
+   "origin": "House"
+  },
+  {
+   "law": "119-159",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "2478",
+   "title": "Financial Exploitation Prevention Act of 2025",
+   "date": "2026-12-09",
+   "origin": "House"
+  },
+  {
+   "law": "119-158",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "1190",
+   "title": "Expanding Access to Capital for Rural Job Creators Act",
+   "date": "2026-12-09",
+   "origin": "House"
+  },
+  {
+   "law": "119-157",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "1155",
+   "title": "Recovery of Stolen Checks Act",
+   "date": "2026-12-09",
+   "origin": "House"
+  },
+  {
+   "law": "119-156",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "973",
+   "title": "Setting Consumer Standards for Lithium-Ion Batteries Act",
+   "date": "2026-12-09",
+   "origin": "House"
+  },
+  {
    "law": "119-155",
    "kind": "Public Law",
    "t": "HR",

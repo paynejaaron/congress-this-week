@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-11T08:50-05:00",
- "asOfLabel": "Fri Dec 11, 2026, 8:50 a.m. ET",
+ "asOf": "2026-12-12T00:37-05:00",
+ "asOfLabel": "Sat Dec 12, 2026, 12:37 a.m. ET",
  "congress": "119th Congress, 2nd Session",
  "weeks": {
   "2026-11-30": {
@@ -3943,7 +3943,7 @@
      "id": "hr11270",
      "ch": "House",
      "num": "H.R. 11270",
-     "day": "TBD",
+     "day": "Fri",
      "proc": "Rule",
      "title": "Farm, Food, and National Security Act of 2026",
      "plain": "Farm, Food, and National Security Act of 2026",
@@ -3973,7 +3973,12 @@
       "I": 0
      },
      "official": "Farm, Food, and National Security Act of 2026",
-     "whatFromCRS": true
+     "whatFromCRS": true,
+     "votes": [
+      "h2026-355"
+     ],
+     "result": "Passed",
+     "tally": "376-43, House Roll Call 355"
     },
     {
      "id": "hres1691",
@@ -4171,6 +4176,78 @@
      "whatFromCRS": true,
      "votes": [
       "s1192-300"
+     ]
+    },
+    {
+     "id": "hr1520",
+     "ch": "Senate",
+     "num": "H.R. 1520",
+     "nom": false,
+     "day": "Fri",
+     "proc": "Passage",
+     "title": "A bill to prohibit discrimination on the basis of mental or physical disability in cases of organ transplants.",
+     "plain": "Motion to Invoke Cloture: Motion to Concur in the House Amendment to the Senate Amendment to H.R. 1520",
+     "draft": true,
+     "what": [
+      "The following analysis is based on draft bill text that was made available by the House of Representatives.",
+      "Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027 This bill provides full-year FY2027 appropriations for the legislative branch, military construction, and veterans affairs; provides continuing FY2027 appropriations to other federal agencies through March 19, 2027; and extends various expiring programs and authorities.",
+      "It also prohibits certain policies that deny or restrict access to organ transplants based on an individual’s disability.",
+      "Specifically, the bill provides appropriations through the remainder of FY2027 for the legislative branch, military construction, the Department of Veterans Affairs, and related agencies.",
+      "The bill also includes the House-passed version of H.R.10204 (Legislative Branch Agencies Clarification Act), which revises the procedures for appointing and removing the Librarian of Congress, the Director of the Government Publishing Office, and the Register of Copyrights."
+     ],
+     "steps": {
+      "Introduced": "2025-02-24",
+      "Committee": "2025-02-24",
+      "Reported": "2025-04-29",
+      "Floor vote (first chamber)": "2025-06-23",
+      "Second chamber": "2026-11-19",
+      "Conference / ping-pong": "2026-12-09"
+     },
+     "cbo": [
+      {
+       "t": "H.R. 1520, the Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027",
+       "d": "2026-12-10",
+       "u": "https://www.cbo.gov/publication/63017"
+      }
+     ],
+     "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00303.xml",
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/1520/text",
+     "sp": [
+      "Kat Cammack",
+      "R",
+      "FL-3"
+     ],
+     "co": {
+      "D": 13,
+      "R": 15,
+      "I": 0
+     },
+     "official": "Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027",
+     "whatFromCRS": true,
+     "votes": [
+      "s1192-303",
+      "s1192-304",
+      "s1192-305"
+     ]
+    },
+    {
+     "id": "pn1478",
+     "ch": "Senate",
+     "num": "PN1478",
+     "nom": true,
+     "day": "Fri",
+     "proc": "Nomination",
+     "title": "James Cody Hiland, of Arkansas, to be United States Circuit Judge for the Eighth Circuit",
+     "plain": "Motion to Invoke Cloture: James Cody Hiland to be U.S. Circuit Judge for the Eighth Circuit",
+     "draft": true,
+     "what": [
+      "Plain-language summary not written yet. See the official record."
+     ],
+     "steps": {},
+     "cbo": [],
+     "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00306.xml",
+     "votes": [
+      "s1192-306"
      ]
     }
    ],
@@ -5196,6 +5273,109 @@
    "docTitle": "Zachary Paul West, of Oklahoma, to be United States District Judge for the Eastern District of Oklahoma",
    "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00301.xml",
    "item": "pn1272-16"
+  },
+  "h2026-355": {
+   "ch": "House",
+   "num": "Roll Call 355",
+   "date": "2026-12-11",
+   "time": "10:53 a.m.",
+   "q": "On Passage: H R 11270",
+   "type": "Passage",
+   "threshold": "Simple majority (1/2)",
+   "result": "Passed",
+   "tally": [
+    376,
+    43,
+    0,
+    12
+   ],
+   "legis": "H R 11270",
+   "src": "https://clerk.house.gov/evs/2026/roll355.xml",
+   "item": "hr11270"
+  },
+  "s1192-306": {
+   "ch": "Senate",
+   "num": "Roll Call 306",
+   "date": "2026-12-11",
+   "time": "8:57 p.m.",
+   "q": "Motion to Invoke Cloture: James Cody Hiland to be U.S. Circuit Judge for the Eighth Circuit",
+   "type": "Cloture",
+   "threshold": "Simple majority (1/2)",
+   "result": "Cloture Motion Agreed to",
+   "tally": [
+    51,
+    41,
+    0,
+    8
+   ],
+   "legis": "PN1478",
+   "docType": "PN",
+   "docTitle": "James Cody Hiland, of Arkansas, to be United States Circuit Judge for the Eighth Circuit",
+   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00306.xml",
+   "item": "pn1478"
+  },
+  "s1192-305": {
+   "ch": "Senate",
+   "num": "Roll Call 305",
+   "date": "2026-12-11",
+   "time": "8:41 p.m.",
+   "q": "Motion to Concur in the House Amendment to the Senate Amendment to H.R. 1520",
+   "type": "On the Motion",
+   "threshold": "Simple majority (1/2)",
+   "result": "Motion Agreed to",
+   "tally": [
+    82,
+    14,
+    0,
+    4
+   ],
+   "legis": "H.R. 1520",
+   "docType": "H.R.",
+   "docTitle": "A bill to prohibit discrimination on the basis of mental or physical disability in cases of organ transplants.",
+   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00305.xml",
+   "item": "hr1520"
+  },
+  "s1192-304": {
+   "ch": "Senate",
+   "num": "Roll Call 304",
+   "date": "2026-12-11",
+   "time": "7:59 p.m.",
+   "q": "Motion to Waive: All Applicable Budgetary Discipline Re: H.R. 1520",
+   "type": "On the Motion",
+   "threshold": "Three-fifths (3/5)",
+   "result": "Motion Agreed to",
+   "tally": [
+    70,
+    25,
+    0,
+    5
+   ],
+   "legis": "H.R. 1520",
+   "docType": "H.R.",
+   "docTitle": "A bill to prohibit discrimination on the basis of mental or physical disability in cases of organ transplants.",
+   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00304.xml",
+   "item": "hr1520"
+  },
+  "s1192-303": {
+   "ch": "Senate",
+   "num": "Roll Call 303",
+   "date": "2026-12-11",
+   "time": "11:43 a.m.",
+   "q": "Motion to Invoke Cloture: Motion to Concur in the House Amendment to the Senate Amendment to H.R. 1520",
+   "type": "Cloture",
+   "threshold": "Three-fifths (3/5)",
+   "result": "Cloture Motion Agreed to",
+   "tally": [
+    85,
+    14,
+    0,
+    1
+   ],
+   "legis": "H.R. 1520",
+   "docType": "H.R.",
+   "docTitle": "A bill to prohibit discrimination on the basis of mental or physical disability in cases of organ transplants.",
+   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00303.xml",
+   "item": "hr1520"
   }
  },
  "reasons": {
@@ -5237,7 +5417,7 @@
   "House member lookup by district is not available until a House roll call is loaded."
  ],
  "meta": {
-  "houseLastRoll": 354,
+  "houseLastRoll": 355,
   "houseYear": 2026
  },
  "rosters": {

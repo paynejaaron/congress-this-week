@@ -1,1242 +1,8 @@
 {
- "asOf": "2026-12-12T00:37-05:00",
- "asOfLabel": "Sat Dec 12, 2026, 12:37 a.m. ET",
+ "asOf": "2026-12-14T09:02-05:00",
+ "asOfLabel": "Mon Dec 14, 2026, 9:02 a.m. ET",
  "congress": "119th Congress, 2nd Session",
  "weeks": {
-  "2026-11-30": {
-   "houseNote": "Mon: meets at noon (morning hour), 2:00 p.m. (legislative business); votes postponed until 6:30 p.m. Tue-Wed: 10:00 a.m. / noon. Thu: 9:00 a.m.; last votes expected no later than 3:00 p.m. Additional items are possible.",
-   "senateNote": "Mon: convenes 3:00 p.m.; vote at about 5:30 p.m. on the Reardon nomination. The Senate schedule for Tue-Fri was not posted at the data time.",
-   "houseSrc": "https://www.majorityleader.gov/schedule/weekly-schedule.htm",
-   "senateSrc": "https://www.dailypress.senate.gov/",
-   "items": [
-    {
-     "id": "hr2332",
-     "ch": "House",
-     "num": "H.R. 2332",
-     "day": "Mon",
-     "proc": "Suspension",
-     "title": "SHARE Act of 2026, as amended",
-     "plain": "FBI background checks for workers who use multi-state license compacts",
-     "official": "SHARE Act of 2026",
-     "sp": [
-      "Tracey Mann",
-      "R",
-      "KS-1"
-     ],
-     "co": {
-      "D": 8,
-      "R": 21,
-      "I": 0
-     },
-     "cbo": [],
-     "what": [
-      "Some states join compacts. A compact lets a worker with a license in one member state work in the other member states.",
-      "This bill tells the FBI to give criminal history records to state licensing boards. The boards use the records to check applicants who want a compact license.",
-      "The boards may not share the records with the compact commission, other state offices, other licensing boards, or the public.",
-      "The boards may tell the commission that a check is complete and whether the result was satisfactory."
-     ],
-     "steps": {
-      "Introduced": "2025-03-25",
-      "Committee": "2025-03-25",
-      "Reported": "2026-09-28",
-      "Floor vote (first chamber)": "2026-11-30"
-     },
-     "note": "Education and Workforce Committee vote: 33-0 (2026-06-25).",
-     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2332.xml",
-     "text": "https://www.congress.gov/bill/119th-congress/house-bill/2332/text"
-    },
-    {
-     "id": "s3296",
-     "ch": "House",
-     "num": "S. 3296",
-     "day": "Mon",
-     "proc": "Suspension",
-     "title": "Improving Access to Workers' Compensation for Injured Federal Workers Act of 2025",
-     "plain": "Let physician assistants and nurse practitioners treat injured federal workers under workers' comp",
-     "official": "A bill to amend chapter 81 of title 5, United States Code, to cover, for purposes of workers' compensation under that chapter, services by physician assistants and nurse practitioners provided to injured Federal workers, and for other purposes.",
-     "officialNote": "Paraphrased from the official title in the GovInfo record; exact wording not confirmed.",
-     "sp": [
-      "Susan Collins",
-      "R",
-      "ME"
-     ],
-     "co": {
-      "D": 5,
-      "R": 1,
-      "I": 0
-     },
-     "cbo": [
-      {
-       "t": "CBO cost estimate, S. 3296",
-       "d": "2026-08-25",
-       "u": "https://www.cbo.gov/publication/62726"
-      }
-     ],
-     "what": [
-      "Federal workers hurt on the job can get workers' compensation for medical care.",
-      "This bill would let that coverage include care from physician assistants and nurse practitioners.",
-      "No CRS summary was available. This text comes from the official title only."
-     ],
-     "steps": {
-      "Introduced": "2025-12-02",
-      "Committee": "2025-12-02",
-      "Reported": "2026-08-06",
-      "Floor vote (first chamber)": "2026-11-16",
-      "Second chamber": "2026-11-30"
-     },
-     "warn": "The GovInfo record does not show Senate passage. The House schedule lists this Senate bill. Senate action is not verified.",
-     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3296.xml",
-     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/3296/text"
-    },
-    {
-     "id": "hr4624",
-     "ch": "House",
-     "num": "H.R. 4624 (Senate amendment)",
-     "day": "Mon",
-     "proc": "Suspension",
-     "motion": "Motion to concur in the Senate amendment",
-     "title": "Muhammad Ali American Boxing Revival Act of 2026",
-     "plain": "New private boxing leagues, with health and safety rules for boxers",
-     "official": "Muhammad Ali American Boxing Revival Act of 2026",
-     "sp": [
-      "Brian Jack",
-      "R",
-      "GA-3"
-     ],
-     "co": {
-      "D": 8,
-      "R": 5,
-      "I": 0
-     },
-     "cbo": [
-      {
-       "t": "CBO cost estimate, H.R. 4624 (as reported by House committee, not the Senate version)",
-       "d": "2026-03-19",
-       "u": "https://www.cbo.gov/publication/62239"
-      }
-     ],
-     "what": [
-      "Private Unified Boxing Organizations (UBOs) could set up matches with boxers they sign. State boxing commissions still oversee matches.",
-      "A UBO must run drug testing before matches, give extra physical exams to boxers age 40 and older, and have at least two ambulances at each match.",
-      "A UBO must let its boxers use its training and rehabilitation facilities.",
-      "All professional boxers get wider required health insurance and a minimum pay level.",
-      "State commissions must set drug-testing steps for title matches and random tests at other matches."
-     ],
-     "steps": {
-      "Introduced": "2025-07-23",
-      "Committee": "2025-07-23",
-      "Reported": "2026-02-25",
-      "Floor vote (first chamber)": "2026-03-24",
-      "Second chamber": "2026-11-19",
-      "Conference / ping-pong": "2026-11-30",
-      "Enrolled": "2026-12-03",
-      "President": "2026-12-03"
-     },
-     "note": "House passed by voice vote (2026-03-24). Senate passed with an amendment by unanimous consent (2026-11-19). The House now votes on the Senate changes.",
-     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4624.xml",
-     "text": "https://www.congress.gov/bill/119th-congress/house-bill/4624/text"
-    },
-    {
-     "id": "s921",
-     "ch": "House",
-     "num": "S. 921",
-     "day": "Mon",
-     "proc": "Suspension",
-     "title": "Tyler's Law, as amended",
-     "plain": "Federal guidance on fentanyl testing in emergency rooms",
-     "official": "Tyler's Law",
-     "sp": [
-      "Jim Banks",
-      "R",
-      "IN"
-     ],
-     "co": {
-      "D": 7,
-      "R": 6,
-      "I": 0
-     },
-     "cbo": [
-      {
-       "t": "CBO cost estimate, S. 921 (as passed by the Senate)",
-       "d": "2026-04-08",
-       "u": "https://www.cbo.gov/publication/62303"
-      }
-     ],
-     "what": [
-      "The Department of Health and Human Services (HHS) must issue guidance.",
-      "The guidance covers whether hospital emergency rooms should test overdose patients for fentanyl as a routine step.",
-      "No CRS summary was available. This text comes from the official title only."
-     ],
-     "steps": {
-      "Introduced": "2025-03-10",
-      "Committee": "2025-03-10",
-      "Reported": "2026-01-28",
-      "Floor vote (first chamber)": "2026-03-23",
-      "Second chamber": "2026-11-30"
-     },
-     "note": "Senate passed with an amendment by unanimous consent (2026-03-23).",
-     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s921.xml",
-     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/921/text"
-    },
-    {
-     "id": "s1157",
-     "ch": "House",
-     "num": "S. 1157",
-     "day": "Mon",
-     "proc": "Suspension",
-     "title": "Women and Lung Cancer Research and Preventive Services Act of 2025",
-     "plain": "Federal review of lung cancer research and screening for women",
-     "official": "Women and Lung Cancer Research and Preventive Services Act of 2025",
-     "sp": [
-      "Tina Smith",
-      "D",
-      "MN"
-     ],
-     "co": {
-      "D": 5,
-      "R": 2,
-      "I": 0
-     },
-     "cbo": [],
-     "what": [
-      "HHS must lead a review across federal agencies of lung cancer research, prevention, diagnosis, and treatment.",
-      "The review focuses on women and some other groups, such as people age 50 to 80 with a smoking history.",
-      "It must find gaps in research and check current screening methods, including the need for more public awareness.",
-      "HHS must report its findings, its changes, and its recommendations to Congress."
-     ],
-     "steps": {
-      "Introduced": "2025-03-26",
-      "Committee": "2025-03-26",
-      "Reported": "2026-01-28",
-      "Floor vote (first chamber)": "2026-06-08",
-      "Second chamber": "2026-11-30"
-     },
-     "note": "Senate passed with an amendment by unanimous consent (2026-06-08).",
-     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1157.xml",
-     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/1157/text"
-    },
-    {
-     "id": "s494",
-     "ch": "House",
-     "num": "S. 494",
-     "day": "Mon",
-     "proc": "Suspension",
-     "title": "National Plan for Epilepsy Act",
-     "plain": "Federal review and update of epilepsy programs",
-     "official": "National Plan for Epilepsy Act",
-     "sp": [
-      "Eric Schmitt",
-      "R",
-      "MO"
-     ],
-     "co": {
-      "D": 19,
-      "R": 8,
-      "I": 0
-     },
-     "cbo": [],
-     "what": [
-      "HHS must review and update federal work on epilepsy research, prevention, diagnosis, and treatment.",
-      "HHS must meet regularly with other agencies and outside groups to get input.",
-      "HHS must report its findings, including recommended changes to current programs.",
-      "The Senate-passed version has no end date. The first version had a December 31, 2035 end date."
-     ],
-     "steps": {
-      "Introduced": "2025-02-10",
-      "Committee": "2025-02-10",
-      "Reported": "2026-07-28",
-      "Floor vote (first chamber)": "2026-08-04",
-      "Second chamber": "2026-11-30"
-     },
-     "note": "Senate passed with an amendment by unanimous consent (2026-08-04).",
-     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s494.xml",
-     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/494/text"
-    },
-    {
-     "id": "hr1669",
-     "ch": "House",
-     "num": "H.R. 1669",
-     "day": "Mon",
-     "proc": "Suspension",
-     "title": "To amend the Public Health Service Act to reauthorize the Stop, Observe, Ask, and Respond to Health and Wellness Training Program, as amended",
-     "plain": "Extend a program that trains health workers to spot human trafficking",
-     "official": "To amend the Public Health Service Act to reauthorize the Stop, Observe, Ask, and Respond to Health and Wellness Training Program",
-     "sp": [
-      "Steve Cohen",
-      "D",
-      "TN-9"
-     ],
-     "co": {
-      "D": 0,
-      "R": 1,
-      "I": 0
-     },
-     "cbo": [
-      {
-       "t": "CBO cost estimate, H.R. 1669 (as ordered reported 2025-04-29)",
-       "d": "2025-07-29",
-       "u": "https://www.cbo.gov/publication/61602"
-      }
-     ],
-     "what": [
-      "The SOAR program trains health care and social service workers.",
-      "It teaches them to recognize and help people who are, or may become, victims of human trafficking.",
-      "This bill extends the program through fiscal year 2028.",
-      "CRS notes that its summary used draft text. The reported bill may differ."
-     ],
-     "steps": {
-      "Introduced": "2025-02-27",
-      "Committee": "2025-02-27",
-      "Reported": "2025-11-18",
-      "Floor vote (first chamber)": "2026-11-30"
-     },
-     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1669.xml",
-     "text": "https://www.congress.gov/bill/119th-congress/house-bill/1669/text"
-    },
-    {
-     "id": "hr1520",
-     "ch": "House",
-     "num": "H.R. 1520 (Senate amendment)",
-     "day": "Mon",
-     "proc": "Suspension",
-     "motion": "Motion to concur in the Senate amendment",
-     "title": "Charlotte Woodward Organ Transplant Discrimination Prevention Act",
-     "plain": "No denial of organ transplants only because of a disability",
-     "official": "Charlotte Woodward Organ Transplant Discrimination Prevention Act",
-     "sp": [
-      "Kat Cammack",
-      "R",
-      "FL-3"
-     ],
-     "co": {
-      "D": 13,
-      "R": 15,
-      "I": 0
-     },
-     "cbo": [],
-     "what": [
-      "Health providers and organ-matching groups may not deny or limit a transplant only because a person has a disability.",
-      "A disability may count only if a doctor finds, after an individual exam, that it is medically significant to the transplant.",
-      "A disability is not medically significant if the person has enough support to meet the transplant's care needs.",
-      "Complaints go to the HHS Office for Civil Rights for fast review."
-     ],
-     "steps": {
-      "Introduced": "2025-02-24",
-      "Committee": "2025-02-24",
-      "Reported": "2025-06-12",
-      "Floor vote (first chamber)": "2025-06-23",
-      "Second chamber": "2026-11-19"
-     },
-     "warn": "The House schedule lists a Senate amendment. The GovInfo record shows no Senate passage. Senate action is not verified. The summary describes the House-passed version.",
-     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1520.xml",
-     "text": "https://www.congress.gov/bill/119th-congress/house-bill/1520/text"
-    },
-    {
-     "id": "s4394",
-     "ch": "House",
-     "num": "S. 4394",
-     "day": "Mon",
-     "proc": "Suspension",
-     "title": "Promoting Police Leadership Act",
-     "plain": "Police leadership (details not available)",
-     "official": "Promoting Police Leadership Act",
-     "sp": [
-      "John Cornyn",
-      "R",
-      "TX"
-     ],
-     "co": {
-      "D": 9,
-      "R": 5,
-      "I": 0
-     },
-     "cbo": [],
-     "what": [
-      "No CRS summary or bill text was available at the data time.",
-      "The full text link below gives the exact contents."
-     ],
-     "steps": {
-      "Introduced": "2026-04-27",
-      "Committee": "2026-04-27",
-      "Reported": "2026-05-19",
-      "Floor vote (first chamber)": "2026-06-10",
-      "Second chamber": "2026-11-30"
-     },
-     "note": "Senate passed with an amendment by voice vote (2026-06-10).",
-     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4394.xml",
-     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/4394/text",
-     "votes": [
-      "h2026-328"
-     ],
-     "result": "Passed",
-     "tally": "352-44, House Roll Call 328"
-    },
-    {
-     "id": "hr3100",
-     "ch": "House",
-     "num": "H.R. 3100",
-     "day": "Mon",
-     "proc": "Suspension",
-     "title": "CHILD Act of 2026, as amended",
-     "plain": "Background checks on contractors and licensed caregivers who serve vulnerable people",
-     "official": "To amend the National Child Protection Act of 1993 (official title begins with these words)",
-     "sp": [
-      "Russell Fry",
-      "R",
-      "SC-7"
-     ],
-     "co": {
-      "D": 1,
-      "R": 3,
-      "I": 0
-     },
-     "cbo": [],
-     "what": [
-      "Some groups serve children, older adults, or people with disabilities.",
-      "This bill lets those groups ask for background checks on their contractors.",
-      "It also covers people the groups license or certify to give care.",
-      "No CRS summary was available. This text comes from the official title only."
-     ],
-     "steps": {
-      "Introduced": "2025-04-30",
-      "Committee": "2025-04-30",
-      "Reported": "2026-11-05",
-      "Floor vote (first chamber)": "2026-11-30"
-     },
-     "note": "Judiciary Committee ordered reported, 23-0 (2026-07-15). Formal report filing not shown.",
-     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3100.xml",
-     "text": "https://www.congress.gov/bill/119th-congress/house-bill/3100/text",
-     "votes": [
-      "h2026-329"
-     ],
-     "result": "Passed",
-     "tally": "390-1, House Roll Call 329"
-    },
-    {
-     "id": "s4850",
-     "ch": "House",
-     "num": "S. 4850",
-     "day": "Mon",
-     "proc": "Suspension",
-     "title": "Diversity Jurisdiction Inflation Adjustment Act",
-     "plain": "Adjust a federal court dollar limit for inflation",
-     "official": "A bill to amend title 28, United States Code, to adjust jurisdictional thresholds for inflation (paraphrase of official title)",
-     "sp": [
-      "John Kennedy",
-      "R",
-      "LA"
-     ],
-     "co": {
-      "D": 3,
-      "R": 1,
-      "I": 0
-     },
-     "cbo": [],
-     "what": [
-      "Federal courts can hear some lawsuits between people from different states. This is called diversity jurisdiction.",
-      "The amount in dispute must be more than a set dollar amount. Current law sets it above $75,000.",
-      "This bill would adjust jurisdictional dollar thresholds for inflation.",
-      "No CRS summary was available. The method and timing of the adjustment were not verified."
-     ],
-     "lawSrc": "https://www.law.cornell.edu/uscode/text/28/1332",
-     "steps": {
-      "Introduced": "2026-06-22",
-      "Committee": "2026-06-22",
-      "Floor vote (first chamber)": "2026-08-07",
-      "Second chamber": "2026-12-02"
-     },
-     "note": "Committee discharged; Senate passed without amendment by unanimous consent (2026-08-07).",
-     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4850.xml",
-     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/4850/text"
-    },
-    {
-     "id": "s4631",
-     "ch": "House",
-     "num": "S. 4631",
-     "day": "Mon",
-     "proc": "Suspension",
-     "title": "Expanding Whistleblower Protections for Contractors Act of 2026, as amended",
-     "plain": "More protection for contractor workers who refuse to break the law",
-     "official": "Expanding Whistleblower Protections for Contractors Act of 2026",
-     "sp": [
-      "Gary Peters",
-      "D",
-      "MI"
-     ],
-     "co": {
-      "D": 0,
-      "R": 1,
-      "I": 0
-     },
-     "cbo": [],
-     "what": [
-      "Workers for federal contractors and grant holders have whistleblower protection.",
-      "This bill adds protection when a worker refuses an order that would break a law, rule, or regulation tied to the contract or grant.",
-      "It covers state, local, and tribal workers at those contractors, and bans waiving these rights in arbitration agreements signed before a dispute.",
-      "Federal officials may not ask a contractor to punish a protected worker. Agencies may propose discipline for officials who do."
-     ],
-     "steps": {
-      "Introduced": "2026-05-21",
-      "Floor vote (first chamber)": "2026-05-21",
-      "Second chamber": "2026-12-02"
-     },
-     "note": "Senate passed without amendment by unanimous consent the day it was introduced (2026-05-21). CRS notes its summary used House draft text.",
-     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4631.xml",
-     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/4631/text"
-    },
-    {
-     "id": "hr9503",
-     "ch": "House",
-     "num": "H.R. 9503",
-     "day": "Tue-Thu",
-     "proc": "Suspension",
-     "title": "Officer Leslie Coffelt U.S. Secret Service Police Act of 2026, as amended",
-     "plain": "Secret Service police (details not available)",
-     "official": "Officer Leslie Coffelt U.S. Secret Service Police Act of 2026",
-     "sp": [
-      "John Rutherford",
-      "R",
-      "FL-5"
-     ],
-     "co": {
-      "D": 2,
-      "R": 1,
-      "I": 0
-     },
-     "cbo": [],
-     "what": [
-      "No CRS summary or bill text was available at the data time.",
-      "The full text link below gives the exact contents."
-     ],
-     "steps": {
-      "Introduced": "2026-06-29",
-      "Committee": "2026-06-29",
-      "Floor vote (first chamber)": "2026-12-01"
-     },
-     "note": "Judiciary Committee ordered reported by voice vote (2026-09-16).",
-     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9503.xml",
-     "text": "https://www.congress.gov/bill/119th-congress/house-bill/9503/text"
-    },
-    {
-     "id": "s162",
-     "ch": "House",
-     "num": "S. 162",
-     "day": "Wed",
-     "proc": "Suspension",
-     "title": "Recruiting Families Using Data Act of 2025",
-     "plain": "Better planning to find and keep foster and adoptive families",
-     "official": "Recruiting Families Using Data Act of 2025",
-     "sp": [
-      "Chuck Grassley",
-      "R",
-      "IA"
-     ],
-     "co": {
-      "D": 3,
-      "R": 1,
-      "I": 0
-     },
-     "cbo": [],
-     "what": [
-      "Each state child welfare plan must include a family partnership plan.",
-      "The plan must aim for more stable foster placements, more placements with relatives, and better matches between families and children's needs.",
-      "The federal Children's Bureau must add state data on foster and adoptive families to its yearly report, plus a summary of recruiting and parenting challenges.",
-      "The Senate changed the effective dates. The new dates were not verified."
-     ],
-     "steps": {
-      "Introduced": "2025-01-21",
-      "Committee": "2025-01-21",
-      "Floor vote (first chamber)": "2026-06-11",
-      "Second chamber": "2026-12-02"
-     },
-     "note": "Committee discharged; Senate passed with an amendment by unanimous consent (2026-06-11).",
-     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s162.xml",
-     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/162/text",
-     "votes": [
-      "h2026-334"
-     ],
-     "result": "Passed",
-     "tally": "382-42, House Roll Call 334"
-    },
-    {
-     "id": "hr3514",
-     "ch": "House",
-     "num": "H.R. 3514",
-     "day": "Tue-Thu",
-     "proc": "Suspension",
-     "title": "Improving Seniors' Timely Access to Care Act of 2025, as amended",
-     "plain": "Rules for prior approval in Medicare Advantage plans",
-     "official": "To amend title XVIII of the Social Security Act to establish requirements with respect to the use of prior authorization under Medicare Advantage plans (paraphrase of official purpose)",
-     "sp": [
-      "Mike Kelly",
-      "R",
-      "PA-16"
-     ],
-     "co": {
-      "D": 173,
-      "R": 139,
-      "I": 0
-     },
-     "cbo": [],
-     "what": [
-      "Medicare Advantage plans often require prior authorization. That means the plan must approve some care before it pays.",
-      "This bill sets requirements for how these plans use prior authorization.",
-      "The CRS summary was not retrieved. Details are not verified."
-     ],
-     "steps": {
-      "Introduced": "2025-05-20",
-      "Committee": "2025-05-20",
-      "Floor vote (first chamber)": "2026-12-02"
-     },
-     "note": "Ways and Means ordered reported, 42-0 (2026-07-15). Formal report filing not shown.",
-     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3514.xml",
-     "text": "https://www.congress.gov/bill/119th-congress/house-bill/3514/text"
-    },
-    {
-     "id": "s645",
-     "ch": "House",
-     "num": "S. 645",
-     "day": "Tue-Thu",
-     "proc": "Suspension",
-     "title": "North Platte Canteen Congressional Gold Medal Act",
-     "plain": "Gold medal for the WWII North Platte Canteen volunteers",
-     "official": "North Platte Canteen Congressional Gold Medal Act",
-     "sp": [
-      "Deb Fischer",
-      "R",
-      "NE"
-     ],
-     "co": {
-      "D": 27,
-      "R": 48,
-      "I": 1
-     },
-     "cbo": [],
-     "what": [
-      "Congress would award a Congressional Gold Medal.",
-      "The medal honors the people and towns that gave money and help to the North Platte Canteen in Nebraska in World War II.",
-      "The honored period runs from December 25, 1941, to April 1, 1946."
-     ],
-     "steps": {
-      "Introduced": "2025-02-20",
-      "Committee": "2025-02-20",
-      "Floor vote (first chamber)": "2026-06-08",
-      "Second chamber": "2026-12-02"
-     },
-     "note": "Committee discharged; Senate passed without amendment by unanimous consent (2026-06-08).",
-     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s645.xml",
-     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/645/text"
-    },
-    {
-     "id": "hr4382",
-     "ch": "House",
-     "num": "H.R. 4382",
-     "day": "Wed",
-     "proc": "Suspension",
-     "title": "America's Olympic and Paralympic Games Commemorative Coins Act",
-     "plain": "Special coins for the Olympic and Paralympic Games",
-     "official": "America's Olympic and Paralympic Games Commemorative Coins Act",
-     "sp": [
-      "Brad Sherman",
-      "D",
-      "CA-32"
-     ],
-     "co": {
-      "D": 152,
-      "R": 161,
-      "I": 0
-     },
-     "cbo": [],
-     "what": [
-      "The U.S. Mint would make special commemorative coins for the Olympic and Paralympic Games.",
-      "Coin types, amounts, dates, and surcharges were not verified. Use the full text link."
-     ],
-     "steps": {
-      "Introduced": "2025-07-14",
-      "Committee": "2025-07-14",
-      "Floor vote (first chamber)": "2026-12-02"
-     },
-     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4382.xml",
-     "text": "https://www.congress.gov/bill/119th-congress/house-bill/4382/text",
-     "votes": [
-      "h2026-338"
-     ],
-     "result": "Passed",
-     "tally": "410-0, House Roll Call 338"
-    },
-    {
-     "id": "hr1628",
-     "ch": "House",
-     "num": "H.R. 1628",
-     "day": "Tue-Thu",
-     "proc": "Suspension",
-     "title": "761st Tank Battalion Congressional Gold Medal Act, as amended",
-     "plain": "Gold medal for the WWII 761st Tank Battalion",
-     "official": "761st Tank Battalion Congressional Gold Medal Act",
-     "sp": [
-      "Gary Palmer",
-      "R",
-      "AL-6"
-     ],
-     "co": {
-      "D": 98,
-      "R": 191,
-      "I": 1
-     },
-     "cbo": [],
-     "what": [
-      "Congress would award a Congressional Gold Medal to the 761st Tank Battalion.",
-      "Details of the amended bill were not verified. Use the full text link."
-     ],
-     "steps": {
-      "Introduced": "2025-02-26",
-      "Committee": "2025-02-26",
-      "Floor vote (first chamber)": "2026-12-02"
-     },
-     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1628.xml",
-     "text": "https://www.congress.gov/bill/119th-congress/house-bill/1628/text"
-    },
-    {
-     "id": "hr4449",
-     "ch": "House",
-     "num": "H.R. 4449",
-     "day": "Tue-Thu",
-     "proc": "Suspension",
-     "title": "Advocating for Small Business Act, as amended",
-     "plain": "Small-business offices inside the SEC",
-     "official": "Advocating for Small Business Act",
-     "sp": [
-      "Vicente Gonzalez",
-      "D",
-      "TX-34"
-     ],
-     "co": {
-      "D": 0,
-      "R": 2,
-      "I": 0
-     },
-     "cbo": [],
-     "what": [
-      "The Securities and Exchange Commission (SEC) must create an Office of Small Business in three of its divisions.",
-      "The divisions are Corporation Finance, Investment Management, and Trading and Markets.",
-      "The offices must work with the SEC's existing small-business advocate on rules about raising capital.",
-      "CRS notes its summary used draft text."
-     ],
-     "steps": {
-      "Introduced": "2025-07-16",
-      "Committee": "2025-07-16",
-      "Reported": "2025-09-08",
-      "Floor vote (first chamber)": "2026-12-02"
-     },
-     "note": "Financial Services Committee vote: 50-4 (2025-07-22).",
-     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4449.xml",
-     "text": "https://www.congress.gov/bill/119th-congress/house-bill/4449/text"
-    },
-    {
-     "id": "hr2347",
-     "ch": "House",
-     "num": "H.R. 2347 (Senate amendment)",
-     "day": "Tue",
-     "proc": "Rule",
-     "motion": "Consideration of the Senate amendment",
-     "rule": "Rule not yet published at the data time.",
-     "title": "Bipartisan American Affordability and Jobs Act of 2026",
-     "plain": "Faster federal permits for energy and other projects, plus a tax change",
-     "official": "Bipartisan American Affordability and Jobs Act of 2026 (first introduced as the Survivor Justice Tax Prevention Act)",
-     "sp": [
-      "Lloyd Smucker",
-      "R",
-      "PA-11"
-     ],
-     "co": {
-      "D": 2,
-      "R": 1,
-      "I": 0
-     },
-     "coNote": "Cosponsors of the original House bill. The Senate text came from S. 5653.",
-     "cbo": [
-      {
-       "t": "CBO cost estimate, H.R. 2347 as reported (original tax bill)",
-       "d": "2026-04-24",
-       "u": "https://www.cbo.gov/publication/62383"
-      },
-      {
-       "t": "CBO preliminary estimate, Senate substitute (BAAJA)",
-       "d": "2026-11-13",
-       "u": "https://www.cbo.gov/publication/62908"
-      }
-     ],
-     "what": [
-      "The Senate replaced this House tax bill with a large permitting bill. Permitting is how agencies approve projects.",
-      "It narrows reviews under the National Environmental Policy Act and the Clean Water Act, and shortens endangered-species timelines.",
-      "It gives FERC more power over some interstate power-line permits and tells FERC to protect ratepayers from large users such as data centers.",
-      "It removes federal permits for onshore oil and gas drilling on nonfederal land.",
-      "It keeps the original tax change: damages from lawsuits about sexual acts or contact are not taxed as income."
-     ],
-     "steps": {
-      "Introduced": "2025-03-25",
-      "Committee": "2025-03-25",
-      "Reported": "2026-04-09",
-      "Floor vote (first chamber)": "2026-04-27",
-      "Second chamber": "2026-11-19",
-      "Conference / ping-pong": "2026-12-01",
-      "Public law": "2026-12-03",
-      "President": "2026-12-03",
-      "Enrolled": "2026-12-03"
-     },
-     "note": "House passed the original bill by voice vote (2026-04-27). Senate passed its version 62-33 (2026-11-19, Roll Call 270).",
-     "prior": [
-      "s1192-270"
-     ],
-     "sides": {
-      "for": {
-       "who": "Sen. Brian Schatz (D-HI), voted Yea",
-       "text": "Said permitting delays raise the cost of electricity, housing, and public transit, and said he would vote to pass it.",
-       "q": "drive up costs and stall projects",
-       "src": "https://mauinow.com/?p=542847",
-       "srcLabel": "Statement as reported by Maui Now, 2026-11-10 (secondary)"
-      },
-      "against": {
-       "who": "Sen. Mazie Hirono (D-HI), voted Nay",
-       "text": "Said permitting reform can bring cleaner, cheaper energy, but must not weaken protections or ties with Indigenous communities.",
-       "q": "without weakening environmental protections",
-       "src": "https://mauinow.com/?p=542847",
-       "srcLabel": "Statement as reported by Maui Now, 2026-11-10 (secondary)"
-      }
-     },
-     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2347.xml",
-     "text": "https://www.congress.gov/bill/119th-congress/house-bill/2347/text",
-     "votes": [
-      "h2026-332"
-     ],
-     "result": "Passed",
-     "tally": "249-176, House Roll Call 332"
-    },
-    {
-     "id": "hr11142",
-     "ch": "House",
-     "num": "H.R. 11142",
-     "day": "Tue-Thu",
-     "proc": "Rule",
-     "rule": "Rule not yet published at the data time.",
-     "title": "Stop Insider Trading Act",
-     "plain": "Ban on stock buying by Members of Congress and their families",
-     "official": "Stop Insider Trading Act",
-     "sp": [
-      "Bryan Steil",
-      "R",
-      "WI-1"
-     ],
-     "co": {
-      "D": 0,
-      "R": 0,
-      "I": 0
-     },
-     "cbo": [],
-     "what": [
-      "Members of Congress, their spouses, and their dependent children may not buy covered stocks. Widely held funds and some trusts are exempt.",
-      "Before a sale, they must file a notice 7 to 14 days ahead with the House Clerk or Senate Secretary. The notice is posted online.",
-      "The penalty is the greater of $2,000 or 10% of the trade value, plus any net gain in a set period. Stock bought in violation must be sold.",
-      "The penalty may not be paid with campaign money or official office funds."
-     ],
-     "steps": {
-      "Introduced": "2026-11-24",
-      "Committee": "2026-11-24",
-      "Rule (House)": "2026-12-01"
-     },
-     "note": "Introduced 2026-11-24 and referred to House Administration. No committee report is shown.",
-     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11142.xml",
-     "text": "https://www.congress.gov/bill/119th-congress/house-bill/11142/text"
-    },
-    {
-     "id": "hr3495",
-     "ch": "House",
-     "num": "H.R. 3495",
-     "day": "Thu",
-     "proc": "Rule",
-     "rule": "H. Res. 1665 (reported 2026-11-17): closed rule; 1 hour of debate; one motion to recommit. No amendments allowed.",
-     "title": "Direct Seller and Real Estate Agent Harmonization Act",
-     "plain": "Treat real estate agents and direct sellers as non-employees under federal wage law",
-     "official": "Direct Seller and Real Estate Agent Harmonization Act",
-     "sp": [
-      "Kevin Kiley",
-      "R",
-      "CA-3"
-     ],
-     "spNote": "Party shown as R in this record. Another GovInfo record (H.R. 1628) lists Rep. Kiley as I. Not resolved.",
-     "co": {
-      "D": 11,
-      "R": 20,
-      "I": 0
-     },
-     "cbo": [
-      {
-       "t": "CBO cost estimate, H.R. 3495",
-       "d": "2026-02-03",
-       "u": "https://www.cbo.gov/publication/62060"
-      }
-     ],
-     "what": [
-      "The Fair Labor Standards Act sets minimum wage and overtime rules for employees.",
-      "This bill removes real estate agents and direct sellers of consumer products from the Act's definition of employee.",
-      "Workers who stay employees still get at least the federal minimum wage and, in general, overtime after 40 hours a week."
-     ],
-     "steps": {
-      "Introduced": "2025-05-19",
-      "Committee": "2025-05-19",
-      "Reported": "2026-02-11",
-      "Rule (House)": "2026-11-17",
-      "Floor vote (first chamber)": "2026-12-03"
-     },
-     "note": "Education and Workforce Committee vote: 19-16 (2025-09-17). Supplemental report H. Rept. 119-494, Part II (2026-09-08).",
-     "sides": null,
-     "sidesNote": "Committee vote was close (19-16). Documented supporter and opponent statements were not collected for this edition. H. Rept. 119-494 is the committee report.",
-     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3495.xml",
-     "text": "https://www.congress.gov/bill/119th-congress/house-bill/3495/text",
-     "votes": [
-      "h2026-339"
-     ],
-     "result": "Passed",
-     "tally": "237-180, House Roll Call 339"
-    },
-    {
-     "id": "hr5267",
-     "ch": "House",
-     "num": "H.R. 5267",
-     "day": "Wed",
-     "proc": "Rule",
-     "rule": "H. Res. 1665 (reported 2026-11-17): closed rule; 1 hour of debate; one motion to recommit. No amendments allowed.",
-     "title": "American Franchise Act",
-     "plain": "Limit when a franchise company counts as a joint employer of franchise workers",
-     "official": "To preserve the franchise business model.",
-     "sp": [
-      "Kevin Hern",
-      "R",
-      "OK-1"
-     ],
-     "co": {
-      "D": 17,
-      "R": 141,
-      "I": 0
-     },
-     "coNote": "Counts include 2 Delegates (R).",
-     "cbo": [
-      {
-       "t": "CBO cost estimate, H.R. 5267",
-       "d": "2026-10-07",
-       "u": "https://www.cbo.gov/publication/62842"
-      }
-     ],
-     "what": [
-      "A franchisor (for example, a restaurant brand) licenses its business model to local owners called franchisees.",
-      "Under this bill, the franchisor is a joint employer of the franchisee's workers only if it regularly uses direct and immediate control over their pay or conditions, such as hiring or firing.",
-      "This applies under the National Labor Relations Act and the Fair Labor Standards Act.",
-      "Setting a franchisee's business hours does not alone show that control."
-     ],
-     "steps": {
-      "Introduced": "2025-09-10",
-      "Committee": "2025-09-10",
-      "Reported": "2026-09-08",
-      "Rule (House)": "2026-11-17",
-      "Floor vote (first chamber)": "2026-12-02"
-     },
-     "note": "Education and Workforce Committee vote: 18-15 (2026-07-21).",
-     "sides": null,
-     "sidesNote": "Committee vote was close (18-15). Documented supporter and opponent statements were not collected for this edition. H. Rept. 119-802 is the committee report.",
-     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5267.xml",
-     "text": "https://www.congress.gov/bill/119th-congress/house-bill/5267/text",
-     "votes": [
-      "h2026-337"
-     ],
-     "result": "Passed",
-     "tally": "231-187, House Roll Call 337"
-    },
-    {
-     "id": "pn1272-13",
-     "ch": "Senate",
-     "num": "PN1272-13",
-     "nom": true,
-     "day": "Mon",
-     "time": "about 5:30 p.m.",
-     "proc": "Nomination",
-     "motion": "Confirmation",
-     "title": "Kyle Frederick Reardon, to be U.S. District Judge, District of Alaska",
-     "plain": "Vote to confirm a federal trial judge for Alaska",
-     "what": [
-      "The President nominates federal judges. The Senate must confirm them.",
-      "The Senate already voted to end debate (cloture), 55-31, on 2026-11-20.",
-      "The confirmation vote needs a simple majority of senators voting."
-     ],
-     "steps": {
-      "Cloture": "2026-11-20"
-     },
-     "tally": "59-36, Senate Roll Call 280",
-     "prior": [
-      "s1192-275"
-     ],
-     "src": "https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm",
-     "votes": [
-      "s1192-280"
-     ],
-     "result": "Confirmed"
-    },
-    {
-     "id": "pn1272-3",
-     "ch": "Senate",
-     "num": "PN1272-3",
-     "nom": true,
-     "day": "Tue",
-     "proc": "Nomination",
-     "motion": "Confirmation",
-     "title": "Daniel Lewis Ballou, to be U.S. District Judge, Eastern District of Kentucky",
-     "plain": "Vote to confirm a federal trial judge for eastern Kentucky",
-     "what": [
-      "The Senate voted to end debate (cloture), 48-36, on 2026-11-20 (Roll Call 276).",
-      "A confirmation vote is next. The time was not set at the data time."
-     ],
-     "steps": {
-      "Cloture": "2026-11-20"
-     },
-     "tally": "53-46, Senate Roll Call 281",
-     "src": "https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm",
-     "votes": [
-      "s1192-281"
-     ],
-     "result": "Confirmed"
-    },
-    {
-     "id": "pn1272-7",
-     "ch": "Senate",
-     "num": "PN1272-7",
-     "nom": true,
-     "day": "Tue",
-     "proc": "Nomination",
-     "motion": "Confirmation",
-     "title": "Robert E. Long, Jr., to be U.S. District Judge, Middle District of Florida",
-     "plain": "Vote to confirm a federal trial judge for central Florida",
-     "what": [
-      "The Senate voted to end debate (cloture), 47-35, on 2026-11-20 (Roll Call 277).",
-      "A confirmation vote is next. The time was not set at the data time."
-     ],
-     "steps": {
-      "Cloture": "2026-11-20"
-     },
-     "tally": "52-46, Senate Roll Call 282",
-     "src": "https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm",
-     "votes": [
-      "s1192-282"
-     ],
-     "result": "Confirmed"
-    },
-    {
-     "id": "pn1272-8",
-     "ch": "Senate",
-     "num": "PN1272-8",
-     "nom": true,
-     "day": "Wed",
-     "proc": "Nomination",
-     "motion": "Confirmation",
-     "title": "Peter M. Mansfield, to be U.S. District Judge, Eastern District of Louisiana",
-     "plain": "Vote to confirm a federal trial judge for eastern Louisiana",
-     "what": [
-      "The Senate voted to end debate (cloture), 48-31, on 2026-11-20 (Roll Call 278).",
-      "A confirmation vote is next. The time was not set at the data time."
-     ],
-     "steps": {
-      "Cloture": "2026-11-20"
-     },
-     "tally": "56-43, Senate Roll Call 283",
-     "src": "https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm",
-     "votes": [
-      "s1192-283"
-     ],
-     "result": "Confirmed"
-    },
-    {
-     "id": "pn1272-10",
-     "ch": "Senate",
-     "num": "PN1272-10",
-     "nom": true,
-     "day": "Wed",
-     "proc": "Nomination",
-     "motion": "Confirmation",
-     "title": "Jesus A. Osete, to be U.S. District Judge, Western District of Missouri",
-     "plain": "Vote to confirm a federal trial judge for western Missouri",
-     "what": [
-      "The Senate voted to end debate (cloture), 45-33, on 2026-11-20 (Roll Call 279).",
-      "A confirmation vote is next. The time was not set at the data time."
-     ],
-     "steps": {
-      "Cloture": "2026-11-20"
-     },
-     "tally": "52-45, Senate Roll Call 284",
-     "src": "https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm",
-     "votes": [
-      "s1192-284"
-     ],
-     "result": "Confirmed"
-    },
-    {
-     "id": "hr185",
-     "ch": "House",
-     "num": "H.R. 185",
-     "day": "Tue",
-     "proc": "Suspension",
-     "title": "Epstein Files Transparency Act II, as amended",
-     "plain": "Epstein Files Transparency Act II, as amended",
-     "draft": true,
-     "congress": 119,
-     "what": [
-      "Responsible Legislating Act This bill establishes or modifies various federal programs and requirements, including those related to retirement accounts, penalties for certain sex offenses, foreign investment and ownership, and appropriations.",
-      "The bill makes changes to retirement account contributions and distributions, including increasing the maximum amount that may be contributed to a Roth Individual Retirement Account (IRA) to include certain contributions to a Savings Incentive Match Plan for Employees (SIMPLE IRA) or Simplified Employee Pension (SEP) plan, subject to limitations.",
-      "The bill establishes an enhanced penalty—an additional prison term of up to five years—for certain interstate human trafficking offenses or coercion of sexual activity that occurs in a school zone or related area.",
-      "The Department of Commerce must report on efforts to increase foreign direct investment in semiconductor-related manufacturing and production.",
-      "The Federal Maritime Commission must evaluate the effect of foreign ownership of marine terminals at the 15 largest U.S. container ports on U.S. economic security."
-     ],
-     "steps": {
-      "Introduced": "2025-01-03",
-      "Committee": "2025-01-03",
-      "Floor vote (first chamber)": "2026-12-01",
-      "Second chamber": "2026-12-02"
-     },
-     "cbo": [],
-     "text": "https://www.congress.gov/bill/119th-congress/house-bill/185/text",
-     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr185.xml",
-     "sp": [
-      "James McGovern",
-      "D",
-      "MA-2"
-     ],
-     "co": {
-      "D": 0,
-      "R": 0,
-      "I": 0
-     },
-     "official": "Responsible Legislating Act",
-     "whatFromCRS": true,
-     "votes": [
-      "h2026-333"
-     ],
-     "result": "Passed",
-     "tally": "419-4, House Roll Call 333"
-    },
-    {
-     "id": "hres1678-sa",
-     "ch": "House",
-     "num": "H.Res. 1678 (Senate amendment)",
-     "day": "Tue",
-     "proc": "Rule",
-     "title": "Providing for consideration of the Senate amendment to the bill (H.R. 2347) to amend the Internal Revenue Code of 1986 to exclude from gross income any damages, other than punitive damages, received on account of any sexual acts or sexual contact.",
-     "plain": "Providing for consideration of the Senate amendment to the bill (H.R. 2347) to amend the Internal Revenue Code of 1986 to exclude from gross income any damages, other than punitive damages, received on account of any sexual acts or sexual contact.",
-     "draft": true,
-     "congress": 119,
-     "what": [
-      "This resolution provides for the consideration of the Senate amendment to the bill (H.R. 2347) to amend the Internal Revenue Code of 1986 to exclude from gross income any damages, other than punitive damages, received on account of any sexual acts or sexual contact."
-     ],
-     "steps": {
-      "Introduced": "2026-12-01",
-      "Floor vote (first chamber)": "2026-12-01"
-     },
-     "cbo": [],
-     "motion": "Motion to concur in the Senate amendment",
-     "text": "https://www.congress.gov/bill/119th-congress/house-resolution/1678/text",
-     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1678.xml",
-     "votes": [
-      "h2026-330",
-      "h2026-331"
-     ],
-     "result": "Passed",
-     "tally": "213-210, House Roll Call 331",
-     "sp": [
-      "Nicholas Langworthy",
-      "R",
-      "NY-23"
-     ],
-     "co": {
-      "D": 0,
-      "R": 0,
-      "I": 0
-     },
-     "official": "Providing for consideration of the Senate amendment to the bill (H.R. 2347) to amend the Internal Revenue Code of 1986 to exclude from gross income any damages, other than punitive damages, received on account of any sexual acts or sexual contact.",
-     "whatFromCRS": true
-    },
-    {
-     "id": "hres1679",
-     "ch": "House",
-     "num": "H.Res. 1679",
-     "day": "Wed",
-     "proc": "Rule",
-     "title": "Providing for consideration of the bill (H.R. 11142) to amend chapter 131 of title 5 to require certain restrictions on stocks for Members of Congress and their spouses and dependents, and for other purposes; providing for consideration of the bill (H.R. 3495) to amend the Fair Labor Standards Act of 1938 to clarify the definition of employee as it relates to direct sellers and real estate agents, and for other purposes; providing for consideration of the bill (H.R. 5267) to preserve the franchise business model; and for other purposes.",
-     "plain": "Providing for consideration of the bill (H.R. 11142) to amend chapter 131 of title 5 to require certain restrictions on stocks for Members of Congress and their spouses and dependents, and for other purposes; providing for consideration of the bill (H.R. 3495) to amend the Fair Labor Standards Act of 1938 to clarify the definition of employee as it relates to direct sellers and real estate agents, and for other purposes; providing for consideration of the bill (H.R. 5267) to preserve the franchise business model; and for other purposes.",
-     "draft": true,
-     "congress": 119,
-     "what": [
-      "This resolution provides for the consideration of the bill (H.R. 11142) to amend chapter 131 of title 5 to require certain restrictions on stocks for Members of Congress and their spouses and dependents, and for other purposes; providing for consideration of the bill (H.R. 3495) to amend the Fair Labor Standards Act of 1938 to clarify the definition of employee as it relates to direct sellers and real estate agents, and for other purposes; providing for consideration of the bill (H.R. 5267) to preserve the franchise business model; and for other purposes."
-     ],
-     "steps": {
-      "Introduced": "2026-12-01",
-      "Floor vote (first chamber)": "2026-12-02"
-     },
-     "cbo": [],
-     "text": "https://www.congress.gov/bill/119th-congress/house-resolution/1679/text",
-     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1679.xml",
-     "sp": [
-      "Erin Houchin",
-      "R",
-      "IN-9"
-     ],
-     "co": {
-      "D": 0,
-      "R": 0,
-      "I": 0
-     },
-     "official": "Providing for consideration of the bill (H.R. 11142) to amend chapter 131 of title 5 to require certain restrictions on stocks for Members of Congress and their spouses and dependents, and for other purposes; providing for consideration of the bill (H.R. 3495) to amend the Fair Labor Standards Act of 1938 to clarify the definition of employee as it relates to direct sellers and real estate agents, and for other purposes; providing for consideration of the bill (H.R. 5267) to preserve the franchise business model; and for other purposes.",
-     "votes": [
-      "h2026-335",
-      "h2026-336"
-     ],
-     "result": "Passed",
-     "tally": "212-206, House Roll Call 336",
-     "whatFromCRS": true
-    },
-    {
-     "id": "sres979",
-     "ch": "Senate",
-     "num": "S.Res. 979",
-     "nom": false,
-     "day": "Thu",
-     "proc": "Passage",
-     "title": "An executive resolution authorizing the en bloc consideration in Executive Session of certain nominations on the Executive Calendar.",
-     "plain": "Motion to Invoke Cloture: S. Res. 979",
-     "draft": true,
-     "what": [
-      "Plain-language summary not written yet. See the official record."
-     ],
-     "steps": {
-      "Introduced": "2026-12-01",
-      "Floor vote (first chamber)": "2026-12-02"
-     },
-     "cbo": [],
-     "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00293.xml",
-     "text": "https://www.congress.gov/bill/119th-congress/senate-resolution/979/text",
-     "sp": [
-      "John Thune",
-      "R",
-      "SD"
-     ],
-     "co": {
-      "D": 0,
-      "R": 0,
-      "I": 0
-     },
-     "official": "An executive resolution authorizing the en bloc consideration in Executive Session of certain nominations on the Executive Calendar.",
-     "votes": [
-      "s1192-293"
-     ]
-    }
-   ],
-   "scheduleSrc": "https://docs.house.gov/billsthisweek/20261130/20261130.xml"
-  },
   "2026-12-07": {
    "houseNote": "",
    "senateNote": "",
@@ -4252,561 +3018,1558 @@
     }
    ],
    "scheduleSrc": "https://docs.house.gov/billsthisweek/20261207/20261207.xml"
+  },
+  "2026-12-14": {
+   "houseNote": "",
+   "senateNote": "",
+   "houseSrc": "https://www.majorityleader.gov/schedule/weekly-schedule.htm",
+   "senateSrc": "https://www.dailypress.senate.gov/",
+   "items": [
+    {
+     "id": "s4009",
+     "ch": "House",
+     "num": "S. 4009",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Falun Gong and Victims of Forced Organ Harvesting Protection Act",
+     "plain": "Falun Gong and Victims of Forced Organ Harvesting Protection Act",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Falun Gong and Victims of Forced Organ Harvesting Protection Act This bill requires the President to impose visa- and property-blocking sanctions on foreign persons who knowingly and directly engage in or facilitate forced organ harvesting in China.",
+      "Forced organ harvesting includes removal of one or more organs from an individual by means of coercion, abduction, deception, fraud, or abuse of power or a position of vulnerability.",
+      "The bill provides for exceptions to the sanctions under specific circumstances related to national security or the provision of humanitarian assistance.",
+      "The Department of State must report on the organ transplant policies and practices of China.",
+      "The requirement to impose sanctions under the bill terminates five years after the date of enactment."
+     ],
+     "steps": {
+      "Introduced": "2026-03-05",
+      "Committee": "2026-03-05",
+      "Reported": "2026-07-27",
+      "Floor vote (first chamber)": "2026-09-28"
+     },
+     "cbo": [
+      {
+       "t": "S. 4009, Falun Gong and Victims of Forced Organ Harvesting Protection Act",
+       "d": "2026-07-30",
+       "u": "https://www.cbo.gov/publication/62605"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/4009/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4009.xml",
+     "sp": [
+      "Ted Cruz",
+      "R",
+      "TX"
+     ],
+     "co": {
+      "D": 5,
+      "R": 6,
+      "I": 0
+     },
+     "official": "Falun Gong and Victims of Forced Organ Harvesting Protection Act",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr3307",
+     "ch": "House",
+     "num": "H.R. 3307",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Eastern Mediterranean Gateway Act",
+     "plain": "Eastern Mediterranean Gateway Act",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Eastern Mediterranean Gateway Act This bill requires the Department of State to prioritize the Eastern Mediterranean region in foreign policy, with a focus on energy security and defense cooperation with countries in that region.",
+      "It also expressly authorizes the State Department to establish or expand multilateral strategic dialogues between the United States and countries in the India-Middle East-Europe Economic Corridor (IMEC) with which the United States has a bilateral strategic dialogue, including dedicated formats for the Eastern Mediterranean countries of Cyprus, Egypt, Greece, and Israel.",
+      "Additionally, the bill requires the State Department to (1) report on the steps necessary to create or expand bilateral programs (e.g., relating to science and technology) with Eastern Mediterranean and IMEC countries modeled after programs between the United States and Israel;",
+      "(2) analyze insights from the joint activities of the United States and Cyprus relating to the Cyprus Center for Land, Open Seas, and Port Security (CYCLOPS); and (3) brief Congress on each multilateral initiative between the United States and IMEC countries.",
+      "Also, the Department of Energy must report on the bill's implementation and effects, including updates on energy projects and defense cooperation relating to the bill."
+     ],
+     "steps": {
+      "Introduced": "2025-05-08",
+      "Committee": "2025-05-08",
+      "Reported": "2026-01-21"
+     },
+     "cbo": [
+      {
+       "t": "H.R. 3307, Eastern Mediterranean Gateway Act",
+       "d": "2026-02-03",
+       "u": "https://www.cbo.gov/publication/62031"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/3307/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3307.xml",
+     "sp": [
+      "Bradley Schneider",
+      "D",
+      "IL-10"
+     ],
+     "co": {
+      "D": 25,
+      "R": 19,
+      "I": 0
+     },
+     "official": "Eastern Mediterranean Gateway Act",
+     "whatFromCRS": true
+    },
+    {
+     "id": "s1744",
+     "ch": "House",
+     "num": "S. 1744",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "PORCUPINE Act",
+     "plain": "PORCUPINE Act",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Providing Our Regional Companions Upgraded Protection in Nefarious Environments Act or PORCUPINE Act This bill modifies certification and reporting requirements under the Arms Export Control Act to include Taiwan among the countries with shorter certification and reporting periods related to the transfer or purchase of certain defense products.",
+      "The bill also authorizes the reduction of charges for the nonrecurring costs of major defense equipment that would significantly advance U.S. interests in standardization with the armed forces of Taiwan.",
+      "Among other elements, the bill provides that the consent of the President is not needed for the transfer of U.S.-sold defense articles, services, or certain equipment by a foreign country or organization if the recipient is Taiwan; provides for 15-day certification for the transfer of U.S. defense articles, services, or equipment of certain value for Taiwan; includes Taiwan in free reciprocal quality assurance, inspection, contract administrative services, contract audit defense services, and cataloging services in connection with contracts or subcontracts for defense articles, services, or design and construction services; provides for a 15-day certification process for licenses for export to Taiwan; and specifies that only leases or loans to Taiwan of certain value are subject to congressional review.",
+      "The Department of State must assess the feasibility of establishing an expedited decision-making process for third party transfers of defense articles and services to Taiwan from NATO member countries, Japan, Australia, South Korea, New Zealand, or Israel.",
+      "The policies and requirements of this bill terminate after seven years."
+     ],
+     "steps": {
+      "Introduced": "2025-05-13",
+      "Committee": "2025-05-13",
+      "Reported": "2025-10-30",
+      "Floor vote (first chamber)": "2025-12-11"
+     },
+     "cbo": [
+      {
+       "t": "S. 1744, Providing Our Regional Companions Upgraded Protection in Nefarious Environments Act",
+       "d": "2025-11-26",
+       "u": "https://www.cbo.gov/publication/61917"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/1744/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1744.xml",
+     "sp": [
+      "Pete Ricketts",
+      "R",
+      "NE"
+     ],
+     "co": {
+      "D": 3,
+      "R": 3,
+      "I": 0
+     },
+     "official": "PORCUPINE Act",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr1144",
+     "ch": "House",
+     "num": "H.R. 1144",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Frederick Douglass Trafficking Victims Prevention and Protection Reauthorization Act of 2025, as amended",
+     "plain": "Frederick Douglass Trafficking Victims Prevention and Protection Reauthorization Act of 2025, as amended",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.",
+      "Frederick Douglass Trafficking Victims Prevention and Protection Reauthorization Act of 2025 This bill reauthorizes international antitrafficking programs and activities through FY2030 and establishes a new program to help victims of trafficking.",
+      "It also allows certain humanitarian organizations to continue to receive U.S. assistance in countries for which assistance is otherwise restricted because of a failure to meet minimum standards for the elimination of human trafficking.",
+      "Specifically, the bill reauthorizes through FY2030 funding for the Department of State, including for the Office to Monitor and Combat Trafficking in Persons and for programs to end modern slavery; the Department of Health and Human Services (HHS), including for the National Human Trafficking Hotline; and the Department of Justice for grants to support trafficking victims inside the United States, including housing assistance grants.",
+      "The bill also reauthorizes through FY2030 International Megan's Law, which requires sex offenders to provide certain information about their intended travel outside the United States."
+     ],
+     "steps": {
+      "Introduced": "2025-02-07",
+      "Committee": "2025-02-07"
+     },
+     "cbo": [
+      {
+       "t": "H.R. 1144, Frederick Douglass Trafficking Victims Prevention and Protection Reauthorization Act of 2025",
+       "d": "2025-08-14",
+       "u": "https://www.cbo.gov/publication/61603"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/1144/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1144.xml",
+     "sp": [
+      "Christopher Smith",
+      "R",
+      "NJ-4"
+     ],
+     "co": {
+      "D": 12,
+      "R": 13,
+      "I": 0
+     },
+     "official": "Frederick Douglass Trafficking Victims Prevention and Protection Reauthorization Act of 2025",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr11158",
+     "ch": "House",
+     "num": "H.R. 11158",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Unaccompanied Children Protection and Accountability Act",
+     "plain": "Unaccompanied Children Protection and Accountability Act",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Unaccompanied Children Protection and Accountability Act This bill generally addresses the detention, removal, and other rights of children who are non-U.S. nationals ( aliens under federal law), including by revising detention restrictions and expanding expedited repatriation.",
+      "First, the bill addresses the detention of accompanied children by providing that there is no presumption against detaining such a child; requiring detention to be governed by specified sections of the Immigration and Nationality Act, notwithstanding other laws, rulings, and settlements such as the 1997 Flores agreement, which places restrictions on the detention of minors; and requiring an adult and their child to be detained together if the adult unlawfully enters the United States with the child and faces only a misdemeanor unlawful-entry charge.",
+      "The bill also expands and revises expedited return procedures for certain unaccompanied children (children who are not trafficking victims nor at risk of trafficking and who lack a credible fear of persecution in the country of return), including by applying expedited repatriation rules currently applicable to inadmissible children from Canada and Mexico to those from other countries; and eliminating the required determination that a child is able to independently and voluntarily decide to return.",
+      "The bill also revises requirements for transferring certain unaccompanied children to the Department of Health and Human Services.",
+      "For example, it extends the transfer deadline from 72 hours to 30 days."
+     ],
+     "steps": {
+      "Introduced": "2026-11-24",
+      "Committee": "2026-11-24"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/11158/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11158.xml",
+     "sp": [
+      "Clay Higgins",
+      "R",
+      "LA-3"
+     ],
+     "co": {
+      "D": 0,
+      "R": 0,
+      "I": 0
+     },
+     "official": "Unaccompanied Children Protection and Accountability Act",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr255",
+     "ch": "House",
+     "num": "H.R. 255",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "To name the Department of Veterans Affairs community-based outpatient clinic in Lubbock, Texas, as the \"General Bernie Mittemeyer VA Clinic\"., as amended",
+     "plain": "To name the Department of Veterans Affairs community-based outpatient clinic in Lubbock, Texas, as the \"General Bernie Mittemeyer VA Clinic\"., as amended",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "This bill designates the community-based outpatient clinic of the Department of Veterans Affairs in Lubbock, Texas, as the General Bernie Mittemeyer VA Clinic."
+     ],
+     "steps": {
+      "Introduced": "2025-01-09",
+      "Committee": "2025-01-09"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/255/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr255.xml",
+     "sp": [
+      "Jodey Arrington",
+      "R",
+      "TX-19"
+     ],
+     "co": {
+      "D": 6,
+      "R": 24,
+      "I": 0
+     },
+     "official": "To name the Department of Veterans Affairs community-based outpatient clinic in Lubbock, Texas, as the \"General Bernie Mittemeyer VA Clinic\".",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hjres152",
+     "ch": "House",
+     "num": "H.J.Res. 152",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Proposing an amendment to the Constitution of the United States to ensure that only citizens are eligible to vote in Federal elections.",
+     "plain": "Proposing an amendment to the Constitution of the United States to ensure that only citizens are eligible to vote in Federal elections.",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "This joint resolution proposes a constitutional amendment specifying that only U.S. citizens may vote in any primary or other election for (1) President or Vice President, (2) electors for President or Vice President, or (3) Senator or Representative in Congress."
+     ],
+     "steps": {
+      "Introduced": "2026-03-19",
+      "Committee": "2026-03-19"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/152/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hjres/BILLSTATUS-119hjres152.xml",
+     "sp": [
+      "Laurel Lee",
+      "R",
+      "FL-15"
+     ],
+     "co": {
+      "D": 0,
+      "R": 12,
+      "I": 0
+     },
+     "official": "Proposing an amendment to the Constitution of the United States to ensure that only citizens are eligible to vote in Federal elections.",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr4931-sa",
+     "ch": "House",
+     "num": "H.R. 4931 (Senate amendment)",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "National Park System Long-Term Lease Investment Act",
+     "plain": "National Park System Long-Term Lease Investment Act",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "National Park System Long-Term Lease Investment Act This bill allows the National Park Service (NPS) to extend long-term leases of federal property within the national parks without complying with competitive bidding requirements if certain criteria are met.",
+      "Specifically, the NPS may extend such leases if (1) the lessee has held the lease for at least five years, is in compliance with the terms and conditions of the lease, and has provided the NPS certain information about the extension; and (2) the NPS determines that extending the lease is in the best interests of the administration of the applicable NPS unit and that the overall lease term does not exceed a certain length of time.",
+      "Before extending a lease, the NPS must invite letters of interest from other entities to operate the lease.",
+      "If the NPS determines that a competing entity would provide better terms than the continued operation of the incumbent lease, the NPS must decline to extend the lease and offer a new lease for competitive bidding.",
+      "The bill exempts from such requirements an extension for a lease within the Cape Hatteras National Seashore."
+     ],
+     "steps": {
+      "Introduced": "2025-08-08",
+      "Committee": "2025-08-08",
+      "Reported": "2026-09-10",
+      "Floor vote (first chamber)": "2026-09-14",
+      "Second chamber": "2026-12-07"
+     },
+     "cbo": [],
+     "motion": "Motion to concur in the Senate amendment",
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/4931/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4931.xml",
+     "sp": [
+      "Gregory Murphy",
+      "R",
+      "NC-3"
+     ],
+     "co": {
+      "D": 0,
+      "R": 0,
+      "I": 0
+     },
+     "official": "National Park System Long-Term Lease Investment Act",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr2317-sa",
+     "ch": "House",
+     "num": "H.R. 2317 (Senate amendment)",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Northern Nevada Economic Development and Conservation Act of 2026",
+     "plain": "Northern Nevada Economic Development and Conservation Act of 2026",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Northern Nevada Economic Development and Conservation Act of 2025 This bill provides for the designation, conveyance, exchange, sale, or disposal of certain federal lands in Nevada.",
+      "Specifically, the bill provides for the transfer of ownership of federal lands from the Forest Service and the Bureau of Land Management to the State of Nevada, counties (Douglas, Clark, Pershing, and Elko Counties), cities (Carson City, City of Elko, the City of Fernley, and the City of Sparks), the Incline Village General Improvement District, and the Truckee River Flood Management Authority for economic development, recreation, or certain public purposes.",
+      "It also designates specified parcels of federal land as wilderness and as components of the National Wilderness Preservation System.",
+      "The bill also releases the reversionary interest of the United States in the Jean Prison site, thereby allowing the State of Nevada to use the land for purposes unrelated to the prison.",
+      "It also allows the Department of the Interior and the Forest Service to establish a federal complex for specified Bureau of Land Management, Forest Service, U.S."
+     ],
+     "steps": {
+      "Introduced": "2025-03-25",
+      "Committee": "2025-03-25",
+      "Reported": "2026-09-10",
+      "Floor vote (first chamber)": "2026-09-14",
+      "Second chamber": "2026-12-03"
+     },
+     "cbo": [],
+     "motion": "Motion to concur in the Senate amendment",
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/2317/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2317.xml",
+     "sp": [
+      "Mark Amodei",
+      "R",
+      "NV-2"
+     ],
+     "co": {
+      "D": 0,
+      "R": 0,
+      "I": 0
+     },
+     "official": "Northern Nevada Economic Development and Conservation Act of 2026",
+     "whatFromCRS": true
+    },
+    {
+     "id": "s3219",
+     "ch": "House",
+     "num": "S. 3219",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Albuquerque Indian School Act of 2026",
+     "plain": "Albuquerque Indian School Act of 2026",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Albuquerque Indian School Act of 2025 This bill takes three tracts of specified federal land (approximately 9.89 acres) in Albuquerque, New Mexico, into trust for the benefit of the 19 Pueblos of New Mexico.",
+      "(These three tracts of land were historically part of the Albuquerque Indian School, which was an Indian boarding school until 1981.) The land is currently administered by the General Services Administration (GSA).",
+      "Within 90 days of this bill's enactment and the relocation of all federal tenants, the bill requires (1) the GSA to transfer administrative jurisdiction over the land to the Department of the Interior, and (2) Interior to take the land into trust for the benefit of the 19 Pueblos.",
+      "The land taken into trust must be subject to a right-of-way easement, as determined by the GSA, on the federal land located within Tract 1 for purposes of retrieving or relocating federal property from the land to another location.",
+      "(Tract 1, which is approximately 3.57 acres, contains a warehouse that is 76,682 square feet.) The bill requires the land taken into trust to be used for the educational, health, cultural, business, and economic development of the 19 Pueblos."
+     ],
+     "steps": {
+      "Introduced": "2025-11-19",
+      "Committee": "2025-11-19",
+      "Reported": "2026-09-23",
+      "Floor vote (first chamber)": "2026-09-29"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/3219/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3219.xml",
+     "sp": [
+      "Martin Heinrich",
+      "D",
+      "NM"
+     ],
+     "co": {
+      "D": 1,
+      "R": 0,
+      "I": 0
+     },
+     "official": "Albuquerque Indian School Act of 2026",
+     "whatFromCRS": true
+    },
+    {
+     "id": "s2273",
+     "ch": "House",
+     "num": "S. 2273",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Wyoming Education Trust Modernization Act",
+     "plain": "Wyoming Education Trust Modernization Act",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Wyoming Education Trust Modernization Act This bill provides Wyoming with more flexibility to invest the principal of its permanent school fund by allowing the state to use earnings generated from investment of the fund rather than only interest.",
+      "By way of background, Congress created the fund when Wyoming became a state by granting certain federal lands to be held in a trust for the state.",
+      "Proceeds from school trust land sales, exchanges, or disposals are deposited into the fund to support public schools."
+     ],
+     "steps": {
+      "Introduced": "2025-07-14",
+      "Committee": "2025-07-14",
+      "Reported": "2026-07-23",
+      "Floor vote (first chamber)": "2026-09-30"
+     },
+     "cbo": [
+      {
+       "t": "S. 2273, Wyoming Education Trust Modernization Act",
+       "d": "2026-04-30",
+       "u": "https://www.cbo.gov/publication/62398"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/2273/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2273.xml",
+     "sp": [
+      "Cynthia Lummis",
+      "R",
+      "WY"
+     ],
+     "co": {
+      "D": 0,
+      "R": 1,
+      "I": 0
+     },
+     "official": "Wyoming Education Trust Modernization Act",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr2805",
+     "ch": "House",
+     "num": "H.R. 2805",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "PLAN for Broadband Act",
+     "plain": "PLAN for Broadband Act",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "The following analysis is based on draft bill text that was made available by the House of Representatives.",
+      "Proper Leadership to Align Networks for Broadband Act or the PLAN for Broadband Act This bill requires the National Telecommunications and Information Administration (NTIA) to develop and implement a national strategy to improve the coordination and management of federal broadband programs to meet the goal of providing high-speed, affordable broadband service across the United States.",
+      "The strategy must also address barriers, costs, and administrative burdens for state, local, and tribal governments participating in these programs.",
+      "The NTIA must also develop and publish for public comment a plan for the implementation of the national strategy.",
+      "Among other requirements, the implementation plan must (1) describe the roles and responsibilities of relevant agencies and interagency mechanisms, and (2) provide a plan for holding agencies accountable for objectives identified in the strategy."
+     ],
+     "steps": {
+      "Introduced": "2025-04-09",
+      "Committee": "2025-04-09",
+      "Reported": "2026-09-16"
+     },
+     "cbo": [
+      {
+       "t": "H.R. 2805, PLAN for Broadband Act",
+       "d": "2026-10-16",
+       "u": "https://www.cbo.gov/publication/62863"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/2805/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2805.xml",
+     "sp": [
+      "Tim Walberg",
+      "R",
+      "MI-5"
+     ],
+     "co": {
+      "D": 3,
+      "R": 0,
+      "I": 0
+     },
+     "official": "PLAN for Broadband Act",
+     "whatFromCRS": true
+    },
+    {
+     "id": "s2666",
+     "ch": "House",
+     "num": "S. 2666",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Foreign Robocall Elimination Act",
+     "plain": "Foreign Robocall Elimination Act",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Foreign Robocall Elimination Act This bill modifies and expands certain Federal Communications Commission (FCC) programs targeting illegal robocalls and creates a task force to advise the federal government on foreign robocalls.",
+      "For example, the bill directs the FCC to issue rules under which certain voice service providers (i.e., phone companies) may be required to post a bond before filing required certifications in the Robocall Mitigation Database.",
+      "(Under current law, providers must file annual certifications in this database regarding their compliance with illegal robocall mitigation requirements.",
+      "Noncompliant providers are removed from the database and effectively blocked from the U.S. telephone network.) Providers that do not demonstrate legitimate operations, sufficient regulatory oversight, or the ability to pay fines may be subject to the bond requirement.",
+      "The FCC must establish categorical exemptions for classes of legitimate providers that satisfy certain criteria."
+     ],
+     "steps": {
+      "Introduced": "2025-08-01",
+      "Committee": "2025-08-01",
+      "Reported": "2026-06-01",
+      "Floor vote (first chamber)": "2026-08-03"
+     },
+     "cbo": [
+      {
+       "t": "S. 2666, Foreign Robocall Elimination Act",
+       "d": "2026-05-26",
+       "u": "https://www.cbo.gov/publication/62470"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/2666/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2666.xml",
+     "sp": [
+      "Ted Budd",
+      "R",
+      "NC"
+     ],
+     "co": {
+      "D": 2,
+      "R": 1,
+      "I": 0
+     },
+     "official": "Foreign Robocall Elimination Act",
+     "whatFromCRS": true
+    },
+    {
+     "id": "s1092",
+     "ch": "House",
+     "num": "S. 1092",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "WIPPES Act",
+     "plain": "WIPPES Act",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Wastewater Infrastructure Pollution Prevention and Environmental Safety Act or the WIPPES Act This bill requires entities responsible for the labeling or retail packaging of certain premoistened, nonwoven wipes (e.g., baby wipes, cleaning wipes, or personal care wipes) to label such products with the phrase Do Not Flush and accompanying symbol as depicted under specified industry guidelines.",
+      "The Federal Trade Commission must enforce these requirements and must issue guidance to assist applicable entities in complying with the labeling requirements."
+     ],
+     "steps": {
+      "Introduced": "2025-03-24",
+      "Committee": "2025-03-24",
+      "Reported": "2025-09-19",
+      "Floor vote (first chamber)": "2026-03-22"
+     },
+     "cbo": [
+      {
+       "t": "S. 1092, WIPPES Act",
+       "d": "2025-08-01",
+       "u": "https://www.cbo.gov/publication/61627"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/1092/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1092.xml",
+     "sp": [
+      "Jeff Merkley",
+      "D",
+      "OR"
+     ],
+     "co": {
+      "D": 7,
+      "R": 1,
+      "I": 1
+     },
+     "official": "WIPPES Act",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr6207",
+     "ch": "House",
+     "num": "H.R. 6207",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Chip EQUIP Act, as amended",
+     "plain": "Chip EQUIP Act, as amended",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Chip Equipment Quality, Usefulness, and Integrity Protection Act of 2025 or the Chip EQUIP Act This bill prohibits companies that receive certain federal funds from purchasing specified semiconductor manufacturing equipment made by foreign entities of concern (e.g., companies owned or controlled by China, Iran, North Korea, or Russia) or their subsidiaries for the federally funded project.",
+      "The CHIPS Act of 2022, which became law in August 2022, appropriated funding for the Department of Commerce to carry out the CHIPS for America provisions enacted in the National Defense Authorization Act for Fiscal Year 2021.",
+      "These provisions included appropriations for financial incentives to expand domestic manufacturing capacities across the semiconductor supply chain, as well as for research and development programs.",
+      "Under the bill, Commerce must include in the terms of each agreement with a covered entity (e.g., companies receiving CHIPS funds) prohibitions with respect to a project relating to the procurement, installation, or use of the specified semiconductor manufacturing equipment.",
+      "The prohibitions must be effective for 10 years beginning on the date on which the agreement is signed."
+     ],
+     "steps": {
+      "Introduced": "2025-11-20",
+      "Committee": "2025-11-20",
+      "Reported": "2026-09-16"
+     },
+     "cbo": [
+      {
+       "t": "H.R. 6207, Chip Equipment Quality, Usefulness, and Integrity Protection Act of 2026",
+       "d": "2026-10-27",
+       "u": "https://www.cbo.gov/publication/62874"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/6207/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6207.xml",
+     "sp": [
+      "Zoe Lofgren",
+      "D",
+      "CA-18"
+     ],
+     "co": {
+      "D": 3,
+      "R": 8,
+      "I": 0
+     },
+     "official": "Chip EQUIP Act",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr5584",
+     "ch": "House",
+     "num": "H.R. 5584",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "LIFT AI Act",
+     "plain": "LIFT AI Act",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Literacy in Future Technologies Artificial Intelligence Act or the LIFT AI Act This bill authorizes the National Science Foundation to make merit-based grants to institutions of higher education, nonprofit organizations, and consortia of such entities to support artificial intelligence (AI) literacy for K-12 students and educators.",
+      "Grants may be used for research and development of educational curricula, instructional material, professional development for teachers, and evaluation methods for AI literacy at the K-12 level."
+     ],
+     "steps": {
+      "Introduced": "2025-09-26",
+      "Committee": "2025-09-26"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/5584/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5584.xml",
+     "sp": [
+      "Thomas Kean",
+      "R",
+      "NJ-7"
+     ],
+     "co": {
+      "D": 8,
+      "R": 0,
+      "I": 0
+     },
+     "official": "LIFT AI Act",
+     "whatFromCRS": true
+    },
+    {
+     "id": "s2437",
+     "ch": "House",
+     "num": "S. 2437",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Snow Water Supply Forecasting Program Reauthorization Act of 2026",
+     "plain": "Snow Water Supply Forecasting Program Reauthorization Act of 2026",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Snow Water Supply Forecasting Reauthorization Act of 2026 This bill reauthorizes through FY2031 and modifies the Snow Water Supply Forecasting Program of the Bureau of Reclamation.",
+      "Under the existing program, Reclamation implements activities to improve snowpack measurements used for water supply forecasts in certain western states.",
+      "The bill directs Reclamation to incorporate, to the greatest extent practicable, information from technologies that provide complete integration of accurate, timely, and spatially complete snowpack measurements and models when determining water supply forecasts or allocations to federal water contractors.",
+      "Additionally, the bill requires the program's framework to emphasize the deployment of technologies that provide integration of snowpack measuring and modeling.",
+      "The bill also requires the program's focus—activities that maintain, establish, expand, or advance snowpack measurement and integrated modeling—to place an emphasis on (1) enhancing activities to achieve improved snow and water supply forecasting results that are more responsive to changing weather and watershed conditions, (2) real-time integration of measurement and modeling activities with water supply forecasts, (3) activities in river basins where measurements or modeling can produce snow and water supply data to inform water management decisions, and (4) building the capacity of the program partners to implement and adapt to the new measurement and forecast capabilities."
+     ],
+     "steps": {
+      "Introduced": "2025-07-24",
+      "Committee": "2025-07-24",
+      "Reported": "2026-09-17",
+      "Floor vote (first chamber)": "2026-09-30"
+     },
+     "cbo": [
+      {
+       "t": "S. 2437, Snow Water Supply Forecasting Program Reauthorization Act  of 2026",
+       "d": "2026-09-22",
+       "u": "https://www.cbo.gov/publication/62784"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/2437/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2437.xml",
+     "sp": [
+      "John Hickenlooper",
+      "D",
+      "CO"
+     ],
+     "co": {
+      "D": 0,
+      "R": 1,
+      "I": 0
+     },
+     "official": "Snow Water Supply Forecasting Program Reauthorization Act of 2026",
+     "whatFromCRS": true
+    },
+    {
+     "id": "s2933",
+     "ch": "House",
+     "num": "S. 2933",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "A bill to redesignate a playground in the New River Gorge National Park and Preserve in the State of West Virginia as the \"Hearts of Gold Playground: In Honor of West Virginia Children and Families Impacted by Childhood Cancer.\"",
+     "plain": "A bill to redesignate a playground in the New River Gorge National Park and Preserve in the State of West Virginia as the \"Hearts of Gold Playground: In Honor of West Virginia Children and Families Impacted by Childhood Cancer.\"",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "This bill redesignates a playground in the New River Gorge National Park and Preserve in West Virginia as the Hearts of Gold Playground: In Honor of West Virginia Children and Families Impacted by Childhood Cancer."
+     ],
+     "steps": {
+      "Introduced": "2025-09-29",
+      "Committee": "2025-09-29",
+      "Reported": "2026-09-17",
+      "Floor vote (first chamber)": "2026-09-23"
+     },
+     "cbo": [
+      {
+       "t": "S. 2933, a bill to redesignate a playground in the New River Gorge National Park and Preserve in the State of West Virginia as the “Hearts of Gold Playground: In Honor of West Virginia Children and Families Impacted by Childhood Cancer”",
+       "d": "2026-08-06",
+       "u": "https://www.cbo.gov/publication/62647"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/2933/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2933.xml",
+     "sp": [
+      "James Justice",
+      "R",
+      "WV"
+     ],
+     "co": {
+      "D": 0,
+      "R": 1,
+      "I": 0
+     },
+     "official": "A bill to redesignate a playground in the New River Gorge National Park and Preserve in the State of West Virginia as the \"Hearts of Gold Playground: In Honor of West Virginia Children and Families Impacted by Childhood Cancer\".",
+     "whatFromCRS": true
+    },
+    {
+     "id": "s1939",
+     "ch": "House",
+     "num": "S. 1939",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "BARK Act of 2025",
+     "plain": "BARK Act of 2025",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Bring Animals Relief and Kibble Act of 2025 or the BARK Act of 2025 This bill provides civil and criminal liability protections for the donation of pet food and pet supplies to nonprofit organizations (e.g., animal shelters), states, or local governments.",
+      "Specifically, the bill limits liability for persons (individuals or entities) arising from the nature, age, packaging, or condition of food or pet supplies that meet all quality and labeling standards and are donated in good faith for the ultimate distribution to pets, service animals, or emotional support animals.",
+      "Further, the bill limits liability for nonprofit organizations, states, or local governments arising from donated items received in good faith for the ultimate distribution to pets, service animals, or emotional support animals.",
+      "These liability protections for persons, nonprofit organizations, states, and local governments do not apply to acts or omissions that constitute gross negligence or intentional misconduct resulting in injury or death to the ultimate user or recipient.",
+      "In addition, the bill limits liability for persons who donate, in good faith, pet food or pet supplies that do not meet all quality and labeling standards if the nonprofit organization, state, or local government receiving the items is informed of the distressed or defective condition and agrees to recondition them."
+     ],
+     "steps": {
+      "Introduced": "2025-06-04",
+      "Committee": "2025-06-04",
+      "Floor vote (first chamber)": "2026-12-08"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/1939/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1939.xml",
+     "sp": [
+      "Raphael Warnock",
+      "D",
+      "GA"
+     ],
+     "co": {
+      "D": 3,
+      "R": 1,
+      "I": 0
+     },
+     "official": "BARK Act of 2025",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr11321",
+     "ch": "House",
+     "num": "H.R. 11321",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Health Care Extenders and Improvement Act",
+     "plain": "Health Care Extenders and Improvement Act",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Health Care Extenders and Improvement Act This bill extends a variety of health care programs and requirements, including those relating to Medicaid, Medicare, and public health.",
+      "It also establishes requirements to increase transparency regarding certain health care services and to address public health issues.",
+      "The bill extends several programs and requirements through December 31, 2027, including an increased Medicaid federal matching rate for Puerto Rico, increased payments under the Medicare physician fee schedule, the Medicare-Dependent Hospital Program, the Community Health Center Fund and the National Health Service Corps, and the Special Diabetes Program for Type I Diabetes and the Special Diabetes Program for Indians.",
+      "It also extends many programs that address public health threats and other emergencies through December 31, 2028 (e.g., the National Disaster Medical System) and establishes new programs relating to these situations (e.g., regional biocontainment laboratories).",
+      "The bill also establishes several other new programs and requirements, including standards relating to prior authorization processes under Medicare Advantage plans; requirements for infant formula manufacturers and the Food and Drug Administration following the discovery of contaminated, adulterated, or misbranded infant formula; requirements for hospitals and insurers to publicly disclose certain information about health care costs; and adding xylazine (also known as tranq ) to schedule III of the Controlled Substances Act."
+     ],
+     "steps": {
+      "Introduced": "2026-12-10",
+      "Committee": "2026-12-10"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/11321/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11321.xml",
+     "sp": [
+      "Brett Guthrie",
+      "R",
+      "KY-2"
+     ],
+     "co": {
+      "D": 3,
+      "R": 2,
+      "I": 0
+     },
+     "official": "Health Care Extenders and Improvement Act",
+     "whatFromCRS": true
+    },
+    {
+     "id": "s1759",
+     "ch": "House",
+     "num": "S. 1759",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Supersonic Aviation Modernization Act",
+     "plain": "Supersonic Aviation Modernization Act",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Supersonic Aviation Modernization Act This bill directs the Federal Aviation Administration (FAA) to allow civil aircraft to operate at speeds above Mach 1 (i.e., supersonic) over land in the United States under certain conditions.",
+      "Specifically, the FAA must issue or revise regulations to allow for the operation of civil aircraft at speeds greater than Mach 1 in the national airspace system without a special authorization, so long as no sonic boom reaches the ground in the United States.",
+      "Current regulations prohibit civil aircraft from operating above Mach 1 speeds over land in the United States without a special flight authorization issued by the FAA."
+     ],
+     "steps": {
+      "Introduced": "2025-05-14",
+      "Committee": "2025-05-14",
+      "Reported": "2026-11-10",
+      "Floor vote (first chamber)": "2026-12-10"
+     },
+     "cbo": [
+      {
+       "t": "S. 1759, Supersonic Aviation Modernization Act",
+       "d": "2026-08-31",
+       "u": "https://www.cbo.gov/publication/62737"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/1759/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1759.xml",
+     "sp": [
+      "Ted Budd",
+      "R",
+      "NC"
+     ],
+     "co": {
+      "D": 2,
+      "R": 3,
+      "I": 0
+     },
+     "official": "Supersonic Aviation Modernization Act",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hres1696",
+     "ch": "House",
+     "num": "H.Res. 1696",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Amending the Rules of the House of Representatives to provide for criminal background checks of certain employees of the House, and for other purposes., as amended",
+     "plain": "Amending the Rules of the House of Representatives to provide for criminal background checks of certain employees of the House, and for other purposes., as amended",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Plain-language summary not written yet. Read the full text link."
+     ],
+     "steps": {
+      "Introduced": "2026-12-11",
+      "Committee": "2026-12-11"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-resolution/1696/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1696.xml",
+     "sp": [
+      "Kat Cammack",
+      "R",
+      "FL-3"
+     ],
+     "co": {
+      "D": 0,
+      "R": 0,
+      "I": 0
+     },
+     "official": "Amending the Rules of the House of Representatives to provide for criminal background checks of certain employees of the House, and for other purposes."
+    },
+    {
+     "id": "hr3334",
+     "ch": "House",
+     "num": "H.R. 3334",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "USCP Empowerment Act of 2025, as amended",
+     "plain": "USCP Empowerment Act of 2025, as amended",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.",
+      "USCP Empowerment Act of 2026 This bill authorizes the U.S.",
+      "Capitol Police (USCP) to respond to credible threats posed by drones (i.e., unmanned aircraft systems) to the safety or security of the U.S.",
+      "Capitol and Supreme Court buildings and grounds, as well as Members of Congress, congressional officers, and their immediate family members.",
+      "Specifically, the bill authorizes the USCP to detect, identify, monitor, and track drone operations or disrupt control of a drone, without prior consent; warn a drone operator; seize, exercise control of, or confiscate a drone; or use reasonable force to disable, damage, or destroy a drone."
+     ],
+     "steps": {
+      "Introduced": "2025-05-13",
+      "Committee": "2025-05-13"
+     },
+     "cbo": [
+      {
+       "t": "H.R. 3334, USCP Empowerment Act of 2025",
+       "d": "2026-09-10",
+       "u": "https://www.cbo.gov/publication/62769"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/3334/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3334.xml",
+     "sp": [
+      "Elijah Crane",
+      "R",
+      "AZ-2"
+     ],
+     "co": {
+      "D": 0,
+      "R": 4,
+      "I": 0
+     },
+     "official": "USCP Empowerment Act of 2025",
+     "whatFromCRS": true
+    },
+    {
+     "id": "s380",
+     "ch": "House",
+     "num": "S. 380",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Rural Obstetrics Readiness Act",
+     "plain": "Rural Obstetrics Readiness Act",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Rural Obstetrics Readiness Act This bill creates and expands federal grant programs within the Health Resources and Services Administration (HRSA) to increase capacity to provide emergency obstetric health services in rural areas or areas without practitioners or facilities specializing in obstetric services.",
+      "Specifically, HRSA must establish a program for providing grants to certain hospitals or consortiums that include hospitals in rural areas or areas with maternal health care professional shortages for training, developing a workforce, and purchasing equipment relating to obstetric emergencies.",
+      "In addition, the bill requires HRSA’s Alliance for Innovation on Maternal Health Capacity program to provide grants for training on emergency obstetric services for practitioners in rural health care facilities without dedicated obstetric units.",
+      "HRSA must also establish a pilot program to provide grants to government entities for developing or improving telehealth access programs to support urgent maternal health care in rural facilities without a dedicated obstetric unit."
+     ],
+     "steps": {
+      "Introduced": "2025-02-04",
+      "Committee": "2025-02-04",
+      "Reported": "2026-07-28",
+      "Floor vote (first chamber)": "2026-12-10"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/380/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s380.xml",
+     "sp": [
+      "Maggie Hassan",
+      "D",
+      "NH"
+     ],
+     "co": {
+      "D": 3,
+      "R": 4,
+      "I": 0
+     },
+     "official": "Rural Obstetrics Readiness Act",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr11115",
+     "ch": "House",
+     "num": "H.R. 11115",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Fuel Freedom Act of 2026, as amended",
+     "plain": "Fuel Freedom Act of 2026, as amended",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Plain-language summary not written yet. Read the full text link."
+     ],
+     "steps": {
+      "Introduced": "2026-11-19",
+      "Committee": "2026-11-19"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/11115/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11115.xml",
+     "sp": [
+      "Chip Roy",
+      "R",
+      "TX-21"
+     ],
+     "co": {
+      "D": 0,
+      "R": 1,
+      "I": 0
+     },
+     "official": "Fuel Freedom Act of 2026"
+    },
+    {
+     "id": "s3798",
+     "ch": "House",
+     "num": "S. 3798",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Safe Access to Cash Act of 2026",
+     "plain": "Safe Access to Cash Act of 2026",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Safe Access to Cash Act of 2026 This bill establishes new federal criminal offenses for robberies involving automated teller machines (ATMs), including stand-alone ATMs.",
+      "Specifically, the bill prohibits the robbery or attempted robbery of a person who is using or servicing an ATM.",
+      "A violation is punishable by a fine, a prison term of up to 20 years, or both.",
+      "The bill also makes it unlawful to (1) tamper with, damage, remove, or steal an ATM without authorization and remove money or property from the ATM with the intent to steal it; or (2) receive, possess, conceal, store, barter, sell, or dispose of any money or property stolen from the ATM.",
+      "A violation is punishable by a fine, a prison term (e.g., up to 10 years if the value of the stolen money and property exceeds $1,000), or both."
+     ],
+     "steps": {
+      "Introduced": "2026-02-05",
+      "Committee": "2026-02-05",
+      "Reported": "2026-03-05",
+      "Floor vote (first chamber)": "2026-09-30"
+     },
+     "cbo": [
+      {
+       "t": "S. 3798, Safe Access to Cash Act of 2026",
+       "d": "2026-04-09",
+       "u": "https://www.cbo.gov/publication/62323"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/3798/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3798.xml",
+     "sp": [
+      "Ted Cruz",
+      "R",
+      "TX"
+     ],
+     "co": {
+      "D": 1,
+      "R": 1,
+      "I": 0
+     },
+     "official": "Safe Access to Cash Act of 2026",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr2306-sa",
+     "ch": "House",
+     "num": "H.R. 2306 (Senate amendment)",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Adams Memorial-Great American Heroes Act",
+     "plain": "Adams Memorial-Great American Heroes Act",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "The Adams Memorial-Great American Heroes Act This bill extends through 2032 the Adams Memorial Commission, whose purpose is to establish a permanent memorial in Washington, DC, to honor John Adams and his legacy.",
+      "The bill specifies that the Adams Memorial shall be located within the area specified by the Adams Memorial Commission in a February 25, 2025 map (i.e., south of the White House, adjacent to Ellipse Road and near Pennsylvania Avenue and 15th Street, Northwest).",
+      "If the Commission determines that this location is not suitable or feasible due to physical or security constraints, the bill requires that the memorial be located in the Reserve , an area which generally extends from the United States Capitol to the Lincoln Memorial, and from the White House to the Jefferson Memorial."
+     ],
+     "steps": {
+      "Introduced": "2025-03-24",
+      "Committee": "2025-03-24",
+      "Reported": "2025-10-31",
+      "Floor vote (first chamber)": "2025-12-09",
+      "Second chamber": "2026-12-10"
+     },
+     "cbo": [
+      {
+       "t": "H.R. 2306, Adams Memorial-Great American Heroes Act",
+       "d": "2026-10-30",
+       "u": "https://www.cbo.gov/publication/62823"
+      }
+     ],
+     "motion": "Motion to concur in the Senate amendment",
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/2306/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2306.xml",
+     "sp": [
+      "John Moolenaar",
+      "R",
+      "MI-2"
+     ],
+     "co": {
+      "D": 5,
+      "R": 3,
+      "I": 0
+     },
+     "official": "Adams Memorial-Great American Heroes Act",
+     "whatFromCRS": true
+    },
+    {
+     "id": "s1135",
+     "ch": "House",
+     "num": "S. 1135",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "A bill to amend the National Trails System Act to direct the Secretary of Agriculture to conduct a study on the feasibility of designating the Bonneville Shoreline Trail.",
+     "plain": "A bill to amend the National Trails System Act to direct the Secretary of Agriculture to conduct a study on the feasibility of designating the Bonneville Shoreline Trail.",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Plain-language summary not written yet. Read the full text link."
+     ],
+     "steps": {
+      "Introduced": "2025-03-26",
+      "Committee": "2025-03-26",
+      "Reported": "2026-07-23",
+      "Floor vote (first chamber)": "2026-11-19"
+     },
+     "cbo": [
+      {
+       "t": "S. 1135, a bill to amend the National Trails System Act to direct the Secretary of Agriculture to conduct a study on the feasibility of designating the Bonneville Shoreline Trail",
+       "d": "2026-04-13",
+       "u": "https://www.cbo.gov/publication/62333"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/1135/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1135.xml",
+     "sp": [
+      "John Curtis",
+      "R",
+      "UT"
+     ],
+     "co": {
+      "D": 0,
+      "R": 1,
+      "I": 0
+     },
+     "official": "A bill to amend the National Trails System Act to direct the Secretary of Agriculture to conduct a study on the feasibility of designating the Bonneville Shoreline Trail."
+    },
+    {
+     "id": "s252",
+     "ch": "House",
+     "num": "S. 252",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "GOOD Act",
+     "plain": "GOOD Act",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Guidance Out Of Darkness Act or the GOOD Act This bill establishes requirements concerning the posting of agency guidance documents.",
+      "Specifically, an agency must publish guidance documents online on the dates they are issued, publish all of its guidance documents that are in effect in a single location on a designated website, display a hyperlink on its website that provides access to the guidance documents on such website, and indicate on such website if a guidance document has been rescinded.",
+      "The documents must be categorized as guidance documents and further divided into subcategories."
+     ],
+     "steps": {
+      "Introduced": "2025-01-24",
+      "Committee": "2025-01-24",
+      "Reported": "2026-09-14",
+      "Floor vote (first chamber)": "2026-12-10"
+     },
+     "cbo": [
+      {
+       "t": "S. 252, Guidance Out Of Darkness Act",
+       "d": "2026-09-03",
+       "u": "https://www.cbo.gov/publication/62751"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/252/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s252.xml",
+     "sp": [
+      "Ron Johnson",
+      "R",
+      "WI"
+     ],
+     "co": {
+      "D": 0,
+      "R": 15,
+      "I": 0
+     },
+     "official": "GOOD Act",
+     "whatFromCRS": true
+    },
+    {
+     "id": "s3175",
+     "ch": "House",
+     "num": "S. 3175",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "CIPZIP Act of 2025",
+     "plain": "CIPZIP Act of 2025",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Plain-language summary not written yet. Read the full text link."
+     ],
+     "steps": {
+      "Introduced": "2025-11-18",
+      "Committee": "2025-11-18",
+      "Reported": "2026-09-14",
+      "Floor vote (first chamber)": "2026-12-07"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/3175/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3175.xml",
+     "sp": [
+      "James Lankford",
+      "R",
+      "OK"
+     ],
+     "co": {
+      "D": 1,
+      "R": 1,
+      "I": 0
+     },
+     "official": "CIPZIP Act of 2025"
+    },
+    {
+     "id": "s1510",
+     "ch": "House",
+     "num": "S. 1510",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Civil Rights Cold Case Records Collection Reauthorization Act",
+     "plain": "Civil Rights Cold Case Records Collection Reauthorization Act",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Plain-language summary not written yet. Read the full text link."
+     ],
+     "steps": {
+      "Introduced": "2025-04-29",
+      "Committee": "2025-04-29",
+      "Floor vote (first chamber)": "2025-12-15"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/1510/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1510.xml",
+     "sp": [
+      "Ted Cruz",
+      "R",
+      "TX"
+     ],
+     "co": {
+      "D": 1,
+      "R": 0,
+      "I": 0
+     },
+     "official": "Civil Rights Cold Case Records Collection Reauthorization Act"
+    },
+    {
+     "id": "hr11373",
+     "ch": "House",
+     "num": "H.R. 11373",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "SECURE 2.0 Technical Corrections Act of 2026, as amended",
+     "plain": "SECURE 2.0 Technical Corrections Act of 2026, as amended",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Plain-language summary not written yet. Read the full text link."
+     ],
+     "steps": {
+      "Introduced": "2026-12-11",
+      "Committee": "2026-12-11"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/11373/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11373.xml",
+     "sp": [
+      "Jason Smith",
+      "R",
+      "MO-8"
+     ],
+     "co": {
+      "D": 2,
+      "R": 1,
+      "I": 0
+     },
+     "official": "SECURE 2.0 Technical Corrections Act of 2026"
+    },
+    {
+     "id": "s3321",
+     "ch": "House",
+     "num": "S. 3321",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "FAIR Leave Act",
+     "plain": "FAIR Leave Act",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Plain-language summary not written yet. Read the full text link."
+     ],
+     "steps": {
+      "Introduced": "2025-12-03",
+      "Committee": "2025-12-03",
+      "Floor vote (first chamber)": "2026-11-19"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/3321/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3321.xml",
+     "sp": [
+      "Joni Ernst",
+      "R",
+      "IA"
+     ],
+     "co": {
+      "D": 1,
+      "R": 0,
+      "I": 0
+     },
+     "official": "FAIR Leave Act"
+    },
+    {
+     "id": "hr11333",
+     "ch": "House",
+     "num": "H.R. 11333",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Registration Review of Glyphosate Act of 2026",
+     "plain": "Registration Review of Glyphosate Act of 2026",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Plain-language summary not written yet. Read the full text link."
+     ],
+     "steps": {
+      "Introduced": "2026-12-10",
+      "Committee": "2026-12-10"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/11333/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11333.xml",
+     "sp": [
+      "Kat Cammack",
+      "R",
+      "FL-3"
+     ],
+     "co": {
+      "D": 0,
+      "R": 0,
+      "I": 0
+     },
+     "official": "Registration Review of Glyphosate Act of 2026"
+    },
+    {
+     "id": "hr2385",
+     "ch": "House",
+     "num": "H.R. 2385",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "CREATE AI Act of 2025, as amended",
+     "plain": "CREATE AI Act of 2025, as amended",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Creating Resources for Every American To Experiment with Artificial Intelligence Act of 2025 or the CREATE AI Act of 2025 This bill establishes a national program to provide U.S. researchers, educators, and students with access to artificial intelligence (AI) data, computational resources, educational tools and services, and testbeds.",
+      "The program, to be known as the National Artificial Intelligence Research Resource (NAIRR), must be established by the National Science Foundation (NSF) to improve U.S.",
+      "AI research capacity and spur the strategic development of AI capabilities.",
+      "NAIRR may accept and use donated resources from the private sector and federal agencies.",
+      "Those eligible to use NAIRR resources are (1) researchers, educators, and students based in the United States and affiliated with a U.S. institution of higher education, nonprofit, executive agency, or other specified entity; and (2) employees of U.S. executive agencies or federally funded research and development centers with a demonstrable mission need."
+     ],
+     "steps": {
+      "Introduced": "2025-03-26",
+      "Committee": "2025-03-26"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/2385/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2385.xml",
+     "sp": [
+      "Jay Obernolte",
+      "R",
+      "CA-23"
+     ],
+     "co": {
+      "D": 28,
+      "R": 8,
+      "I": 0
+     },
+     "official": "CREATE AI Act of 2025",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr2290-sa",
+     "ch": "House",
+     "num": "H.R. 2290 (Senate amendment)",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "World War II Women's Memorial Location Act",
+     "plain": "World War II Women's Memorial Location Act",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "World War II Women's Memorial Location Act This bill allows the commemorative work for women who worked on the home front during World War II to be located in either (1) the Reserve, an area that generally extends from the United States Capitol to the Lincoln Memorial, and from the White House to the Jefferson Memorial; or (2) the area just outside the Reserve, known as Area I.",
+      "(This map shows the Reserve in red and Area I in yellow.)"
+     ],
+     "steps": {
+      "Introduced": "2025-03-24",
+      "Committee": "2025-03-24",
+      "Reported": "2025-09-15",
+      "Floor vote (first chamber)": "2025-12-09",
+      "Second chamber": "2026-12-10"
+     },
+     "cbo": [
+      {
+       "t": "H.R. 2290, World War II Women’s Memorial Location Act",
+       "d": "2025-09-16",
+       "u": "https://www.cbo.gov/publication/61748"
+      }
+     ],
+     "motion": "Motion to concur in the Senate amendment",
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/2290/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2290.xml",
+     "sp": [
+      "Debbie Dingell",
+      "D",
+      "MI-6"
+     ],
+     "co": {
+      "D": 32,
+      "R": 10,
+      "I": 0
+     },
+     "official": "World War II Women's Memorial Location Act",
+     "whatFromCRS": true
+    },
+    {
+     "id": "s4668",
+     "ch": "House",
+     "num": "S. 4668",
+     "day": "TBD",
+     "proc": "Rule",
+     "title": "Protect College Sports Act of 2026",
+     "plain": "Protect College Sports Act of 2026",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as passed by the Senate.",
+      "Protect College Sports Act of 2026 This bill establishes requirements for name, image, or likeness (NIL) agreements for college student athletes and provides a limited antitrust exemption for schools and conferences to pool and sell certain college sports media rights.",
+      "The requirements address elements of the court-approved agreement to settle In re College Athlete NIL Litigation (i.e., House settlement ).",
+      "The bill also provides competitive grants to eligible Historically Black Colleges and Universities for improvements to broadband, information technology, and media infrastructure.",
+      "First, the bill statutorily prohibits institutions, conferences, or intercollegiate athletic associations (e.g., the National Collegiate Athletic Association [NCAA]) from restricting student athletes from entering NIL agreements (subject to specified limitations)."
+     ],
+     "steps": {
+      "Introduced": "2026-06-02",
+      "Committee": "2026-06-02",
+      "Reported": "2026-06-24",
+      "Floor vote (first chamber)": "2026-09-17",
+      "Rule (House)": "2026-12-09"
+     },
+     "cbo": [
+      {
+       "t": "S. 4668, Protect College Sports Act of 2026",
+       "d": "2026-07-31",
+       "u": "https://www.cbo.gov/publication/62630"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/4668/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4668.xml",
+     "sp": [
+      "Ted Cruz",
+      "R",
+      "TX"
+     ],
+     "co": {
+      "D": 5,
+      "R": 4,
+      "I": 0
+     },
+     "official": "Protect College Sports Act of 2026",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr11244",
+     "ch": "House",
+     "num": "H.R. 11244",
+     "day": "TBD",
+     "proc": "Rule",
+     "title": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
+     "plain": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Rogers National Defense Authorization Act for Fiscal Year 2027 This bill sets forth policies and authorities for FY2027 covering Department of Defense (DOD) programs and activities, military construction, the national security programs of the Department of Energy (DOE), the intelligence and intelligence-related activities of the federal government, the Department of State, and several other federal agencies.",
+      "Among other provisions, the bill authorizes the procurement of aircraft, ships, and armored vehicles; sets active duty and reserve component personnel strength levels; sets policy related to military health care and military compensation; sets policy governing DOD acquisitions and acquisition management, including contracting authorities and the acquisition workforce; sets policy governing DOD interactions with foreign nations, including matters concerning the Middle East, Europe, and the Indo-Pacific; sets policy related to DOD cybersecurity and artificial intelligence; authorizes specified military construction projects and extends authorizations for certain projects from prior fiscal years; and authorizes the National Nuclear Security Administration, Defense Nuclear Facilities Safety Board, and Naval Petroleum Reserves.",
+      "The bill also authorizes sanctions against specified foreign individuals and entities, including those that knowingly provide facilities or services to certain vessels transporting Russian-origin petroleum products; addresses aviation safety by increasing requirements for aircraft tracking and communication using Automatic Dependent Surveillance-Broadcast (ADS-B) technology and expanding oversight; authorizes and modifies certain water resource infrastructure projects and programs, including clean water and drinking water state revolving funds; and establishes requirements for managing forests on federal land, including requirements for reducing wildfire threats."
+     ],
+     "steps": {
+      "Introduced": "2026-12-08",
+      "Committee": "2026-12-08",
+      "Rule (House)": "2026-12-09"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/11244/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11244.xml",
+     "sp": [
+      "Mike Rogers",
+      "R",
+      "AL-3"
+     ],
+     "co": {
+      "D": 0,
+      "R": 0,
+      "I": 0
+     },
+     "official": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr11245",
+     "ch": "House",
+     "num": "H.R. 11245",
+     "day": "TBD",
+     "proc": "Rule",
+     "title": "Foreign Intelligence Accountability Act",
+     "plain": "Foreign Intelligence Accountability Act",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Foreign Intelligence Accountability Act This bill reauthorizes Title VII of the Foreign Intelligence Surveillance Act (FISA) until December 31, 2029.",
+      "(Among other things, Title VII authorizes the United States to conduct programmatic surveillance [i.e., surveillance without individual court orders] targeting non-U.S. persons abroad.) The bill also expands related privacy and civil liberties protections.",
+      "In general, Title VII addresses electronic surveillance and other methods of acquiring foreign intelligence information that are directed at targets outside the United States.",
+      "This includes Section 702, which concerns surveillance of non-U.S. persons believed to be abroad.",
+      "Information about U.S. persons may incidentally be acquired by this type of surveillance and subsequently queried (searched) under certain circumstances."
+     ],
+     "steps": {
+      "Introduced": "2026-12-08",
+      "Committee": "2026-12-08",
+      "Rule (House)": "2026-12-09"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/11245/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11245.xml",
+     "sp": [
+      "Eric Crawford",
+      "R",
+      "AR-1"
+     ],
+     "co": {
+      "D": 0,
+      "R": 0,
+      "I": 0
+     },
+     "official": "Foreign Intelligence Accountability Act",
+     "whatFromCRS": true
+    }
+   ],
+   "scheduleSrc": "https://docs.house.gov/billsthisweek/20261214/20261214.xml"
   }
  },
  "votes": {
-  "s1192-270": {
-   "ch": "Senate",
-   "num": "Roll Call 270",
-   "date": "2026-11-19",
-   "time": "9:30 p.m.",
-   "q": "On Passage of the Bill, as amended: H.R. 2347",
-   "type": "Passage",
-   "threshold": "Simple majority (1/2)",
-   "result": "Passed",
-   "tally": [
-    62,
-    33,
-    0,
-    5
-   ],
-   "item": "hr2347",
-   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00270.xml",
-   "legis": "H.R. 2347"
-  },
-  "s1192-275": {
-   "ch": "Senate",
-   "num": "Roll Call 275",
-   "date": "2026-11-20",
-   "time": "3:38 p.m.",
-   "q": "On the Cloture Motion: Kyle Frederick Reardon, U.S. District Judge, D. Alaska",
-   "type": "Cloture (nomination)",
-   "threshold": "Simple majority (1/2) for nominations",
-   "result": "Agreed to",
-   "tally": [
-    55,
-    31,
-    0,
-    14
-   ],
-   "item": "pn1272-13",
-   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00275.xml",
-   "legis": "PN1272-13"
-  },
-  "s1192-280": {
-   "ch": "Senate",
-   "num": "Roll Call 280",
-   "date": "2026-11-30",
-   "time": "5:31 p.m.",
-   "q": "Confirmation: Kyle Frederick Reardon, of Alaska, to be U.S. District Judge for the District of Alaska",
-   "type": "Confirmation",
-   "threshold": "Simple majority (1/2)",
-   "result": "Nomination Confirmed",
-   "tally": [
-    59,
-    36,
-    0,
-    5
-   ],
-   "legis": "PN1272-13",
-   "docType": "PN",
-   "docTitle": "Kyle Frederick Reardon, of Alaska, to be United States District Judge for the District of Alaska",
-   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00280.xml",
-   "item": "pn1272-13"
-  },
-  "h2026-329": {
-   "ch": "House",
-   "num": "Roll Call 329",
-   "date": "2026-11-30",
-   "time": "7:11 p.m.",
-   "q": "On Motion to Suspend the Rules and Pass, as Amended: H R 3100",
-   "type": "Suspension",
-   "threshold": "Two-thirds (2/3)",
-   "result": "Passed",
-   "tally": [
-    390,
-    1,
-    0,
-    42
-   ],
-   "legis": "H R 3100",
-   "src": "https://clerk.house.gov/evs/2026/roll329.xml",
-   "item": "hr3100"
-  },
-  "h2026-328": {
-   "ch": "House",
-   "num": "Roll Call 328",
-   "date": "2026-11-30",
-   "time": "7:01 p.m.",
-   "q": "On Motion to Suspend the Rules and Pass: S 4394",
-   "type": "Suspension",
-   "threshold": "Two-thirds (2/3)",
-   "result": "Passed",
-   "tally": [
-    352,
-    44,
-    0,
-    37
-   ],
-   "legis": "S 4394",
-   "src": "https://clerk.house.gov/evs/2026/roll328.xml",
-   "item": "s4394"
-  },
-  "h2026-333": {
-   "ch": "House",
-   "num": "Roll Call 333",
-   "date": "2026-12-01",
-   "time": "6:00 p.m.",
-   "q": "On Motion to Suspend the Rules and Pass, as Amended: H R 185",
-   "type": "Suspension",
-   "threshold": "Two-thirds (2/3)",
-   "result": "Passed",
-   "tally": [
-    419,
-    4,
-    0,
-    10
-   ],
-   "legis": "H R 185",
-   "src": "https://clerk.house.gov/evs/2026/roll333.xml",
-   "item": "hr185"
-  },
-  "h2026-332": {
-   "ch": "House",
-   "num": "Roll Call 332",
-   "date": "2026-12-01",
-   "time": "5:53 p.m.",
-   "q": "On Motion to Concur in the Senate Amendment: H R 2347",
-   "type": "Concur in amendment",
-   "threshold": "Simple majority (1/2)",
-   "result": "Passed",
-   "tally": [
-    249,
-    176,
-    0,
-    8
-   ],
-   "legis": "H R 2347",
-   "src": "https://clerk.house.gov/evs/2026/roll332.xml",
-   "item": "hr2347"
-  },
-  "h2026-331": {
-   "ch": "House",
-   "num": "Roll Call 331",
-   "date": "2026-12-01",
-   "time": "2:07 p.m.",
-   "q": "On Agreeing to the Resolution: H RES 1678",
-   "type": "Adopt resolution",
-   "threshold": "Simple majority (1/2)",
-   "result": "Passed",
-   "tally": [
-    213,
-    210,
-    0,
-    10
-   ],
-   "legis": "H RES 1678",
-   "src": "https://clerk.house.gov/evs/2026/roll331.xml",
-   "item": "hres1678-sa"
-  },
-  "h2026-330": {
-   "ch": "House",
-   "num": "Roll Call 330",
-   "date": "2026-12-01",
-   "time": "1:58 p.m.",
-   "q": "On Ordering the Previous Question: H RES 1678",
-   "type": "Previous question",
-   "threshold": "Simple majority (1/2)",
-   "result": "Passed",
-   "tally": [
-    214,
-    211,
-    0,
-    8
-   ],
-   "legis": "H RES 1678",
-   "src": "https://clerk.house.gov/evs/2026/roll330.xml",
-   "item": "hres1678-sa"
-  },
-  "s1192-282": {
-   "ch": "Senate",
-   "num": "Roll Call 282",
-   "date": "2026-12-01",
-   "time": "5:00 p.m.",
-   "q": "Confirmation: Robert E. Long, Jr., of Florida, to be U.S. District Judge for the Middle District of Florida",
-   "type": "Confirmation",
-   "threshold": "Simple majority (1/2)",
-   "result": "Nomination Confirmed",
-   "tally": [
-    52,
-    46,
-    0,
-    2
-   ],
-   "legis": "PN1272-7",
-   "docType": "PN",
-   "docTitle": "Robert E. Long, Jr., of Florida, to be United States District Judge for the Middle District of Florida",
-   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00282.xml",
-   "item": "pn1272-7"
-  },
-  "s1192-281": {
-   "ch": "Senate",
-   "num": "Roll Call 281",
-   "date": "2026-12-01",
-   "time": "2:15 p.m.",
-   "q": "Confirmation: Daniel Lewis Ballou, of Kentucky, to be District Judge for the Eastern District of Kentucky",
-   "type": "Confirmation",
-   "threshold": "Simple majority (1/2)",
-   "result": "Nomination Confirmed",
-   "tally": [
-    53,
-    46,
-    0,
-    1
-   ],
-   "legis": "PN1272-3",
-   "docType": "PN",
-   "docTitle": "Daniel Lewis Ballou, of Kentucky, to be United States District Judge for the Eastern District of Kentucky",
-   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00281.xml",
-   "item": "pn1272-3"
-  },
-  "s1192-284": {
-   "ch": "Senate",
-   "num": "Roll Call 284",
-   "date": "2026-12-02",
-   "time": "12:44 p.m.",
-   "q": "Confirmation: Jesus A. Osete, of Missouri, to be U.S. District Judge for the Western District of Missouri",
-   "type": "Confirmation",
-   "threshold": "Simple majority (1/2)",
-   "result": "Nomination Confirmed",
-   "tally": [
-    52,
-    45,
-    0,
-    3
-   ],
-   "legis": "PN1272-10",
-   "docType": "PN",
-   "docTitle": "Jesus A. Osete, of Missouri, to be United States District Judge for the Western District of Missouri",
-   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00284.xml",
-   "item": "pn1272-10"
-  },
-  "s1192-283": {
-   "ch": "Senate",
-   "num": "Roll Call 283",
-   "date": "2026-12-02",
-   "time": "11:49 a.m.",
-   "q": "Confirmation: Peter M. Mansfield, of Louisiana, to be U.S. District Judge for the Eastern District of Louisiana",
-   "type": "Confirmation",
-   "threshold": "Simple majority (1/2)",
-   "result": "Nomination Confirmed",
-   "tally": [
-    56,
-    43,
-    0,
-    1
-   ],
-   "legis": "PN1272-8",
-   "docType": "PN",
-   "docTitle": "Peter M. Mansfield, of Louisiana, to be United States District Judge for the Eastern District of Louisiana",
-   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00283.xml",
-   "item": "pn1272-8"
-  },
-  "h2026-338": {
-   "ch": "House",
-   "num": "Roll Call 338",
-   "date": "2026-12-02",
-   "time": "4:17 p.m.",
-   "q": "On Motion to Suspend the Rules and Pass: H R 4382",
-   "type": "Suspension",
-   "threshold": "Two-thirds (2/3)",
-   "result": "Passed",
-   "tally": [
-    410,
-    0,
-    0,
-    23
-   ],
-   "legis": "H R 4382",
-   "src": "https://clerk.house.gov/evs/2026/roll338.xml",
-   "item": "hr4382"
-  },
-  "h2026-337": {
-   "ch": "House",
-   "num": "Roll Call 337",
-   "date": "2026-12-02",
-   "time": "4:08 p.m.",
-   "q": "On Passage: H R 5267",
-   "type": "Passage",
-   "threshold": "Simple majority (1/2)",
-   "result": "Passed",
-   "tally": [
-    231,
-    187,
-    0,
-    15
-   ],
-   "legis": "H R 5267",
-   "src": "https://clerk.house.gov/evs/2026/roll337.xml",
-   "item": "hr5267"
-  },
-  "h2026-336": {
-   "ch": "House",
-   "num": "Roll Call 336",
-   "date": "2026-12-02",
-   "time": "3:02 p.m.",
-   "q": "On Agreeing to the Resolution: H RES 1679",
-   "type": "Adopt resolution",
-   "threshold": "Simple majority (1/2)",
-   "result": "Passed",
-   "tally": [
-    212,
-    206,
-    0,
-    15
-   ],
-   "legis": "H RES 1679",
-   "src": "https://clerk.house.gov/evs/2026/roll336.xml",
-   "item": "hres1679"
-  },
-  "h2026-335": {
-   "ch": "House",
-   "num": "Roll Call 335",
-   "date": "2026-12-02",
-   "time": "2:53 p.m.",
-   "q": "On Ordering the Previous Question: H RES 1679",
-   "type": "Previous question",
-   "threshold": "Simple majority (1/2)",
-   "result": "Passed",
-   "tally": [
-    210,
-    207,
-    0,
-    16
-   ],
-   "legis": "H RES 1679",
-   "src": "https://clerk.house.gov/evs/2026/roll335.xml",
-   "item": "hres1679"
-  },
-  "h2026-334": {
-   "ch": "House",
-   "num": "Roll Call 334",
-   "date": "2026-12-02",
-   "time": "2:44 p.m.",
-   "q": "On Motion to Suspend the Rules and Pass: S 162",
-   "type": "Suspension",
-   "threshold": "Two-thirds (2/3)",
-   "result": "Passed",
-   "tally": [
-    382,
-    42,
-    0,
-    9
-   ],
-   "legis": "S 162",
-   "src": "https://clerk.house.gov/evs/2026/roll334.xml",
-   "item": "s162"
-  },
-  "s1192-287": {
-   "ch": "Senate",
-   "num": "Roll Call 287",
-   "date": "2026-12-02",
-   "time": "3:44 p.m.",
-   "q": "Motion to Proceed to S.J. Res. 209",
-   "type": "On the Motion to Proceed",
-   "threshold": "Simple majority (1/2)",
-   "result": "Motion to Proceed Agreed to",
-   "tally": [
-    51,
-    48,
-    0,
-    1
-   ],
-   "legis": "S.J.Res. 209",
-   "docType": "S.J.Res.",
-   "docTitle": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Nonroad Engine Pollution Control Standards; Ocean-Going Vessels At-Berth; Notice of Decision\".",
-   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00287.xml"
-  },
-  "s1192-286": {
-   "ch": "Senate",
-   "num": "Roll Call 286",
-   "date": "2026-12-02",
-   "time": "2:52 p.m.",
-   "q": "Motion to Table Padilla Point of Order Re: S.J. Res. 209",
-   "type": "Motion to table",
-   "threshold": "Simple majority (1/2)",
-   "result": "Motion to Table Agreed to",
-   "tally": [
-    52,
-    47,
-    0,
-    1
-   ],
-   "legis": "S.J.Res. 209",
-   "docType": "S.J.Res.",
-   "docTitle": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Nonroad Engine Pollution Control Standards; Ocean-Going Vessels At-Berth; Notice of Decision\".",
-   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00286.xml"
-  },
-  "s1192-285": {
-   "ch": "Senate",
-   "num": "Roll Call 285",
-   "date": "2026-12-02",
-   "time": "2:00 p.m.",
-   "q": "Motion to Proceed to S. J. Res. 213",
-   "type": "On the Motion to Proceed",
-   "threshold": "Simple majority (1/2)",
-   "result": "Motion to Proceed Rejected",
-   "tally": [
-    46,
-    52,
-    0,
-    2
-   ],
-   "legis": "S.J.Res. 213",
-   "docType": "S.J.Res.",
-   "docTitle": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by U.S. Immigration and Customs Enforcement of the Department of Homeland Security relating to \"Establishing a Fixed Time Period of Admission and an Extension of Stay Procedure for Nonimmigrant Academic Students, Exchange Visitors, and Representatives of Foreign Information Media\".",
-   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00285.xml"
-  },
-  "h2026-339": {
-   "ch": "House",
-   "num": "Roll Call 339",
-   "date": "2026-12-03",
-   "time": "10:11 a.m.",
-   "q": "On Passage: H R 3495",
-   "type": "Passage",
-   "threshold": "Simple majority (1/2)",
-   "result": "Passed",
-   "tally": [
-    237,
-    180,
-    0,
-    15
-   ],
-   "legis": "H R 3495",
-   "src": "https://clerk.house.gov/evs/2026/roll339.xml",
-   "item": "hr3495"
-  },
-  "s1192-293": {
-   "ch": "Senate",
-   "num": "Roll Call 293",
-   "date": "2026-12-03",
-   "time": "6:55 p.m.",
-   "q": "Motion to Invoke Cloture: S. Res. 979",
-   "type": "Cloture",
-   "threshold": "Simple majority (1/2)",
-   "result": "Cloture Motion Agreed to",
-   "tally": [
-    51,
-    36,
-    0,
-    13
-   ],
-   "legis": "S.Res. 979",
-   "docType": "S.Res.",
-   "docTitle": "An executive resolution authorizing the en bloc consideration in Executive Session of certain nominations on the Executive Calendar.",
-   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00293.xml",
-   "item": "sres979"
-  },
-  "s1192-292": {
-   "ch": "Senate",
-   "num": "Roll Call 292",
-   "date": "2026-12-03",
-   "time": "6:27 p.m.",
-   "q": "Motion to Proceed to S.J. Res. 204",
-   "type": "On the Motion to Proceed",
-   "threshold": "Simple majority (1/2)",
-   "result": "Motion to Proceed Rejected",
-   "tally": [
-    36,
-    51,
-    0,
-    13
-   ],
-   "legis": "S.J.Res. 204",
-   "docType": "S.J.Res.",
-   "docTitle": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the United States Fish and Wildlife Service and the National Oceanic and Atmospheric Administration relating to \"Rescinding the Definition of 'Harm' Under the Endangered Species Act\".",
-   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00292.xml"
-  },
-  "s1192-291": {
-   "ch": "Senate",
-   "num": "Roll Call 291",
-   "date": "2026-12-03",
-   "time": "5:19 p.m.",
-   "q": "H.J. Res. 213",
-   "type": "On the Joint Resolution",
-   "threshold": "Simple majority (1/2)",
-   "result": "Joint Resolution Passed",
-   "tally": [
-    50,
-    39,
-    0,
-    11
-   ],
-   "legis": "H.J.Res. 213",
-   "docType": "H.J.Res.",
-   "docTitle": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule issued by the Environmental Protection Agency relating to the \"California State Nonroad Engine Pollution Control Standards; Commercial Harbor Craft Regulations; Notice of Decision\".",
-   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00291.xml"
-  },
-  "s1192-290": {
-   "ch": "Senate",
-   "num": "Roll Call 290",
-   "date": "2026-12-03",
-   "time": "1:29 p.m.",
-   "q": "Motion to Proceed to S.J. Res. 210",
-   "type": "On the Motion to Proceed",
-   "threshold": "Simple majority (1/2)",
-   "result": "Motion to Proceed Agreed to",
-   "tally": [
-    51,
-    46,
-    0,
-    3
-   ],
-   "legis": "S.J.Res. 210",
-   "docType": "S.J.Res.",
-   "docTitle": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating \"California State Nonroad Engine Pollution Control Standards; Commercial Harbor Craft Regulations; Notice of Decision\".",
-   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00290.xml"
-  },
-  "s1192-289": {
-   "ch": "Senate",
-   "num": "Roll Call 289",
-   "date": "2026-12-03",
-   "time": "12:43 p.m.",
-   "q": "Motion to Table the Point of Order re: S.J. Res. 210",
-   "type": "Motion to table",
-   "threshold": "Simple majority (1/2)",
-   "result": "Motion to Table Agreed to",
-   "tally": [
-    52,
-    45,
-    0,
-    3
-   ],
-   "legis": "S.J.Res. 210",
-   "docType": "S.J.Res.",
-   "docTitle": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating \"California State Nonroad Engine Pollution Control Standards; Commercial Harbor Craft Regulations; Notice of Decision\".",
-   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00289.xml"
-  },
-  "s1192-288": {
-   "ch": "Senate",
-   "num": "Roll Call 288",
-   "date": "2026-12-03",
-   "time": "11:40 a.m.",
-   "q": "H.J. Res. 210",
-   "type": "On the Joint Resolution",
-   "threshold": "Simple majority (1/2)",
-   "result": "Joint Resolution Passed",
-   "tally": [
-    51,
-    46,
-    0,
-    3
-   ],
-   "legis": "H.J.Res. 210",
-   "docType": "H.J.Res.",
-   "docTitle": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Nonroad Engine Pollution Control Standards; Ocean-Going Vessels At-Berth; Notice of Decision\".",
-   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00288.xml"
-  },
   "s1192-294": {
    "ch": "Senate",
    "num": "Roll Call 294",
@@ -5378,28 +5141,7 @@
    "item": "hr1520"
   }
  },
- "reasons": {
-  "s1192-270|Rounds|SD": {
-   "kind": "secondary",
-   "text": "No official statement found. KOTA (secondary) reported that Sen. Rounds said on social media that he opposed the bill to preserve property rights (about the 2026-11-10 procedural vote).",
-   "src": "https://www.dakotanewsnow.com/2026/11/11/rounds-lone-republican-oppose-permitting-bill/"
-  },
-  "s1192-270|Schatz|HI": {
-   "kind": "statement",
-   "text": "Released statement, as reported by Maui Now (secondary): \"Permitting delays drive up costs and stall projects\" and he would vote to pass it.",
-   "src": "https://mauinow.com/?p=542847"
-  },
-  "s1192-270|Heinrich|NM": {
-   "kind": "role",
-   "text": "Documented role, not a stated reason for this vote: a lead Senate author of the bill text (with Sens. Capito, Lee, and Whitehouse).",
-   "src": "https://www.capito.senate.gov/news/press-releases/capito-lee-whitehouse-and-heinrich-introduce-bipartisan-american-affordability-and-jobs-act-of-2026"
-  },
-  "s1192-270|Whitehouse|RI": {
-   "kind": "role",
-   "text": "Documented role, not a stated reason for this vote: a lead Senate author of the bill text (with Sens. Capito, Lee, and Heinrich).",
-   "src": "https://www.capito.senate.gov/news/press-releases/capito-lee-whitehouse-and-heinrich-introduce-bipartisan-american-affordability-and-jobs-act-of-2026"
-  }
- },
+ "reasons": {},
  "unverified": [
   "No House or Senate roll call votes for this week existed at the data time. Results show as Pending.",
   "S. 3296 and the Senate amendment to H.R. 1520: the House schedule lists them, but GovInfo records show no Senate passage. Senate action not verified.",
@@ -8992,5 +8734,26 @@
    ]
   ]
  },
- "log": []
+ "log": [
+  "Added House item H.R. 11321.",
+  "Added House item S. 1759.",
+  "Added House item H.Res. 1696.",
+  "Added House item H.R. 3334.",
+  "Added House item S. 380.",
+  "Added House item H.R. 11115.",
+  "Added House item S. 3798.",
+  "Added House item H.R. 2306 (Senate amendment).",
+  "Added House item S. 1135.",
+  "Added House item S. 252.",
+  "Added House item S. 3175.",
+  "Added House item S. 1510.",
+  "Added House item H.R. 11373.",
+  "Added House item S. 3321.",
+  "Added House item H.R. 11333.",
+  "Added House item H.R. 2385.",
+  "Added House item H.R. 2290 (Senate amendment).",
+  "Added House item S. 4668.",
+  "Added House item H.R. 11244.",
+  "Added House item H.R. 11245."
+ ]
 }

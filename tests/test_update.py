@@ -115,8 +115,8 @@ class Parsers(unittest.TestCase):
 class EndToEnd(unittest.TestCase):
     def test_new_week(self):
         tmp = pathlib.Path(tempfile.mkdtemp())
-        shutil.copy(ROOT / "data" / "data.json", tmp / "data.json")
-        shutil.copy(ROOT / "data" / "members.json", tmp / "members.json")
+        shutil.copy(FIX / "data_base.json", tmp / "data.json")  # fixed sample, not the live file
+        shutil.copy(FIX / "members_base.json", tmp / "members.json")
         U.DATA, U.MEMBERS, U.get, U.api, U.API_KEY = tmp / "data.json", tmp / "members.json", fake_get, fake_api, "TEST"
         U.main(["x", "2026-12-07"])
         d = json.loads((tmp / "data.json").read_text())
@@ -148,8 +148,8 @@ class EndToEnd(unittest.TestCase):
 
     def test_bad_tally_is_not_published(self):
         tmp = pathlib.Path(tempfile.mkdtemp())
-        shutil.copy(ROOT / "data" / "data.json", tmp / "data.json")
-        shutil.copy(ROOT / "data" / "members.json", tmp / "members.json")
+        shutil.copy(FIX / "data_base.json", tmp / "data.json")  # fixed sample, not the live file
+        shutil.copy(FIX / "members_base.json", tmp / "members.json")
         bad = (FIX / "house_roll_401.xml").read_text().replace("<yea-total>2</yea-total>", "<yea-total>3</yea-total>")
 
         def get2(url, retries=2):

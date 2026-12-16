@@ -3,6 +3,15 @@
  "label": "119th Congress",
  "items": [
   {
+   "law": "119-163",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "1520",
+   "title": "Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027",
+   "date": "2026-12-12",
+   "origin": "House"
+  },
+  {
    "law": "119-162",
    "kind": "Public Law",
    "t": "HR",

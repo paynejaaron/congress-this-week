@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-14T09:02-05:00",
- "asOfLabel": "Mon Dec 14, 2026, 9:02 a.m. ET",
+ "asOf": "2026-12-16T17:32-05:00",
+ "asOfLabel": "Wed Dec 16, 2026, 5:32 p.m. ET",
  "congress": "119th Congress, 2nd Session",
  "weeks": {
   "2026-12-07": {
@@ -3254,7 +3254,8 @@
      ],
      "steps": {
       "Introduced": "2025-01-09",
-      "Committee": "2025-01-09"
+      "Committee": "2025-01-09",
+      "Floor vote (first chamber)": "2026-12-14"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/house-bill/255/text",
@@ -3489,7 +3490,8 @@
      "steps": {
       "Introduced": "2025-04-09",
       "Committee": "2025-04-09",
-      "Reported": "2026-09-16"
+      "Reported": "2026-09-16",
+      "Floor vote (first chamber)": "2026-12-14"
      },
      "cbo": [
       {
@@ -3534,7 +3536,8 @@
       "Introduced": "2025-08-01",
       "Committee": "2025-08-01",
       "Reported": "2026-06-01",
-      "Floor vote (first chamber)": "2026-08-03"
+      "Floor vote (first chamber)": "2026-08-03",
+      "Second chamber": "2026-12-14"
      },
      "cbo": [
       {
@@ -3576,7 +3579,8 @@
       "Introduced": "2025-03-24",
       "Committee": "2025-03-24",
       "Reported": "2025-09-19",
-      "Floor vote (first chamber)": "2026-03-22"
+      "Floor vote (first chamber)": "2026-03-22",
+      "Second chamber": "2026-12-14"
      },
      "cbo": [
       {
@@ -3620,7 +3624,8 @@
      "steps": {
       "Introduced": "2025-11-20",
       "Committee": "2025-11-20",
-      "Reported": "2026-09-16"
+      "Reported": "2026-09-16",
+      "Floor vote (first chamber)": "2026-12-14"
      },
      "cbo": [
       {
@@ -3660,7 +3665,9 @@
      ],
      "steps": {
       "Introduced": "2025-09-26",
-      "Committee": "2025-09-26"
+      "Committee": "2025-09-26",
+      "Floor vote (first chamber)": "2026-12-14",
+      "Reported": "2026-12-14"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/house-bill/5584/text",
@@ -3858,7 +3865,8 @@
       "Introduced": "2025-05-14",
       "Committee": "2025-05-14",
       "Reported": "2026-11-10",
-      "Floor vote (first chamber)": "2026-12-10"
+      "Floor vote (first chamber)": "2026-12-10",
+      "Second chamber": "2026-12-14"
      },
      "cbo": [
       {
@@ -3886,18 +3894,23 @@
      "id": "hres1696",
      "ch": "House",
      "num": "H.Res. 1696",
-     "day": "TBD",
+     "day": "Tue",
      "proc": "Suspension",
      "title": "Amending the Rules of the House of Representatives to provide for criminal background checks of certain employees of the House, and for other purposes., as amended",
      "plain": "Amending the Rules of the House of Representatives to provide for criminal background checks of certain employees of the House, and for other purposes., as amended",
      "draft": true,
      "congress": 119,
      "what": [
-      "Plain-language summary not written yet. Read the full text link."
+      "The following analysis is based on draft bill text that was made available by the House of Representatives.",
+      "This resolution requires House of Representatives employees to undergo criminal background checks and disclose foreign ties.",
+      "This requirement takes effect January 1, 2028.",
+      "First, the bill requires employing offices to pay the Capitol Police to conduct a criminal background check of each covered employee within 90 days after the employee commences employment.",
+      "(Covered employees are those employed within a Member’s office or the office of a standing or select committee.) Covered employees must also report to the Clerk of the House any specified foreign ties the employee has or any such ties they had within the preceding three years."
      ],
      "steps": {
       "Introduced": "2026-12-11",
-      "Committee": "2026-12-11"
+      "Committee": "2026-12-11",
+      "Floor vote (first chamber)": "2026-12-15"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/house-resolution/1696/text",
@@ -3912,7 +3925,13 @@
       "R": 0,
       "I": 0
      },
-     "official": "Amending the Rules of the House of Representatives to provide for criminal background checks of certain employees of the House, and for other purposes."
+     "official": "Amending the Rules of the House of Representatives to provide for criminal background checks of certain employees of the House, and for other purposes.",
+     "whatFromCRS": true,
+     "votes": [
+      "h2026-362"
+     ],
+     "result": "Failed",
+     "tally": "220-202, House Roll Call 362"
     },
     {
      "id": "hr3334",
@@ -3977,7 +3996,8 @@
       "Introduced": "2025-02-04",
       "Committee": "2025-02-04",
       "Reported": "2026-07-28",
-      "Floor vote (first chamber)": "2026-12-10"
+      "Floor vote (first chamber)": "2026-12-10",
+      "Second chamber": "2026-12-14"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/senate-bill/380/text",
@@ -4006,7 +4026,10 @@
      "draft": true,
      "congress": 119,
      "what": [
-      "Plain-language summary not written yet. Read the full text link."
+      "The following analysis is based on draft bill text that was made available by the House of Representatives.",
+      "Corn Ethanol Mandate Elimination Act of 2026 The bill eliminates the requirement under the Renewable Fuel Standard (RFS) program for transportation fuel sold or introduced into commerce in the United States to contain minimum volumes of total renewable fuel (e.g., corn ethanol).",
+      "Under the RFS program, the Environmental Protection Agency sets standards each year for total renewable fuel, total advanced biofuel, cellulosic biofuel, and biomass-based diesel.",
+      "The bill only applies to the standards for total renewable fuel."
      ],
      "steps": {
       "Introduced": "2026-11-19",
@@ -4025,7 +4048,8 @@
       "R": 1,
       "I": 0
      },
-     "official": "Fuel Freedom Act of 2026"
+     "official": "Fuel Freedom Act of 2026",
+     "whatFromCRS": true
     },
     {
      "id": "s3798",
@@ -4128,7 +4152,8 @@
      "draft": true,
      "congress": 119,
      "what": [
-      "Plain-language summary not written yet. Read the full text link."
+      "This bill requires the Forest Service to study the feasibility of designating the Bonneville Shoreline Trail as a national scenic trail.",
+      "The trail extends approximately 280 miles along the shoreline of Lake Bonneville from the Idaho-Utah border to Nephi, Utah."
      ],
      "steps": {
       "Introduced": "2025-03-26",
@@ -4155,7 +4180,8 @@
       "R": 1,
       "I": 0
      },
-     "official": "A bill to amend the National Trails System Act to direct the Secretary of Agriculture to conduct a study on the feasibility of designating the Bonneville Shoreline Trail."
+     "official": "A bill to amend the National Trails System Act to direct the Secretary of Agriculture to conduct a study on the feasibility of designating the Bonneville Shoreline Trail.",
+     "whatFromCRS": true
     },
     {
      "id": "s252",
@@ -4176,7 +4202,8 @@
       "Introduced": "2025-01-24",
       "Committee": "2025-01-24",
       "Reported": "2026-09-14",
-      "Floor vote (first chamber)": "2026-12-10"
+      "Floor vote (first chamber)": "2026-12-10",
+      "Second chamber": "2026-12-14"
      },
      "cbo": [
       {
@@ -4211,13 +4238,18 @@
      "draft": true,
      "congress": 119,
      "what": [
-      "Plain-language summary not written yet. Read the full text link."
+      "Community Involvement and Partnership in Zone Improvement Plans Act of 2025 or the CIPZIP Act of 2025 This bill requires the U.S.",
+      "Postal Service (USPS) to establish and make public a process for considering requests from state, local, and tribal (SLT) governments to modify ZIP code coverage areas by establishing new ZIP codes or changing existing ZIP code boundaries.",
+      "The bill also establishes a pilot program that allows SLT governments to offset the costs of ZIP code boundary changes and realignments.",
+      "Under the bill, if USPS denies an SLT government request, it must provide a written explanation of the reasons for the denial.",
+      "The explanation must indicate whether USPS financial costs were a factor in the denial and, if so, provide an estimate of those costs."
      ],
      "steps": {
       "Introduced": "2025-11-18",
       "Committee": "2025-11-18",
       "Reported": "2026-09-14",
-      "Floor vote (first chamber)": "2026-12-07"
+      "Floor vote (first chamber)": "2026-12-07",
+      "Second chamber": "2026-12-14"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/senate-bill/3175/text",
@@ -4232,7 +4264,8 @@
       "R": 1,
       "I": 0
      },
-     "official": "CIPZIP Act of 2025"
+     "official": "CIPZIP Act of 2025",
+     "whatFromCRS": true
     },
     {
      "id": "s1510",
@@ -4245,12 +4278,15 @@
      "draft": true,
      "congress": 119,
      "what": [
-      "Plain-language summary not written yet. Read the full text link."
+      "Civil Rights Cold Case Records Collection Reauthorization Act This bill extends for four additional years the authority of the Civil Rights Cold Case Records Review Board, which oversees the review and release of government-held records related to unsolved civil rights cases from 1940 to 1979.",
+      "(The board's authority is currently set to expire in January 2027.) Further, the bill requires state and local governments to transmit to the National Archives and Records Administration certain cold case records for inclusion in the Civil Rights Cold Case Records Collection.",
+      "The bill also authorizes the review board to reimburse state or local governments, upon request, for certain expenses related to transmitting these records."
      ],
      "steps": {
       "Introduced": "2025-04-29",
       "Committee": "2025-04-29",
-      "Floor vote (first chamber)": "2025-12-15"
+      "Floor vote (first chamber)": "2025-12-15",
+      "Second chamber": "2026-12-14"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/senate-bill/1510/text",
@@ -4265,24 +4301,30 @@
       "R": 0,
       "I": 0
      },
-     "official": "Civil Rights Cold Case Records Collection Reauthorization Act"
+     "official": "Civil Rights Cold Case Records Collection Reauthorization Act",
+     "whatFromCRS": true
     },
     {
      "id": "hr11373",
      "ch": "House",
      "num": "H.R. 11373",
-     "day": "TBD",
+     "day": "Mon",
      "proc": "Suspension",
      "title": "SECURE 2.0 Technical Corrections Act of 2026, as amended",
      "plain": "SECURE 2.0 Technical Corrections Act of 2026, as amended",
      "draft": true,
      "congress": 119,
      "what": [
-      "Plain-language summary not written yet. Read the full text link."
+      "The following analysis is based on draft bill text that was made available by the House of Representatives.",
+      "This bill makes various changes to federal tax administration, services, and dispute resolution; extends the statute of limitations applicable to fraud claims involving certain unemployment insurance programs established during the COVID-19 pandemic; and makes technical corrections and other changes to various retirement plan provisions enacted in the SECURE 2.0 Act of 2022 (Division T of the Consolidated Appropriations Act, 2023).",
+      "Specifically, the bill expands electronic federal tax return filing; requires the Internal Revenue Service (IRS) to establish a dashboard of call wait times, expand access to tax information, and send quarterly tax delinquency reminders; expands the authority of the Tax Court, National Taxpayer Advocate, and IRS Office of Appeals; and establishes a framework for who may obtain, use, and retain a tax return preparer identification number.",
+      "The bill extends to 10 years the statute of limitations for criminal charges or civil enforcement actions for fraud related to Pandemic Unemployment Assistance, Federal Pandemic Unemployment Compensation, Mixed Earners Unemployment Compensation, and Pandemic Emergency Unemployment Compensation.",
+      "Finally, the bill makes technical corrections and other changes to various retirement plan provisions enacted in the SECURE 2.0 Act of 2022, including changes to the mandatory automatic enrollment requirement, the age for required minimum distributions, and catch-up contribution requirements."
      ],
      "steps": {
       "Introduced": "2026-12-11",
-      "Committee": "2026-12-11"
+      "Committee": "2026-12-11",
+      "Floor vote (first chamber)": "2026-12-14"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/house-bill/11373/text",
@@ -4297,7 +4339,13 @@
       "R": 1,
       "I": 0
      },
-     "official": "SECURE 2.0 Technical Corrections Act of 2026"
+     "official": "SECURE 2.0 Technical Corrections Act of 2026",
+     "whatFromCRS": true,
+     "votes": [
+      "h2026-357"
+     ],
+     "result": "Passed",
+     "tally": "355-9, House Roll Call 357"
     },
     {
      "id": "s3321",
@@ -4310,12 +4358,17 @@
      "draft": true,
      "congress": 119,
      "what": [
-      "Plain-language summary not written yet. Read the full text link."
+      "FAIR Leave Act or the Fair Access for Individuals to Receive Leave Act This bill eliminates a limitation on the amount of leave that spouses working for the same employer or caring for a servicemember may access under the Family and Medical Leave Act (FMLA).",
+      "Under current law, an eligible individual may access up to 12 weeks of FMLA leave per year, but spouses with the same employer are required to share a total of 12 weeks of FMLA leave per year if the leave is taken for the birth of a child, the placement of a child with the employee for adoption or foster care, or to care for a parent with a serious health condition.",
+      "The bill repeals this limitation, making each spouse eligible for up to 12 weeks of leave per year in these situations.",
+      "Current law also authorizes an eligible individual who is the spouse, child, parent, or designated next of kin of a covered servicemember (e.g., a servicemember undergoing medical treatment) to access up to 26 weeks of FMLA leave per year to care for the servicemember.",
+      "The bill eliminates the requirement that spouses accessing leave for this purpose share 26 weeks, making each spouse eligible for up to 26 weeks of leave per year when the leave is used to care for a covered servicemember."
      ],
      "steps": {
       "Introduced": "2025-12-03",
       "Committee": "2025-12-03",
-      "Floor vote (first chamber)": "2026-11-19"
+      "Floor vote (first chamber)": "2026-11-19",
+      "Second chamber": "2026-12-14"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/senate-bill/3321/text",
@@ -4330,7 +4383,8 @@
       "R": 0,
       "I": 0
      },
-     "official": "FAIR Leave Act"
+     "official": "FAIR Leave Act",
+     "whatFromCRS": true
     },
     {
      "id": "hr11333",
@@ -4343,11 +4397,14 @@
      "draft": true,
      "congress": 119,
      "what": [
-      "Plain-language summary not written yet. Read the full text link."
+      "Registration Review of Glyphosate Act of 2026 This bill requires the Environmental Protection Agency (EPA) to complete the pesticide registration review of glyphosate not later than December 31, 2027.",
+      "Under the Federal Insecticide, Fungicide, and Rodenticide Act (FIFRA), the EPA is required to initially and periodically review the registration of pesticides to ensure the pesticides can carry out the intended functions without creating unreasonable adverse effects to human health and the environment.",
+      "Glyphosate is a broad-spectrum herbicide that targets a growth enzyme in plants and is generally used to control weeds in a range of agricultural crops."
      ],
      "steps": {
       "Introduced": "2026-12-10",
-      "Committee": "2026-12-10"
+      "Committee": "2026-12-10",
+      "Floor vote (first chamber)": "2026-12-14"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/house-bill/11333/text",
@@ -4362,7 +4419,8 @@
       "R": 0,
       "I": 0
      },
-     "official": "Registration Review of Glyphosate Act of 2026"
+     "official": "Registration Review of Glyphosate Act of 2026",
+     "whatFromCRS": true
     },
     {
      "id": "hr2385",
@@ -4383,7 +4441,9 @@
      ],
      "steps": {
       "Introduced": "2025-03-26",
-      "Committee": "2025-03-26"
+      "Committee": "2025-03-26",
+      "Floor vote (first chamber)": "2026-12-14",
+      "Reported": "2026-12-14"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/house-bill/2385/text",
@@ -4420,7 +4480,8 @@
       "Committee": "2025-03-24",
       "Reported": "2025-09-15",
       "Floor vote (first chamber)": "2025-12-09",
-      "Second chamber": "2026-12-10"
+      "Second chamber": "2026-12-10",
+      "Conference / ping-pong": "2026-12-14"
      },
      "cbo": [
       {
@@ -4449,7 +4510,7 @@
      "id": "s4668",
      "ch": "House",
      "num": "S. 4668",
-     "day": "TBD",
+     "day": "Tue",
      "proc": "Rule",
      "title": "Protect College Sports Act of 2026",
      "plain": "Protect College Sports Act of 2026",
@@ -4467,7 +4528,8 @@
       "Committee": "2026-06-02",
       "Reported": "2026-06-24",
       "Floor vote (first chamber)": "2026-09-17",
-      "Rule (House)": "2026-12-09"
+      "Rule (House)": "2026-12-09",
+      "Second chamber": "2026-12-15"
      },
      "cbo": [
       {
@@ -4489,7 +4551,13 @@
       "I": 0
      },
      "official": "Protect College Sports Act of 2026",
-     "whatFromCRS": true
+     "whatFromCRS": true,
+     "votes": [
+      "h2026-363",
+      "h2026-364"
+     ],
+     "result": "Passed",
+     "tally": "218-205, House Roll Call 364"
     },
     {
      "id": "hr11244",
@@ -4564,6 +4632,473 @@
      },
      "official": "Foreign Intelligence Accountability Act",
      "whatFromCRS": true
+    },
+    {
+     "id": "hr11346",
+     "ch": "House",
+     "num": "H.R. 11346",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "D.C. Violent Crime Accountability Act",
+     "plain": "D.C. Violent Crime Accountability Act",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Plain-language summary not written yet. Read the full text link."
+     ],
+     "steps": {
+      "Introduced": "2026-12-10",
+      "Committee": "2026-12-10"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/11346/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11346.xml",
+     "sp": [
+      "Brandon Gill",
+      "R",
+      "TX-26"
+     ],
+     "co": {
+      "D": 0,
+      "R": 0,
+      "I": 0
+     },
+     "official": "To amend the definition of youth offender in the District of Columbia, and for other purposes."
+    },
+    {
+     "id": "hr6703-sa",
+     "ch": "House",
+     "num": "H.R. 6703 (Senate amendment)",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "America the Beautiful Act",
+     "plain": "America the Beautiful Act",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Plain-language summary not written yet. Read the full text link."
+     ],
+     "steps": {
+      "Introduced": "2025-12-15",
+      "Committee": "2025-12-15",
+      "Floor vote (first chamber)": "2025-12-17",
+      "Rule (House)": "2025-12-17",
+      "Second chamber": "2026-12-15"
+     },
+     "cbo": [
+      {
+       "t": "Estimated Budgetary Effects of H.R. 6703, the Lower Health Care Premiums for All Americans Act",
+       "d": "2025-12-16",
+       "u": "https://www.cbo.gov/publication/61959"
+      }
+     ],
+     "motion": "Motion to concur in the Senate amendment",
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/6703/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6703.xml",
+     "sp": [
+      "Mariannette Miller-Meeks",
+      "R",
+      "IA-1"
+     ],
+     "co": {
+      "D": 0,
+      "R": 0,
+      "I": 0
+     },
+     "official": "America the Beautiful Act"
+    },
+    {
+     "id": "hr9237-sa",
+     "ch": "House",
+     "num": "H.R. 9237 (Senate amendment)",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Major Richard Star Take Care of America’s Veterans Act",
+     "plain": "Major Richard Star Take Care of America’s Veterans Act",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Take Care of America's Veterans Act This bill addresses veterans’ benefits, health care, counseling, Department of Veterans Affairs (VA) personnel, VA infrastructure, and the Veterans Community Care Program (VCCP).",
+      "The bill modifies various compensation programs for veterans, including by (1) allowing concurrent receipt of disability compensation and military retired pay for certain retirees with a combat-related disability, (2) extending entitlement for various benefits and services to remarried surviving spouses, (3) increasing the rate of dependency and indemnity compensation, and (4) establishing a supplemental monthly allowance for certain disabled veterans.",
+      "The bill also addresses VA education and training benefits, including by (1) modifying which independent study programs are covered under veterans’ educational assistance benefits, (2) requiring Transition Assistance Program counseling to include a presentation about VA benefits, and (3) increasing the housing allowance rate for individuals pursuing apprenticeships.",
+      "The bill revises health care provisions, including by (1) expanding support and assistance provided to family caregivers, (2) extending the Staff Sergeant Parker Gordon Fox Suicide Prevention Grant Program, and (3) expanding the scope of VA mental health research.",
+      "Among other elements, the bill revises VA disability ratings for sleep apnea and tinnitus; expands eligibility for a memorial headstone or marker for the spouse, surviving spouse, child, or dependent of a veteran or member of the Armed Forces; addresses the administration of the VCCP and codifies the eligibility standards; establishes a standardized screening process for priority or routine admission to certain mental health care programs; and addresses VA personnel, hiring, and infrastructure matters."
+     ],
+     "steps": {
+      "Introduced": "2026-06-10",
+      "Committee": "2026-06-10",
+      "Rule (House)": "2026-06-23",
+      "Floor vote (first chamber)": "2026-11-11",
+      "Second chamber": "2026-12-11"
+     },
+     "cbo": [],
+     "motion": "Motion to concur in the Senate amendment",
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/9237/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9237.xml",
+     "sp": [
+      "Mike Bost",
+      "R",
+      "IL-12"
+     ],
+     "co": {
+      "D": 0,
+      "R": 30,
+      "I": 0
+     },
+     "official": "Major Richard Star Take Care of America’s Veterans Act",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr7273",
+     "ch": "House",
+     "num": "H.R. 7273",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "NASA Reauthorization Act of 2026, as amended",
+     "plain": "NASA Reauthorization Act of 2026, as amended",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.",
+      "NASA Authorization Act of 2026 This bill reauthorizes through FY2027 the programs and activities of the National Aeronautics and Space Administration (NASA).",
+      "The bill also directs NASA to continue planning for the eventual deorbit of the International Space Station (ISS) and to continue lunar and Mars exploration missions.",
+      "For example, the bill explicitly requires NASA to maintain the capability for a continuous U.S. human presence in low-Earth orbit through FY2032.",
+      "( Low-Earth orbit encompasses orbits that are relatively close to Earth, at a maximum altitude of approximately 2,000 kilometers.) NASA must continue flights to the ISS, which sits in low-Earth orbit, to support the health and safety of ISS crew and make productive use of the station while it is operational."
+     ],
+     "steps": {
+      "Introduced": "2026-01-30",
+      "Committee": "2026-01-30"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/7273/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7273.xml",
+     "sp": [
+      "Brian Babin",
+      "R",
+      "TX-36"
+     ],
+     "co": {
+      "D": 2,
+      "R": 1,
+      "I": 0
+     },
+     "official": "NASA Reauthorization Act of 2026",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr7613-sa",
+     "ch": "House",
+     "num": "H.R. 7613 (Senate amendment)",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "ROTOR Act",
+     "plain": "ROTOR Act",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Rotorcraft Operations Transparency and Oversight Reform Act or the ROTOR Act This bill strengthens aviation safety requirements for aircraft tracking and communication using Automatic Dependent Surveillance-Broadcast (ADS-B) technology and expands federal oversight.",
+      "As background, ADS-B Out broadcasts aircraft information, such as location, while ADS-B In receives information, such as traffic and weather data, among aircraft and air traffic control (ATC).",
+      "The bill requires the Department of Defense (DOD) and the Department of Transportation (DOT) to enter into an agreement to require the use of ADS-B Out as the default practice for DOD helicopters operating in the national airspace, with an exception for sensitive government missions.",
+      "The bill also limits which flights may qualify under the exception as sensitive government missions (e.g., not training flights).",
+      "For DOD helicopters conducting sensitive government missions that are exempt from ADS-B Out transmission requirements, DOD must coordinate with DOT to conduct a safety risk assessment and implement appropriate mitigations."
+     ],
+     "steps": {
+      "Introduced": "2026-02-20",
+      "Committee": "2026-02-20",
+      "Reported": "2026-04-09",
+      "Floor vote (first chamber)": "2026-04-14",
+      "Second chamber": "2026-12-10"
+     },
+     "cbo": [
+      {
+       "t": "H.R. 7613, ALERT Act",
+       "d": "2026-04-14",
+       "u": "https://www.cbo.gov/publication/62318"
+      },
+      {
+       "t": "H.R. 7613, ALERT Act",
+       "d": "2026-04-14",
+       "u": "https://www.cbo.gov/publication/62336"
+      }
+     ],
+     "motion": "Motion to concur in the Senate amendment",
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/7613/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7613.xml",
+     "sp": [
+      "Sam Graves",
+      "R",
+      "MO-6"
+     ],
+     "co": {
+      "D": 37,
+      "R": 50,
+      "I": 0
+     },
+     "official": "ROTOR Act",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr11424",
+     "ch": "House",
+     "num": "H.R. 11424",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Water Resources Development Act of 2026",
+     "plain": "Water Resources Development Act of 2026",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Plain-language summary not written yet. Read the full text link."
+     ],
+     "steps": {
+      "Introduced": "2026-12-15",
+      "Committee": "2026-12-15"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/11424/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11424.xml",
+     "sp": [
+      "Sam Graves",
+      "R",
+      "MO-6"
+     ],
+     "co": {
+      "D": 2,
+      "R": 1,
+      "I": 0
+     },
+     "official": "Sam Graves Water Resources Development Act of 2026"
+    },
+    {
+     "id": "s5985",
+     "ch": "House",
+     "num": "S. 5985",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Export Import Bank Reauthorization of 2027",
+     "plain": "Export Import Bank Reauthorization of 2027",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Plain-language summary not written yet. Read the full text link."
+     ],
+     "steps": {},
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/5985/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5985.xml"
+    },
+    {
+     "id": "hres1698",
+     "ch": "House",
+     "num": "H.Res. 1698",
+     "day": "Tue",
+     "proc": "Rule",
+     "title": "Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
+     "plain": "Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Plain-language summary not written yet. Read the full text link."
+     ],
+     "steps": {
+      "Introduced": "2026-12-14",
+      "Floor vote (first chamber)": "2026-12-15"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-resolution/1698/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1698.xml",
+     "sp": [
+      "Brian Jack",
+      "R",
+      "GA-3"
+     ],
+     "co": {
+      "D": 0,
+      "R": 0,
+      "I": 0
+     },
+     "official": "Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
+     "votes": [
+      "h2026-360",
+      "h2026-361"
+     ],
+     "result": "Passed",
+     "tally": "213-211, House Roll Call 361"
+    },
+    {
+     "id": "hres1699-sa",
+     "ch": "House",
+     "num": "H.Res. 1699 (Senate amendment)",
+     "day": "Tue",
+     "proc": "Rule",
+     "title": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes, and providing for disposition of the Senate amendment to the bill (H.R. 2306) to reauthorize the Adams Memorial Commission, and for other purposes.",
+     "plain": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes, and providing for disposition of the Senate amendment to the bill (H.R. 2306) to reauthorize the Adams Memorial Commission, and for other purposes.",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Plain-language summary not written yet. Read the full text link."
+     ],
+     "steps": {
+      "Introduced": "2026-12-14",
+      "Floor vote (first chamber)": "2026-12-15"
+     },
+     "cbo": [],
+     "motion": "Motion to concur in the Senate amendment",
+     "text": "https://www.congress.gov/bill/119th-congress/house-resolution/1699/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1699.xml",
+     "sp": [
+      "Austin Scott",
+      "R",
+      "GA-8"
+     ],
+     "co": {
+      "D": 0,
+      "R": 0,
+      "I": 0
+     },
+     "official": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes, and providing for disposition of the Senate amendment to the bill (H.R. 2306) to reauthorize the Adams Memorial Commission, and for other purposes.",
+     "votes": [
+      "h2026-358",
+      "h2026-359"
+     ],
+     "result": "Failed",
+     "tally": "212-216, House Roll Call 359"
+    },
+    {
+     "id": "hres1700",
+     "ch": "House",
+     "num": "H.Res. 1700",
+     "day": "TBD",
+     "proc": "Rule",
+     "title": "Providing for consideration of the bill (H.R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes.",
+     "plain": "Providing for consideration of the bill (H.R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes.",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Plain-language summary not written yet. Read the full text link."
+     ],
+     "steps": {
+      "Introduced": "2026-12-14"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-resolution/1700/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1700.xml",
+     "sp": [
+      "Austin Scott",
+      "R",
+      "GA-8"
+     ],
+     "co": {
+      "D": 0,
+      "R": 0,
+      "I": 0
+     },
+     "official": "Providing for consideration of the bill (H.R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes."
+    },
+    {
+     "id": "hr11270",
+     "ch": "Senate",
+     "num": "H.R. 11270",
+     "nom": false,
+     "day": "Mon",
+     "proc": "Passage",
+     "title": "A bill to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.",
+     "plain": "Motion to Invoke Cloture: Motion to Proceed to H.R. 11270",
+     "draft": true,
+     "what": [
+      "Farm, Food, and National Security Act of 2026 This bill (commonly known as the farm bill) reauthorizes through FY2031 and modifies Department of Agriculture programs that address commodity support, conservation, trade and international food aid, nutrition assistance, farm credit, rural development, research and extension activities, forestry, energy, horticulture, crop insurance, livestock and other animals, and foreign investments in U.S. agricultural land.",
+      "The bill also delays by two years the Supplemental Nutrition Assistance Program (SNAP) requirement that states contribute a set percentage of SNAP benefit costs based on their payment error rate, allows for the year-round sale of E15 (an ethanol and gasoline fuel blend) and modifies the Renewable Fuel Standard, and reinstates mandatory country-of-origin labeling (COOL) for certain beef sold in U.S. retail stores."
+     ],
+     "steps": {
+      "Introduced": "2026-12-09",
+      "Rule (House)": "2026-12-09",
+      "Committee": "2026-12-09",
+      "Floor vote (first chamber)": "2026-12-10",
+      "Second chamber": "2026-12-15"
+     },
+     "cbo": [],
+     "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00307.xml",
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/11270/text",
+     "sp": [
+      "Glenn Thompson",
+      "R",
+      "PA-15"
+     ],
+     "co": {
+      "D": 1,
+      "R": 0,
+      "I": 0
+     },
+     "official": "Farm, Food, and National Security Act of 2026",
+     "whatFromCRS": true,
+     "votes": [
+      "s1192-307"
+     ]
+    },
+    {
+     "id": "pn1478",
+     "ch": "Senate",
+     "num": "PN1478",
+     "nom": true,
+     "day": "Tue",
+     "proc": "Nomination",
+     "title": "James Cody Hiland, of Arkansas, to be United States Circuit Judge for the Eighth Circuit",
+     "plain": "Confirmation: James Cody Hiland, of Arkansas, to be U.S. Circuit Judge for the Eighth Circuit",
+     "draft": true,
+     "what": [
+      "Plain-language summary not written yet. See the official record."
+     ],
+     "steps": {},
+     "cbo": [],
+     "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00308.xml",
+     "votes": [
+      "s1192-308"
+     ],
+     "result": "Confirmed",
+     "tally": "51-47, Senate Roll Call 308"
+    },
+    {
+     "id": "pn1272-2",
+     "ch": "Senate",
+     "num": "PN1272-2",
+     "nom": true,
+     "day": "Wed",
+     "proc": "Nomination",
+     "title": "Philip Axt, of North Dakota, to be United States District Judge for the District of North Dakota",
+     "plain": "Motion to Invoke Cloture: Philip Axt to be U.S. District Judge for the District of North Dakota",
+     "draft": true,
+     "what": [
+      "Plain-language summary not written yet. See the official record."
+     ],
+     "steps": {},
+     "cbo": [],
+     "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00309.xml",
+     "votes": [
+      "s1192-309",
+      "s1192-310"
+     ],
+     "result": "Confirmed",
+     "tally": "51-47, Senate Roll Call 310"
+    },
+    {
+     "id": "pn1272-1",
+     "ch": "Senate",
+     "num": "PN1272-1",
+     "nom": true,
+     "day": "Wed",
+     "proc": "Nomination",
+     "title": "Samuel D. Adkisson, of Tennessee, to be United States District Judge for the Eastern District of Tennessee",
+     "plain": "Motion to Invoke Cloture: Samuel D. Adkinsson to be U.S. District Judge for the Eastern District of Tennessee",
+     "draft": true,
+     "what": [
+      "Plain-language summary not written yet. See the official record."
+     ],
+     "steps": {},
+     "cbo": [],
+     "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00311.xml",
+     "votes": [
+      "s1192-311"
+     ]
     }
    ],
    "scheduleSrc": "https://docs.house.gov/billsthisweek/20261214/20261214.xml"
@@ -5139,6 +5674,281 @@
    "docTitle": "A bill to prohibit discrimination on the basis of mental or physical disability in cases of organ transplants.",
    "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00303.xml",
    "item": "hr1520"
+  },
+  "h2026-364": {
+   "ch": "House",
+   "num": "Roll Call 364",
+   "date": "2026-12-15",
+   "time": "8:38 p.m.",
+   "q": "On Passage: S 4668",
+   "type": "Passage",
+   "threshold": "Simple majority (1/2)",
+   "result": "Passed",
+   "tally": [
+    218,
+    205,
+    0,
+    9
+   ],
+   "legis": "S 4668",
+   "src": "https://clerk.house.gov/evs/2026/roll364.xml",
+   "item": "s4668"
+  },
+  "h2026-363": {
+   "ch": "House",
+   "num": "Roll Call 363",
+   "date": "2026-12-15",
+   "time": "8:32 p.m.",
+   "q": "On Motion to Commit: S 4668",
+   "type": "On Motion to Commit",
+   "threshold": "Simple majority (1/2)",
+   "result": "Failed",
+   "tally": [
+    208,
+    209,
+    0,
+    14
+   ],
+   "legis": "S 4668",
+   "src": "https://clerk.house.gov/evs/2026/roll363.xml",
+   "item": "s4668"
+  },
+  "h2026-362": {
+   "ch": "House",
+   "num": "Roll Call 362",
+   "date": "2026-12-15",
+   "time": "5:17 p.m.",
+   "q": "On Motion to Suspend the Rules and Agree, as Amended: H RES 1696",
+   "type": "Suspension",
+   "threshold": "Two-thirds (2/3)",
+   "result": "Failed",
+   "tally": [
+    220,
+    202,
+    0,
+    9
+   ],
+   "legis": "H RES 1696",
+   "src": "https://clerk.house.gov/evs/2026/roll362.xml",
+   "item": "hres1696"
+  },
+  "h2026-361": {
+   "ch": "House",
+   "num": "Roll Call 361",
+   "date": "2026-12-15",
+   "time": "5:08 p.m.",
+   "q": "On Agreeing to the Resolution: H RES 1698",
+   "type": "Adopt resolution",
+   "threshold": "Simple majority (1/2)",
+   "result": "Passed",
+   "tally": [
+    213,
+    211,
+    0,
+    8
+   ],
+   "legis": "H RES 1698",
+   "src": "https://clerk.house.gov/evs/2026/roll361.xml",
+   "item": "hres1698"
+  },
+  "h2026-360": {
+   "ch": "House",
+   "num": "Roll Call 360",
+   "date": "2026-12-15",
+   "time": "5:00 p.m.",
+   "q": "On Ordering the Previous Question: H RES 1698",
+   "type": "Previous question",
+   "threshold": "Simple majority (1/2)",
+   "result": "Passed",
+   "tally": [
+    212,
+    211,
+    0,
+    9
+   ],
+   "legis": "H RES 1698",
+   "src": "https://clerk.house.gov/evs/2026/roll360.xml",
+   "item": "hres1698"
+  },
+  "h2026-359": {
+   "ch": "House",
+   "num": "Roll Call 359",
+   "date": "2026-12-15",
+   "time": "4:54 p.m.",
+   "q": "On Agreeing to the Resolution: H RES 1699",
+   "type": "Adopt resolution",
+   "threshold": "Simple majority (1/2)",
+   "result": "Failed",
+   "tally": [
+    212,
+    216,
+    0,
+    4
+   ],
+   "legis": "H RES 1699",
+   "src": "https://clerk.house.gov/evs/2026/roll359.xml",
+   "item": "hres1699-sa"
+  },
+  "h2026-358": {
+   "ch": "House",
+   "num": "Roll Call 358",
+   "date": "2026-12-15",
+   "time": "4:15 p.m.",
+   "q": "On Ordering the Previous Question: H RES 1699",
+   "type": "Previous question",
+   "threshold": "Simple majority (1/2)",
+   "result": "Passed",
+   "tally": [
+    213,
+    210,
+    0,
+    9
+   ],
+   "legis": "H RES 1699",
+   "src": "https://clerk.house.gov/evs/2026/roll358.xml",
+   "item": "hres1699-sa"
+  },
+  "h2026-357": {
+   "ch": "House",
+   "num": "Roll Call 357",
+   "date": "2026-12-14",
+   "time": "7:07 p.m.",
+   "q": "On Motion to Suspend the Rules and Pass, as Amended: H R 11373",
+   "type": "Suspension",
+   "threshold": "Two-thirds (2/3)",
+   "result": "Passed",
+   "tally": [
+    355,
+    9,
+    0,
+    67
+   ],
+   "legis": "H R 11373",
+   "src": "https://clerk.house.gov/evs/2026/roll357.xml",
+   "item": "hr11373"
+  },
+  "h2026-356": {
+   "ch": "House",
+   "num": "Roll Call 356",
+   "date": "2026-12-14",
+   "time": "6:59 p.m.",
+   "q": "On Motion to Suspend the Rules and Agree: H RES 1697",
+   "type": "Suspension",
+   "threshold": "Two-thirds (2/3)",
+   "result": "Passed",
+   "tally": [
+    358,
+    6,
+    0,
+    67
+   ],
+   "legis": "H RES 1697",
+   "src": "https://clerk.house.gov/evs/2026/roll356.xml"
+  },
+  "s1192-311": {
+   "ch": "Senate",
+   "num": "Roll Call 311",
+   "date": "2026-12-16",
+   "time": "3:01 p.m.",
+   "q": "Motion to Invoke Cloture: Samuel D. Adkinsson to be U.S. District Judge for the Eastern District of Tennessee",
+   "type": "Cloture",
+   "threshold": "Simple majority (1/2)",
+   "result": "Cloture Motion Agreed to",
+   "tally": [
+    51,
+    47,
+    0,
+    2
+   ],
+   "legis": "PN1272-1",
+   "docType": "PN",
+   "docTitle": "Samuel D. Adkisson, of Tennessee, to be United States District Judge for the Eastern District of Tennessee",
+   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00311.xml",
+   "item": "pn1272-1"
+  },
+  "s1192-310": {
+   "ch": "Senate",
+   "num": "Roll Call 310",
+   "date": "2026-12-16",
+   "time": "2:21 p.m.",
+   "q": "Confirmation: Philip Axt, of North Dakota, to be U.S. District Judge for the District of North Dakota",
+   "type": "Confirmation",
+   "threshold": "Simple majority (1/2)",
+   "result": "Nomination Confirmed",
+   "tally": [
+    51,
+    47,
+    0,
+    2
+   ],
+   "legis": "PN1272-2",
+   "docType": "PN",
+   "docTitle": "Philip Axt, of North Dakota, to be United States District Judge for the District of North Dakota",
+   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00310.xml",
+   "item": "pn1272-2"
+  },
+  "s1192-309": {
+   "ch": "Senate",
+   "num": "Roll Call 309",
+   "date": "2026-12-16",
+   "time": "11:36 a.m.",
+   "q": "Motion to Invoke Cloture: Philip Axt to be U.S. District Judge for the District of North Dakota",
+   "type": "Cloture",
+   "threshold": "Simple majority (1/2)",
+   "result": "Cloture Motion Agreed to",
+   "tally": [
+    49,
+    47,
+    0,
+    4
+   ],
+   "legis": "PN1272-2",
+   "docType": "PN",
+   "docTitle": "Philip Axt, of North Dakota, to be United States District Judge for the District of North Dakota",
+   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00309.xml",
+   "item": "pn1272-2"
+  },
+  "s1192-308": {
+   "ch": "Senate",
+   "num": "Roll Call 308",
+   "date": "2026-12-15",
+   "time": "11:46 a.m.",
+   "q": "Confirmation: James Cody Hiland, of Arkansas, to be U.S. Circuit Judge for the Eighth Circuit",
+   "type": "Confirmation",
+   "threshold": "Simple majority (1/2)",
+   "result": "Nomination Confirmed",
+   "tally": [
+    51,
+    47,
+    0,
+    2
+   ],
+   "legis": "PN1478",
+   "docType": "PN",
+   "docTitle": "James Cody Hiland, of Arkansas, to be United States Circuit Judge for the Eighth Circuit",
+   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00308.xml",
+   "item": "pn1478"
+  },
+  "s1192-307": {
+   "ch": "Senate",
+   "num": "Roll Call 307",
+   "date": "2026-12-14",
+   "time": "5:22 p.m.",
+   "q": "Motion to Invoke Cloture: Motion to Proceed to H.R. 11270",
+   "type": "Cloture",
+   "threshold": "Three-fifths (3/5)",
+   "result": "Cloture on the Motion to Proceed Agreed to",
+   "tally": [
+    83,
+    6,
+    0,
+    11
+   ],
+   "legis": "H.R. 11270",
+   "docType": "H.R.",
+   "docTitle": "A bill to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.",
+   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00307.xml",
+   "item": "hr11270"
   }
  },
  "reasons": {},
@@ -5159,7 +5969,7 @@
   "House member lookup by district is not available until a House roll call is loaded."
  ],
  "meta": {
-  "houseLastRoll": 355,
+  "houseLastRoll": 364,
   "houseYear": 2026
  },
  "rosters": {
@@ -5218,6 +6028,11 @@
     "Britt",
     "R",
     "AL"
+   ],
+   [
+    "Brown",
+    "D",
+    "OH"
    ],
    [
     "Budd",
@@ -5373,11 +6188,6 @@
     "Hoeven",
     "R",
     "ND"
-   ],
-   [
-    "Husted",
-    "R",
-    "OH"
    ],
    [
     "Hyde-Smith",
@@ -8735,25 +9545,16 @@
   ]
  },
  "log": [
-  "Added House item H.R. 11321.",
-  "Added House item S. 1759.",
-  "Added House item H.Res. 1696.",
-  "Added House item H.R. 3334.",
-  "Added House item S. 380.",
-  "Added House item H.R. 11115.",
-  "Added House item S. 3798.",
-  "Added House item H.R. 2306 (Senate amendment).",
-  "Added House item S. 1135.",
-  "Added House item S. 252.",
-  "Added House item S. 3175.",
-  "Added House item S. 1510.",
-  "Added House item H.R. 11373.",
-  "Added House item S. 3321.",
-  "Added House item H.R. 11333.",
-  "Added House item H.R. 2385.",
-  "Added House item H.R. 2290 (Senate amendment).",
-  "Added House item S. 4668.",
-  "Added House item H.R. 11244.",
-  "Added House item H.R. 11245."
+  "Added House item H.R. 11346.",
+  "Added House item H.R. 6703 (Senate amendment).",
+  "Added House item H.R. 9237 (Senate amendment).",
+  "Added House item H.R. 7273.",
+  "Added House item H.R. 7613 (Senate amendment).",
+  "Added House item H.R. 11424.",
+  "Congress.gov has no record for S. 5985.",
+  "Added House item S. 5985.",
+  "Added House item H.Res. 1698.",
+  "Added House item H.Res. 1699 (Senate amendment).",
+  "Added House item H.Res. 1700."
  ]
 }

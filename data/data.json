@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-16T17:32-05:00",
- "asOfLabel": "Wed Dec 16, 2026, 5:32 p.m. ET",
+ "asOf": "2026-12-16T23:52-05:00",
+ "asOfLabel": "Wed Dec 16, 2026, 11:52 p.m. ET",
  "congress": "119th Congress, 2nd Session",
  "weeks": {
   "2026-12-07": {
@@ -4848,7 +4848,11 @@
      "draft": true,
      "congress": 119,
      "what": [
-      "Plain-language summary not written yet. Read the full text link."
+      "Sam Graves Water Resources Development Act of 2026 This bill authorizes or modifies certain water resource infrastructure projects and programs of the U.S.",
+      "Army Corps of Engineers and a variety of programs of the Environmental Protection Agency (EPA).",
+      "It also addresses oversight of public buildings.",
+      "The bill authorizes or modifies various water resources feasibility studies and projects of the Corps of Engineers, such as studies or projects to maintain harbors, make certain waterways more navigable, reduce flood and storm damage, support water supply and storage projects, support dam safety, restore ecosystems and conserve fish and wildlife, address harmful algal blooms, or support other water resources infrastructure.",
+      "The bill also reauthorizes through FY2030 and modifies several drinking water and wastewater infrastructure programs of the EPA, including the clean water and drinking water state revolving funds."
      ],
      "steps": {
       "Introduced": "2026-12-15",
@@ -4867,7 +4871,8 @@
       "R": 1,
       "I": 0
      },
-     "official": "Sam Graves Water Resources Development Act of 2026"
+     "official": "Sam Graves Water Resources Development Act of 2026",
+     "whatFromCRS": true
     },
     {
      "id": "s5985",
@@ -5097,7 +5102,129 @@
      "cbo": [],
      "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00311.xml",
      "votes": [
-      "s1192-311"
+      "s1192-311",
+      "s1192-312"
+     ],
+     "result": "Confirmed",
+     "tally": "50-46, Senate Roll Call 312"
+    },
+    {
+     "id": "s1353",
+     "ch": "House",
+     "num": "S. 1353",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Foreign Intelligence Accountability Act",
+     "plain": "Foreign Intelligence Accountability Act",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "This bill extends through September 30, 2032, the authority to modify the Second Division Memorial located in President’s Park in the District of Columbia.",
+      "Specifically, it extends the authority of the Second Indianhead Division Association, Inc., Scholarship and Memorials Foundation to place additional commemorative elements or engravings on the raised platform or stone work to honor the members of the Second Infantry Division who have given their lives in service to the United States."
+     ],
+     "steps": {
+      "Introduced": "2025-04-08",
+      "Committee": "2025-04-08",
+      "Reported": "2026-07-23",
+      "Floor vote (first chamber)": "2026-11-12"
+     },
+     "cbo": [
+      {
+       "t": "S. 1353, a bill to extend the authority for modifications to the Second Division Memorial in the District of Columbia",
+       "d": "2026-09-25",
+       "u": "https://www.cbo.gov/publication/62801"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/1353/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1353.xml",
+     "sp": [
+      "Lisa Murkowski",
+      "R",
+      "AK"
+     ],
+     "co": {
+      "D": 0,
+      "R": 1,
+      "I": 0
+     },
+     "official": "A bill to extend the authority for modifications to the Second Division Memorial in the District of Columbia.",
+     "whatFromCRS": true
+    },
+    {
+     "id": "s6019",
+     "ch": "House",
+     "num": "S. 6019",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "James T. Woods Community Safety Act",
+     "plain": "James T. Woods Community Safety Act",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Plain-language summary not written yet. Read the full text link."
+     ],
+     "steps": {},
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/senate-bill/6019/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6019.xml"
+    },
+    {
+     "id": "hr8730-sa",
+     "ch": "House",
+     "num": "H.R. 8730 (Senate amendment)",
+     "day": "TBD",
+     "proc": "Suspension",
+     "title": "Connected Vehicle Security Act of 2026",
+     "plain": "Connected Vehicle Security Act of 2026",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced.",
+      "Connected Vehicle Security Act of 2026 This bill prohibits the importation, manufacture, sale, resale, or introduction into U.S. interstate commerce of motor vehicles and related software and vehicle connectivity system hardware components associated with China, Russia, Iran, or North Korea.",
+      "Current regulations administered by the Department of Commerce's Bureau of Industry and Security (BIS) prohibit transactions involving vehicle connectivity system hardware and covered software designed, developed, manufactured, or supplied by persons owned by, controlled by, or subject to the jurisdiction or direction of China or Russia.",
+      "The bill expands the BIS regulatory framework, including by expanding the countries covered by the prohibition to include China, Russia, Iran, and North Korea.",
+      "(Current BIS regulations apply only to China and Russia.) BIS must update its regulations in accordance with the bill."
+     ],
+     "steps": {
+      "Introduced": "2026-05-11",
+      "Committee": "2026-05-11",
+      "Floor vote (first chamber)": "2026-12-09"
+     },
+     "cbo": [],
+     "motion": "Motion to concur in the Senate amendment",
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/8730/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8730.xml",
+     "sp": [
+      "John Moolenaar",
+      "R",
+      "MI-2"
+     ],
+     "co": {
+      "D": 72,
+      "R": 104,
+      "I": 0
+     },
+     "official": "Connected Vehicle Security Act of 2026",
+     "whatFromCRS": true
+    },
+    {
+     "id": "pn1505-2",
+     "ch": "Senate",
+     "num": "PN1505-2",
+     "nom": true,
+     "day": "Wed",
+     "proc": "Nomination",
+     "title": "William Grayson Lambert, of South Carolina, to be United States District Judge for the District of South Carolina",
+     "plain": "Motion to Invoke Cloture: William Grayson Lambert to be U.S. District Judge for the District of South Carolina",
+     "draft": true,
+     "what": [
+      "Plain-language summary not written yet. See the official record."
+     ],
+     "steps": {},
+     "cbo": [],
+     "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00313.xml",
+     "votes": [
+      "s1192-313"
      ]
     }
    ],
@@ -5949,6 +6076,48 @@
    "docTitle": "A bill to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.",
    "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00307.xml",
    "item": "hr11270"
+  },
+  "s1192-313": {
+   "ch": "Senate",
+   "num": "Roll Call 313",
+   "date": "2026-12-16",
+   "time": "6:46 p.m.",
+   "q": "Motion to Invoke Cloture: William Grayson Lambert to be U.S. District Judge for the District of South Carolina",
+   "type": "Cloture",
+   "threshold": "Simple majority (1/2)",
+   "result": "Cloture Motion Agreed to",
+   "tally": [
+    48,
+    46,
+    0,
+    6
+   ],
+   "legis": "PN1505-2",
+   "docType": "PN",
+   "docTitle": "William Grayson Lambert, of South Carolina, to be United States District Judge for the District of South Carolina",
+   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00313.xml",
+   "item": "pn1505-2"
+  },
+  "s1192-312": {
+   "ch": "Senate",
+   "num": "Roll Call 312",
+   "date": "2026-12-16",
+   "time": "5:44 p.m.",
+   "q": "Confirmation: Samuel D. Adkisson, of Tennessee, to be U.S. District Judge for the Eastern District of Tennessee",
+   "type": "Confirmation",
+   "threshold": "Simple majority (1/2)",
+   "result": "Nomination Confirmed",
+   "tally": [
+    50,
+    46,
+    0,
+    4
+   ],
+   "legis": "PN1272-1",
+   "docType": "PN",
+   "docTitle": "Samuel D. Adkisson, of Tennessee, to be United States District Judge for the Eastern District of Tennessee",
+   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00312.xml",
+   "item": "pn1272-1"
   }
  },
  "reasons": {},
@@ -9545,16 +9714,10 @@
   ]
  },
  "log": [
-  "Added House item H.R. 11346.",
-  "Added House item H.R. 6703 (Senate amendment).",
-  "Added House item H.R. 9237 (Senate amendment).",
-  "Added House item H.R. 7273.",
-  "Added House item H.R. 7613 (Senate amendment).",
-  "Added House item H.R. 11424.",
-  "Congress.gov has no record for S. 5985.",
-  "Added House item S. 5985.",
-  "Added House item H.Res. 1698.",
-  "Added House item H.Res. 1699 (Senate amendment).",
-  "Added House item H.Res. 1700."
+  "Added House item S. 1353.",
+  "Congress.gov has no record for S. 6019.",
+  "Added House item S. 6019.",
+  "Added House item H.R. 8730 (Senate amendment).",
+  "Congress.gov has no record for S. 5985."
  ]
 }

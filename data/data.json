@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-16T23:52-05:00",
- "asOfLabel": "Wed Dec 16, 2026, 11:52 p.m. ET",
+ "asOf": "2026-12-17T07:59-05:00",
+ "asOfLabel": "Thu Dec 17, 2026, 7:59 a.m. ET",
  "congress": "119th Congress, 2nd Session",
  "weeks": {
   "2026-12-07": {
@@ -3163,7 +3163,7 @@
      "id": "hr1144",
      "ch": "House",
      "num": "H.R. 1144",
-     "day": "TBD",
+     "day": "Wed",
      "proc": "Suspension",
      "title": "Frederick Douglass Trafficking Victims Prevention and Protection Reauthorization Act of 2025, as amended",
      "plain": "Frederick Douglass Trafficking Victims Prevention and Protection Reauthorization Act of 2025, as amended",
@@ -3200,13 +3200,18 @@
       "I": 0
      },
      "official": "Frederick Douglass Trafficking Victims Prevention and Protection Reauthorization Act of 2025",
-     "whatFromCRS": true
+     "whatFromCRS": true,
+     "votes": [
+      "h2026-369"
+     ],
+     "result": "Passed",
+     "tally": "376-44, House Roll Call 369"
     },
     {
      "id": "hr11158",
      "ch": "House",
      "num": "H.R. 11158",
-     "day": "TBD",
+     "day": "Wed",
      "proc": "Suspension",
      "title": "Unaccompanied Children Protection and Accountability Act",
      "plain": "Unaccompanied Children Protection and Accountability Act",
@@ -3237,7 +3242,12 @@
       "I": 0
      },
      "official": "Unaccompanied Children Protection and Accountability Act",
-     "whatFromCRS": true
+     "whatFromCRS": true,
+     "votes": [
+      "h2026-370"
+     ],
+     "result": "Failed",
+     "tally": "204-213, House Roll Call 370"
     },
     {
      "id": "hr255",
@@ -3277,7 +3287,7 @@
      "id": "hjres152",
      "ch": "House",
      "num": "H.J.Res. 152",
-     "day": "TBD",
+     "day": "Wed",
      "proc": "Suspension",
      "title": "Proposing an amendment to the Constitution of the United States to ensure that only citizens are eligible to vote in Federal elections.",
      "plain": "Proposing an amendment to the Constitution of the United States to ensure that only citizens are eligible to vote in Federal elections.",
@@ -3304,13 +3314,18 @@
       "I": 0
      },
      "official": "Proposing an amendment to the Constitution of the United States to ensure that only citizens are eligible to vote in Federal elections.",
-     "whatFromCRS": true
+     "whatFromCRS": true,
+     "votes": [
+      "h2026-372"
+     ],
+     "result": "Failed",
+     "tally": "250-173, House Roll Call 372"
     },
     {
      "id": "hr4931-sa",
      "ch": "House",
      "num": "H.R. 4931 (Senate amendment)",
-     "day": "TBD",
+     "day": "Wed",
      "proc": "Suspension",
      "title": "National Park System Long-Term Lease Investment Act",
      "plain": "National Park System Long-Term Lease Investment Act",
@@ -3345,7 +3360,12 @@
       "I": 0
      },
      "official": "National Park System Long-Term Lease Investment Act",
-     "whatFromCRS": true
+     "whatFromCRS": true,
+     "votes": [
+      "h2026-373"
+     ],
+     "result": "Failed",
+     "tally": "216-208, House Roll Call 373"
     },
     {
      "id": "hr2317-sa",
@@ -3491,7 +3511,8 @@
       "Introduced": "2025-04-09",
       "Committee": "2025-04-09",
       "Reported": "2026-09-16",
-      "Floor vote (first chamber)": "2026-12-14"
+      "Floor vote (first chamber)": "2026-12-14",
+      "Second chamber": "2026-12-16"
      },
      "cbo": [
       {
@@ -3625,7 +3646,8 @@
       "Introduced": "2025-11-20",
       "Committee": "2025-11-20",
       "Reported": "2026-09-16",
-      "Floor vote (first chamber)": "2026-12-14"
+      "Floor vote (first chamber)": "2026-12-14",
+      "Second chamber": "2026-12-16"
      },
      "cbo": [
       {
@@ -4019,7 +4041,7 @@
      "id": "hr11115",
      "ch": "House",
      "num": "H.R. 11115",
-     "day": "TBD",
+     "day": "Wed",
      "proc": "Suspension",
      "title": "Fuel Freedom Act of 2026, as amended",
      "plain": "Fuel Freedom Act of 2026, as amended",
@@ -4049,7 +4071,12 @@
       "I": 0
      },
      "official": "Fuel Freedom Act of 2026",
-     "whatFromCRS": true
+     "whatFromCRS": true,
+     "votes": [
+      "h2026-371"
+     ],
+     "result": "Failed",
+     "tally": "117-301, House Roll Call 371"
     },
     {
      "id": "s3798",
@@ -4116,7 +4143,8 @@
       "Committee": "2025-03-24",
       "Reported": "2025-10-31",
       "Floor vote (first chamber)": "2025-12-09",
-      "Second chamber": "2026-12-10"
+      "Second chamber": "2026-12-10",
+      "Conference / ping-pong": "2026-12-16"
      },
      "cbo": [
       {
@@ -4324,7 +4352,8 @@
      "steps": {
       "Introduced": "2026-12-11",
       "Committee": "2026-12-11",
-      "Floor vote (first chamber)": "2026-12-14"
+      "Floor vote (first chamber)": "2026-12-14",
+      "Second chamber": "2026-12-16"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/house-bill/11373/text",
@@ -4563,7 +4592,7 @@
      "id": "hr11244",
      "ch": "House",
      "num": "H.R. 11244",
-     "day": "TBD",
+     "day": "Wed",
      "proc": "Rule",
      "title": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
      "plain": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
@@ -4593,7 +4622,12 @@
       "I": 0
      },
      "official": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
-     "whatFromCRS": true
+     "whatFromCRS": true,
+     "votes": [
+      "h2026-366"
+     ],
+     "result": "Failed",
+     "tally": "205-216, House Roll Call 366"
     },
     {
      "id": "hr11245",
@@ -4637,7 +4671,7 @@
      "id": "hr11346",
      "ch": "House",
      "num": "H.R. 11346",
-     "day": "TBD",
+     "day": "Wed",
      "proc": "Suspension",
      "title": "D.C. Violent Crime Accountability Act",
      "plain": "D.C. Violent Crime Accountability Act",
@@ -4663,7 +4697,12 @@
       "R": 0,
       "I": 0
      },
-     "official": "To amend the definition of youth offender in the District of Columbia, and for other purposes."
+     "official": "To amend the definition of youth offender in the District of Columbia, and for other purposes.",
+     "votes": [
+      "h2026-374"
+     ],
+     "result": "Failed",
+     "tally": "217-206, House Roll Call 374"
     },
     {
      "id": "hr6703-sa",
@@ -4711,7 +4750,7 @@
      "id": "hr9237-sa",
      "ch": "House",
      "num": "H.R. 9237 (Senate amendment)",
-     "day": "TBD",
+     "day": "Wed",
      "proc": "Suspension",
      "title": "Major Richard Star Take Care of America’s Veterans Act",
      "plain": "Major Richard Star Take Care of America’s Veterans Act",
@@ -4746,13 +4785,18 @@
       "I": 0
      },
      "official": "Major Richard Star Take Care of America’s Veterans Act",
-     "whatFromCRS": true
+     "whatFromCRS": true,
+     "votes": [
+      "h2026-378"
+     ],
+     "result": "Passed",
+     "tally": "372-51, House Roll Call 378"
     },
     {
      "id": "hr7273",
      "ch": "House",
      "num": "H.R. 7273",
-     "day": "TBD",
+     "day": "Wed",
      "proc": "Suspension",
      "title": "NASA Reauthorization Act of 2026, as amended",
      "plain": "NASA Reauthorization Act of 2026, as amended",
@@ -4767,7 +4811,9 @@
      ],
      "steps": {
       "Introduced": "2026-01-30",
-      "Committee": "2026-01-30"
+      "Committee": "2026-01-30",
+      "Floor vote (first chamber)": "2026-12-16",
+      "Reported": "2026-12-16"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/house-bill/7273/text",
@@ -4783,13 +4829,18 @@
       "I": 0
      },
      "official": "NASA Reauthorization Act of 2026",
-     "whatFromCRS": true
+     "whatFromCRS": true,
+     "votes": [
+      "h2026-377"
+     ],
+     "result": "Passed",
+     "tally": "413-10, House Roll Call 377"
     },
     {
      "id": "hr7613-sa",
      "ch": "House",
      "num": "H.R. 7613 (Senate amendment)",
-     "day": "TBD",
+     "day": "Wed",
      "proc": "Suspension",
      "title": "ROTOR Act",
      "plain": "ROTOR Act",
@@ -4807,7 +4858,8 @@
       "Committee": "2026-02-20",
       "Reported": "2026-04-09",
       "Floor vote (first chamber)": "2026-04-14",
-      "Second chamber": "2026-12-10"
+      "Second chamber": "2026-12-10",
+      "Conference / ping-pong": "2026-12-16"
      },
      "cbo": [
       {
@@ -4835,13 +4887,18 @@
       "I": 0
      },
      "official": "ROTOR Act",
-     "whatFromCRS": true
+     "whatFromCRS": true,
+     "votes": [
+      "h2026-367"
+     ],
+     "result": "Passed",
+     "tally": "413-9, House Roll Call 367"
     },
     {
      "id": "hr11424",
      "ch": "House",
      "num": "H.R. 11424",
-     "day": "TBD",
+     "day": "Wed",
      "proc": "Suspension",
      "title": "Water Resources Development Act of 2026",
      "plain": "Water Resources Development Act of 2026",
@@ -4856,7 +4913,8 @@
      ],
      "steps": {
       "Introduced": "2026-12-15",
-      "Committee": "2026-12-15"
+      "Committee": "2026-12-15",
+      "Floor vote (first chamber)": "2026-12-16"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/house-bill/11424/text",
@@ -4872,7 +4930,12 @@
       "I": 0
      },
      "official": "Sam Graves Water Resources Development Act of 2026",
-     "whatFromCRS": true
+     "whatFromCRS": true,
+     "votes": [
+      "h2026-368"
+     ],
+     "result": "Passed",
+     "tally": "416-4, House Roll Call 368"
     },
     {
      "id": "s5985",
@@ -4887,10 +4950,24 @@
      "what": [
       "Plain-language summary not written yet. Read the full text link."
      ],
-     "steps": {},
+     "steps": {
+      "Introduced": "2026-12-16",
+      "Floor vote (first chamber)": "2026-12-16"
+     },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/senate-bill/5985/text",
-     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5985.xml"
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5985.xml",
+     "sp": [
+      "Tim Scott",
+      "R",
+      "SC"
+     ],
+     "co": {
+      "D": 1,
+      "R": 0,
+      "I": 0
+     },
+     "official": "A bill to extend the authority of the Export-Import Bank of the United States, and for other purposes."
     },
     {
      "id": "hres1698",
@@ -5112,7 +5189,7 @@
      "id": "s1353",
      "ch": "House",
      "num": "S. 1353",
-     "day": "TBD",
+     "day": "Wed",
      "proc": "Suspension",
      "title": "Foreign Intelligence Accountability Act",
      "plain": "Foreign Intelligence Accountability Act",
@@ -5126,7 +5203,8 @@
       "Introduced": "2025-04-08",
       "Committee": "2025-04-08",
       "Reported": "2026-07-23",
-      "Floor vote (first chamber)": "2026-11-12"
+      "Floor vote (first chamber)": "2026-11-12",
+      "Second chamber": "2026-12-16"
      },
      "cbo": [
       {
@@ -5148,13 +5226,18 @@
       "I": 0
      },
      "official": "A bill to extend the authority for modifications to the Second Division Memorial in the District of Columbia.",
-     "whatFromCRS": true
+     "whatFromCRS": true,
+     "votes": [
+      "h2026-365"
+     ],
+     "result": "Passed",
+     "tally": "333-88, House Roll Call 365"
     },
     {
      "id": "s6019",
      "ch": "House",
      "num": "S. 6019",
-     "day": "TBD",
+     "day": "Wed",
      "proc": "Suspension",
      "title": "James T. Woods Community Safety Act",
      "plain": "James T. Woods Community Safety Act",
@@ -5163,10 +5246,30 @@
      "what": [
       "Plain-language summary not written yet. Read the full text link."
      ],
-     "steps": {},
+     "steps": {
+      "Introduced": "2026-12-16",
+      "Floor vote (first chamber)": "2026-12-16",
+      "Second chamber": "2026-12-16"
+     },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/senate-bill/6019/text",
-     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6019.xml"
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6019.xml",
+     "sp": [
+      "Chuck Grassley",
+      "R",
+      "IA"
+     ],
+     "co": {
+      "D": 1,
+      "R": 0,
+      "I": 0
+     },
+     "official": "A bill to prohibit threats to a minor, and for other purposes.",
+     "votes": [
+      "h2026-375"
+     ],
+     "result": "Passed",
+     "tally": "423-0, House Roll Call 375"
     },
     {
      "id": "hr8730-sa",
@@ -5188,7 +5291,8 @@
      "steps": {
       "Introduced": "2026-05-11",
       "Committee": "2026-05-11",
-      "Floor vote (first chamber)": "2026-12-09"
+      "Floor vote (first chamber)": "2026-12-09",
+      "Second chamber": "2026-12-16"
      },
      "cbo": [],
      "motion": "Motion to concur in the Senate amendment",
@@ -5224,8 +5328,11 @@
      "cbo": [],
      "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00313.xml",
      "votes": [
-      "s1192-313"
-     ]
+      "s1192-313",
+      "s1192-314"
+     ],
+     "result": "Confirmed",
+     "tally": "49-41, Senate Roll Call 314"
     }
    ],
    "scheduleSrc": "https://docs.house.gov/billsthisweek/20261214/20261214.xml"
@@ -6118,6 +6225,292 @@
    "docTitle": "Samuel D. Adkisson, of Tennessee, to be United States District Judge for the Eastern District of Tennessee",
    "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00312.xml",
    "item": "pn1272-1"
+  },
+  "h2026-378": {
+   "ch": "House",
+   "num": "Roll Call 378",
+   "date": "2026-12-16",
+   "time": "11:25 p.m.",
+   "q": "On Motion to Suspend the Rules and Concur in the Senate Amendment: H R 9237",
+   "type": "Suspension",
+   "threshold": "Two-thirds (2/3)",
+   "result": "Passed",
+   "tally": [
+    372,
+    51,
+    0,
+    9
+   ],
+   "legis": "H R 9237",
+   "src": "https://clerk.house.gov/evs/2026/roll378.xml",
+   "item": "hr9237-sa"
+  },
+  "h2026-377": {
+   "ch": "House",
+   "num": "Roll Call 377",
+   "date": "2026-12-16",
+   "time": "11:18 p.m.",
+   "q": "On Motion to Suspend the Rules and Pass, as Amended: H R 7273",
+   "type": "Suspension",
+   "threshold": "Two-thirds (2/3)",
+   "result": "Passed",
+   "tally": [
+    413,
+    10,
+    0,
+    9
+   ],
+   "legis": "H R 7273",
+   "src": "https://clerk.house.gov/evs/2026/roll377.xml",
+   "item": "hr7273"
+  },
+  "h2026-376": {
+   "ch": "House",
+   "num": "Roll Call 376",
+   "date": "2026-12-16",
+   "time": "11:15 p.m.",
+   "q": "On Motion to Suspend the Rules and Agree: H RES 1704",
+   "type": "Suspension",
+   "threshold": "Two-thirds (2/3)",
+   "result": "Passed",
+   "tally": [
+    408,
+    15,
+    0,
+    8
+   ],
+   "legis": "H RES 1704",
+   "src": "https://clerk.house.gov/evs/2026/roll376.xml"
+  },
+  "h2026-375": {
+   "ch": "House",
+   "num": "Roll Call 375",
+   "date": "2026-12-16",
+   "time": "11:11 p.m.",
+   "q": "On Motion to Suspend the Rules and Pass: S 6019",
+   "type": "Suspension",
+   "threshold": "Two-thirds (2/3)",
+   "result": "Passed",
+   "tally": [
+    423,
+    0,
+    0,
+    9
+   ],
+   "legis": "S 6019",
+   "src": "https://clerk.house.gov/evs/2026/roll375.xml",
+   "item": "s6019"
+  },
+  "h2026-374": {
+   "ch": "House",
+   "num": "Roll Call 374",
+   "date": "2026-12-16",
+   "time": "11:08 p.m.",
+   "q": "On Motion to Suspend the Rules and Pass: H R 11346",
+   "type": "Suspension",
+   "threshold": "Two-thirds (2/3)",
+   "result": "Failed",
+   "tally": [
+    217,
+    206,
+    0,
+    9
+   ],
+   "legis": "H R 11346",
+   "src": "https://clerk.house.gov/evs/2026/roll374.xml",
+   "item": "hr11346"
+  },
+  "h2026-373": {
+   "ch": "House",
+   "num": "Roll Call 373",
+   "date": "2026-12-16",
+   "time": "11:04 p.m.",
+   "q": "On Motion to Suspend the Rules and Concur in the Senate Amendment: H R 4931",
+   "type": "Suspension",
+   "threshold": "Two-thirds (2/3)",
+   "result": "Failed",
+   "tally": [
+    216,
+    208,
+    0,
+    8
+   ],
+   "legis": "H R 4931",
+   "src": "https://clerk.house.gov/evs/2026/roll373.xml",
+   "item": "hr4931-sa"
+  },
+  "h2026-372": {
+   "ch": "House",
+   "num": "Roll Call 372",
+   "date": "2026-12-16",
+   "time": "11:01 p.m.",
+   "q": "On Motion to Suspend the Rules and Pass: H J RES 152",
+   "type": "Suspension",
+   "threshold": "Two-thirds (2/3)",
+   "result": "Failed",
+   "tally": [
+    250,
+    173,
+    0,
+    9
+   ],
+   "legis": "H J RES 152",
+   "src": "https://clerk.house.gov/evs/2026/roll372.xml",
+   "item": "hjres152"
+  },
+  "h2026-371": {
+   "ch": "House",
+   "num": "Roll Call 371",
+   "date": "2026-12-16",
+   "time": "10:56 p.m.",
+   "q": "On Motion to Suspend the Rules and Pass, as Amended: H R 11115",
+   "type": "Suspension",
+   "threshold": "Two-thirds (2/3)",
+   "result": "Failed",
+   "tally": [
+    117,
+    301,
+    0,
+    13
+   ],
+   "legis": "H R 11115",
+   "src": "https://clerk.house.gov/evs/2026/roll371.xml",
+   "item": "hr11115"
+  },
+  "h2026-370": {
+   "ch": "House",
+   "num": "Roll Call 370",
+   "date": "2026-12-16",
+   "time": "10:52 p.m.",
+   "q": "On Motion to Suspend the Rules and Pass: H R 11158",
+   "type": "Suspension",
+   "threshold": "Two-thirds (2/3)",
+   "result": "Failed",
+   "tally": [
+    204,
+    213,
+    0,
+    15
+   ],
+   "legis": "H R 11158",
+   "src": "https://clerk.house.gov/evs/2026/roll370.xml",
+   "item": "hr11158"
+  },
+  "h2026-369": {
+   "ch": "House",
+   "num": "Roll Call 369",
+   "date": "2026-12-16",
+   "time": "10:49 p.m.",
+   "q": "On Motion to Suspend the Rules and Pass, as Amended: H R 1144",
+   "type": "Suspension",
+   "threshold": "Two-thirds (2/3)",
+   "result": "Passed",
+   "tally": [
+    376,
+    44,
+    0,
+    11
+   ],
+   "legis": "H R 1144",
+   "src": "https://clerk.house.gov/evs/2026/roll369.xml",
+   "item": "hr1144"
+  },
+  "h2026-368": {
+   "ch": "House",
+   "num": "Roll Call 368",
+   "date": "2026-12-16",
+   "time": "10:46 p.m.",
+   "q": "On Motion to Suspend the Rules and Pass, as Amended: H R 11424",
+   "type": "Suspension",
+   "threshold": "Two-thirds (2/3)",
+   "result": "Passed",
+   "tally": [
+    416,
+    4,
+    0,
+    12
+   ],
+   "legis": "H R 11424",
+   "src": "https://clerk.house.gov/evs/2026/roll368.xml",
+   "item": "hr11424"
+  },
+  "h2026-367": {
+   "ch": "House",
+   "num": "Roll Call 367",
+   "date": "2026-12-16",
+   "time": "10:41 p.m.",
+   "q": "On Motion to Suspend the Rules and Concur in the Senate Amendment: H R 7613",
+   "type": "Suspension",
+   "threshold": "Two-thirds (2/3)",
+   "result": "Passed",
+   "tally": [
+    413,
+    9,
+    0,
+    10
+   ],
+   "legis": "H R 7613",
+   "src": "https://clerk.house.gov/evs/2026/roll367.xml",
+   "item": "hr7613-sa"
+  },
+  "h2026-366": {
+   "ch": "House",
+   "num": "Roll Call 366",
+   "date": "2026-12-16",
+   "time": "10:38 p.m.",
+   "q": "On Motion to Suspend the Rules and Pass: H R 11244",
+   "type": "Suspension",
+   "threshold": "Two-thirds (2/3)",
+   "result": "Failed",
+   "tally": [
+    205,
+    216,
+    0,
+    11
+   ],
+   "legis": "H R 11244",
+   "src": "https://clerk.house.gov/evs/2026/roll366.xml",
+   "item": "hr11244"
+  },
+  "h2026-365": {
+   "ch": "House",
+   "num": "Roll Call 365",
+   "date": "2026-12-16",
+   "time": "10:31 p.m.",
+   "q": "On Motion to Suspend the Rules and Pass, as Amended: S 1353",
+   "type": "Suspension",
+   "threshold": "Two-thirds (2/3)",
+   "result": "Passed",
+   "tally": [
+    333,
+    88,
+    0,
+    11
+   ],
+   "legis": "S 1353",
+   "src": "https://clerk.house.gov/evs/2026/roll365.xml",
+   "item": "s1353"
+  },
+  "s1192-314": {
+   "ch": "Senate",
+   "num": "Roll Call 314",
+   "date": "2026-12-16",
+   "time": "9:32 p.m.",
+   "q": "Confirmation: William Grayson Lambert, of South Carolina, to be U.S. District Judge for the District of South Carolina",
+   "type": "Confirmation",
+   "threshold": "Simple majority (1/2)",
+   "result": "Nomination Confirmed",
+   "tally": [
+    49,
+    41,
+    0,
+    10
+   ],
+   "legis": "PN1505-2",
+   "docType": "PN",
+   "docTitle": "William Grayson Lambert, of South Carolina, to be United States District Judge for the District of South Carolina",
+   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00314.xml",
+   "item": "pn1505-2"
   }
  },
  "reasons": {},
@@ -6138,7 +6531,7 @@
   "House member lookup by district is not available until a House roll call is loaded."
  ],
  "meta": {
-  "houseLastRoll": 364,
+  "houseLastRoll": 378,
   "houseYear": 2026
  },
  "rosters": {
@@ -9713,11 +10106,5 @@
    ]
   ]
  },
- "log": [
-  "Added House item S. 1353.",
-  "Congress.gov has no record for S. 6019.",
-  "Added House item S. 6019.",
-  "Added House item H.R. 8730 (Senate amendment).",
-  "Congress.gov has no record for S. 5985."
- ]
+ "log": []
 }

@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-17T07:59-05:00",
- "asOfLabel": "Thu Dec 17, 2026, 7:59 a.m. ET",
+ "asOf": "2026-12-17T23:53-05:00",
+ "asOfLabel": "Thu Dec 17, 2026, 11:53 p.m. ET",
  "congress": "119th Congress, 2nd Session",
  "weeks": {
   "2026-12-07": {
@@ -3046,7 +3046,8 @@
       "Introduced": "2026-03-05",
       "Committee": "2026-03-05",
       "Reported": "2026-07-27",
-      "Floor vote (first chamber)": "2026-09-28"
+      "Floor vote (first chamber)": "2026-09-28",
+      "Second chamber": "2026-12-16"
      },
      "cbo": [
       {
@@ -3090,7 +3091,8 @@
      "steps": {
       "Introduced": "2025-05-08",
       "Committee": "2025-05-08",
-      "Reported": "2026-01-21"
+      "Reported": "2026-01-21",
+      "Floor vote (first chamber)": "2026-12-16"
      },
      "cbo": [
       {
@@ -3135,7 +3137,8 @@
       "Introduced": "2025-05-13",
       "Committee": "2025-05-13",
       "Reported": "2025-10-30",
-      "Floor vote (first chamber)": "2025-12-11"
+      "Floor vote (first chamber)": "2025-12-11",
+      "Second chamber": "2026-12-16"
      },
      "cbo": [
       {
@@ -3178,7 +3181,8 @@
      ],
      "steps": {
       "Introduced": "2025-02-07",
-      "Committee": "2025-02-07"
+      "Committee": "2025-02-07",
+      "Floor vote (first chamber)": "2026-12-16"
      },
      "cbo": [
       {
@@ -3226,7 +3230,8 @@
      ],
      "steps": {
       "Introduced": "2026-11-24",
-      "Committee": "2026-11-24"
+      "Committee": "2026-11-24",
+      "Floor vote (first chamber)": "2026-12-16"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/house-bill/11158/text",
@@ -3298,7 +3303,8 @@
      ],
      "steps": {
       "Introduced": "2026-03-19",
-      "Committee": "2026-03-19"
+      "Committee": "2026-03-19",
+      "Floor vote (first chamber)": "2026-12-16"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/152/text",
@@ -3343,7 +3349,8 @@
       "Committee": "2025-08-08",
       "Reported": "2026-09-10",
       "Floor vote (first chamber)": "2026-09-14",
-      "Second chamber": "2026-12-07"
+      "Second chamber": "2026-12-07",
+      "Conference / ping-pong": "2026-12-16"
      },
      "cbo": [],
      "motion": "Motion to concur in the Senate amendment",
@@ -3389,7 +3396,8 @@
       "Committee": "2025-03-25",
       "Reported": "2026-09-10",
       "Floor vote (first chamber)": "2026-09-14",
-      "Second chamber": "2026-12-03"
+      "Second chamber": "2026-12-03",
+      "Conference / ping-pong": "2026-12-16"
      },
      "cbo": [],
      "motion": "Motion to concur in the Senate amendment",
@@ -3429,7 +3437,8 @@
       "Introduced": "2025-11-19",
       "Committee": "2025-11-19",
       "Reported": "2026-09-23",
-      "Floor vote (first chamber)": "2026-09-29"
+      "Floor vote (first chamber)": "2026-09-29",
+      "Second chamber": "2026-12-16"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/senate-bill/3219/text",
@@ -3466,7 +3475,8 @@
       "Introduced": "2025-07-14",
       "Committee": "2025-07-14",
       "Reported": "2026-07-23",
-      "Floor vote (first chamber)": "2026-09-30"
+      "Floor vote (first chamber)": "2026-09-30",
+      "Second chamber": "2026-12-16"
      },
      "cbo": [
       {
@@ -3728,7 +3738,8 @@
       "Introduced": "2025-07-24",
       "Committee": "2025-07-24",
       "Reported": "2026-09-17",
-      "Floor vote (first chamber)": "2026-09-30"
+      "Floor vote (first chamber)": "2026-09-30",
+      "Second chamber": "2026-12-16"
      },
      "cbo": [
       {
@@ -3769,7 +3780,8 @@
       "Introduced": "2025-09-29",
       "Committee": "2025-09-29",
       "Reported": "2026-09-17",
-      "Floor vote (first chamber)": "2026-09-23"
+      "Floor vote (first chamber)": "2026-09-23",
+      "Second chamber": "2026-12-16"
      },
      "cbo": [
       {
@@ -3813,7 +3825,8 @@
      "steps": {
       "Introduced": "2025-06-04",
       "Committee": "2025-06-04",
-      "Floor vote (first chamber)": "2026-12-08"
+      "Floor vote (first chamber)": "2026-12-08",
+      "Second chamber": "2026-12-16"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/senate-bill/1939/text",
@@ -3974,7 +3987,8 @@
      ],
      "steps": {
       "Introduced": "2025-05-13",
-      "Committee": "2025-05-13"
+      "Committee": "2025-05-13",
+      "Floor vote (first chamber)": "2026-12-16"
      },
      "cbo": [
       {
@@ -4055,7 +4069,8 @@
      ],
      "steps": {
       "Introduced": "2026-11-19",
-      "Committee": "2026-11-19"
+      "Committee": "2026-11-19",
+      "Floor vote (first chamber)": "2026-12-16"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/house-bill/11115/text",
@@ -4099,7 +4114,8 @@
       "Introduced": "2026-02-05",
       "Committee": "2026-02-05",
       "Reported": "2026-03-05",
-      "Floor vote (first chamber)": "2026-09-30"
+      "Floor vote (first chamber)": "2026-09-30",
+      "Second chamber": "2026-12-16"
      },
      "cbo": [
       {
@@ -4187,7 +4203,8 @@
       "Introduced": "2025-03-26",
       "Committee": "2025-03-26",
       "Reported": "2026-07-23",
-      "Floor vote (first chamber)": "2026-11-19"
+      "Floor vote (first chamber)": "2026-11-19",
+      "Second chamber": "2026-12-16"
      },
      "cbo": [
       {
@@ -4606,7 +4623,8 @@
      "steps": {
       "Introduced": "2026-12-08",
       "Committee": "2026-12-08",
-      "Rule (House)": "2026-12-09"
+      "Rule (House)": "2026-12-09",
+      "Floor vote (first chamber)": "2026-12-16"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/house-bill/11244/text",
@@ -4682,7 +4700,8 @@
      ],
      "steps": {
       "Introduced": "2026-12-10",
-      "Committee": "2026-12-10"
+      "Committee": "2026-12-10",
+      "Floor vote (first chamber)": "2026-12-16"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/house-bill/11346/text",
@@ -4715,14 +4734,19 @@
      "draft": true,
      "congress": 119,
      "what": [
-      "Plain-language summary not written yet. Read the full text link."
+      "America the Beautiful Act This bill extends the National Parks and Public Land Legacy Restoration Fund, addresses entrance fees at national parks, increases the micro-purchase threshold, and provides for mineral leasing in Carlsbad, New Mexico, among other provisions.",
+      "Specifically, bill reauthorizes through FY2028 and revises the National Parks and Public Land Legacy Restoration Fund, which supports maintenance and repair projects in national parks and on public lands.",
+      "The bill requires each applicable agency (e.g., the National Park Service) to use at least a specified percentage of funds for deferred maintenance projects that are not related to transportation.",
+      "The bill also reduces from $1.9 billion to $1.8 billion the maximum annual amount deposited into the fund.",
+      "The bill establishes a pilot program under the fund for the Fish and Wildlife Service to undertake outdoor recreation or sportsmen's access projects, which include improving wildlife habitat for hunting and fishing."
      ],
      "steps": {
       "Introduced": "2025-12-15",
       "Committee": "2025-12-15",
       "Floor vote (first chamber)": "2025-12-17",
       "Rule (House)": "2025-12-17",
-      "Second chamber": "2026-12-15"
+      "Second chamber": "2026-12-15",
+      "Conference / ping-pong": "2026-12-16"
      },
      "cbo": [
       {
@@ -4744,7 +4768,8 @@
       "R": 0,
       "I": 0
      },
-     "official": "America the Beautiful Act"
+     "official": "America the Beautiful Act",
+     "whatFromCRS": true
     },
     {
      "id": "hr9237-sa",
@@ -4768,7 +4793,8 @@
       "Committee": "2026-06-10",
       "Rule (House)": "2026-06-23",
       "Floor vote (first chamber)": "2026-11-11",
-      "Second chamber": "2026-12-11"
+      "Second chamber": "2026-12-11",
+      "Conference / ping-pong": "2026-12-16"
      },
      "cbo": [],
      "motion": "Motion to concur in the Senate amendment",
@@ -4952,7 +4978,8 @@
      ],
      "steps": {
       "Introduced": "2026-12-16",
-      "Floor vote (first chamber)": "2026-12-16"
+      "Floor vote (first chamber)": "2026-12-16",
+      "Second chamber": "2026-12-16"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/senate-bill/5985/text",
@@ -5114,7 +5141,8 @@
      "official": "Farm, Food, and National Security Act of 2026",
      "whatFromCRS": true,
      "votes": [
-      "s1192-307"
+      "s1192-307",
+      "s1192-315"
      ]
     },
     {
@@ -5275,7 +5303,7 @@
      "id": "hr8730-sa",
      "ch": "House",
      "num": "H.R. 8730 (Senate amendment)",
-     "day": "TBD",
+     "day": "Thu",
      "proc": "Suspension",
      "title": "Connected Vehicle Security Act of 2026",
      "plain": "Connected Vehicle Security Act of 2026",
@@ -5309,7 +5337,12 @@
       "I": 0
      },
      "official": "Connected Vehicle Security Act of 2026",
-     "whatFromCRS": true
+     "whatFromCRS": true,
+     "votes": [
+      "h2026-380"
+     ],
+     "result": "Passed",
+     "tally": "405-7, House Roll Call 380"
     },
     {
      "id": "pn1505-2",
@@ -6511,6 +6544,84 @@
    "docTitle": "William Grayson Lambert, of South Carolina, to be United States District Judge for the District of South Carolina",
    "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00314.xml",
    "item": "pn1505-2"
+  },
+  "h2026-380": {
+   "ch": "House",
+   "num": "Roll Call 380",
+   "date": "2026-12-17",
+   "time": "10:55 a.m.",
+   "q": "On Motion to Suspend the Rules and Concur in the Senate Amendments: H R 8730",
+   "type": "Suspension",
+   "threshold": "Two-thirds (2/3)",
+   "result": "Passed",
+   "tally": [
+    405,
+    7,
+    1,
+    19
+   ],
+   "legis": "H R 8730",
+   "src": "https://clerk.house.gov/evs/2026/roll380.xml",
+   "item": "hr8730-sa"
+  },
+  "h2026-379": {
+   "ch": "House",
+   "num": "Roll Call 379",
+   "date": "2026-12-17",
+   "time": "10:46 a.m.",
+   "q": "Passage, Objections of the President To The Contrary Notwithstanding: H R 185",
+   "type": "Passage",
+   "threshold": "Two-thirds (2/3)",
+   "result": "Passed",
+   "tally": [
+    415,
+    5,
+    0,
+    12
+   ],
+   "legis": "H R 185",
+   "src": "https://clerk.house.gov/evs/2026/roll379.xml"
+  },
+  "s1192-316": {
+   "ch": "Senate",
+   "num": "Roll Call 316",
+   "date": "2026-12-17",
+   "time": "1:15 p.m.",
+   "q": "Shall the bill H.R. 185 Pass, the Objections of the President of the United States to the Contrary Notwithstanding?",
+   "type": "On Overriding the Veto",
+   "threshold": "Two-thirds (2/3)",
+   "result": "Veto Overridden",
+   "tally": [
+    98,
+    1,
+    0,
+    1
+   ],
+   "legis": "H.R. 185",
+   "docType": "H.R.",
+   "docTitle": "To amend the Epstein Files Transparency Act with respect to enforcement by an attorney general of a State, and for other purposes.",
+   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00316.xml"
+  },
+  "s1192-315": {
+   "ch": "Senate",
+   "num": "Roll Call 315",
+   "date": "2026-12-17",
+   "time": "11:00 a.m.",
+   "q": "Motion to Invoke Cloture: H.R. 11270",
+   "type": "Cloture",
+   "threshold": "Three-fifths (3/5)",
+   "result": "Cloture Motion Agreed to",
+   "tally": [
+    92,
+    7,
+    0,
+    1
+   ],
+   "legis": "H.R. 11270",
+   "docType": "H.R.",
+   "docTitle": "A bill to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.",
+   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00315.xml",
+   "item": "hr11270"
   }
  },
  "reasons": {},
@@ -6531,7 +6642,7 @@
   "House member lookup by district is not available until a House roll call is loaded."
  ],
  "meta": {
-  "houseLastRoll": 378,
+  "houseLastRoll": 380,
   "houseYear": 2026
  },
  "rosters": {

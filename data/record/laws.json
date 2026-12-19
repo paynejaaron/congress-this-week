@@ -3,6 +3,15 @@
  "label": "119th Congress",
  "items": [
   {
+   "law": "119-164",
+   "kind": "Public Law",
+   "t": "HR",
+   "n": "185",
+   "title": "Epstein Files Transparency Act II",
+   "date": "2026-12-17",
+   "origin": "House"
+  },
+  {
    "law": "119-163",
    "kind": "Public Law",
    "t": "HR",

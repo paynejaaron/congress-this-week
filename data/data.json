@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-18T07:59-05:00",
- "asOfLabel": "Fri Dec 18, 2026, 7:59 a.m. ET",
+ "asOf": "2026-12-18T23:46-05:00",
+ "asOfLabel": "Fri Dec 18, 2026, 11:46 p.m. ET",
  "congress": "119th Congress, 2nd Session",
  "weeks": {
   "2026-12-07": {
@@ -5007,7 +5007,7 @@
      "draft": true,
      "congress": 119,
      "what": [
-      "Plain-language summary not written yet. Read the full text link."
+      "This resolution provides for the consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes."
      ],
      "steps": {
       "Introduced": "2026-12-14",
@@ -5032,7 +5032,8 @@
       "h2026-361"
      ],
      "result": "Passed",
-     "tally": "213-211, House Roll Call 361"
+     "tally": "213-211, House Roll Call 361",
+     "whatFromCRS": true
     },
     {
      "id": "hres1699-sa",
@@ -5084,7 +5085,7 @@
      "draft": true,
      "congress": 119,
      "what": [
-      "Plain-language summary not written yet. Read the full text link."
+      "This resolution provides for the consideration of the bill (H.R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes."
      ],
      "steps": {
       "Introduced": "2026-12-14"
@@ -5102,7 +5103,8 @@
       "R": 0,
       "I": 0
      },
-     "official": "Providing for consideration of the bill (H.R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes."
+     "official": "Providing for consideration of the bill (H.R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes.",
+     "whatFromCRS": true
     },
     {
      "id": "hr11270",
@@ -5142,8 +5144,11 @@
      "whatFromCRS": true,
      "votes": [
       "s1192-307",
-      "s1192-315"
-     ]
+      "s1192-315",
+      "s1192-317"
+     ],
+     "result": "Passed",
+     "tally": "88-9, Senate Roll Call 317"
     },
     {
      "id": "pn1478",
@@ -5367,6 +5372,158 @@
      ],
      "result": "Confirmed",
      "tally": "49-41, Senate Roll Call 314"
+    },
+    {
+     "id": "pn937-3",
+     "ch": "Senate",
+     "num": "PN937-3",
+     "nom": true,
+     "day": "Fri",
+     "proc": "Nomination",
+     "title": "Daniel Zimmerman, of North Carolina, to be an Assistant Secretary of Defense; and Arthur Miller, of the District of Columbia, to be an Assistant Secretary of the Navy; and Richard Breckenridge, of New Hampshire, to be an Assistant Secretary of the Navy; and Joseph Weirsky, of Virginia, to be Director of the National Counterterrorism Center, Office of the Director of National Intelligence; and Steven Levine, of Maryland, to be a Member of the Securities and Exchange Commission for a term expiring June 5, 2030; and Kristin N. Johnson, of Michigan, to be a Member of the Securities and Exchange Commission for a term expiring June 5, 2029; and Rebekah Jurata, of California, to be an Assistant Secretary of the Treasury; and Hugo Dante, Jr., of Alabama, to be Director, Office of Financial Research, Department of the Treasury, for a term of six years; and Mark Aesch, of Florida, to be Federal Transit Administrator; and Bernard Michael Desrosiers, of the District of Columbia, to be an Associate Judge of the Superior Court of the District of Columbia for the term of fifteen years; and Eric Sebastian Glover, of the District of Columbia, to be an Associate Judge of the Superior Court of the District of Columbia for the term of fifteen years; and Roman Marian Chaban, of the District of Columbia, to be an Associate Judge of the Superior Court of the District of Columbia for the term of fifteen years; and Fernando Campoamor-Sanchez, of the District of Columbia, to be an Associate Judge of the Superior Court of the District of Columbia for the term of fifteen years; and Robert Steinau, of Maryland, to be Inspector General, National Aeronautics and Space Administration; and Mark Priebe, of Virginia, to be Inspector General, Department of Education; and Maria D'Avanzo, of New York, to be Inspector General, General Services Administration; and Andrew Woodson, of Virginia, to be a Member of the Federal Election Commission for a term expiring April 30, 2031; and Ashley Stow, of Texas, to be a Member of the Federal Election Commission for a term expiring April 30, 2029; and Scott Krueger, of Indiana, to be United States Marshal for the Northern District of Indiana for the term of four years; and Toby Deen, of Colorado, to be an Assistant Secretary of Energy (Hydrocarbons and Geothermal Energy); and Elliott Hulse, of California, to be Chief Executive Officer, Millennium Challenge Corporation; and Scott Bessent, of South Carolina, to be United States Governor of the European Bank for Reconstruction and Development; United States Governor of the Inter-American Development Bank for a term of five years; United States Governor of the International Bank for Reconstruction and Development for a term of five years; and United States Governor of the International Monetary Fund for a term of five years; and Asa Pitt, of the District of Columbia, to be United States Representative to the Organization for the Prohibition of Chemical Weapons, with rank of Ambassador; and Jane Lynch, of North Carolina, to be Ambassador at Large for International Religious Freedom; and Devin Kennington, of California, to be Ambassador to the Federal Republic of Somalia; and Austin Holmes, of Florida, to be Ambassador to the Republic of Haiti; and Matthew Rowland, of the District of Columbia, to be a Commissioner of the Commodity Futures Trading Commission for the remainder of the term expiring April 13, 2028; and Nathan Anonick, of Virginia, to be a Commissioner of the Commodity Futures Trading Commission for a term expiring June 19, 2031; and Jeremy Wiggins, of the District of Columbia, to be an Assistant Secretary of the Treasury; and Matthew Jones, of Virginia, to be an Assistant Secretary of Housing and Urban Development; and Michael Rigas, of Virginia, to be a Member of the Board of Directors of the Export-Import Bank of the United States for a term expiring January 20, 2031; and Michael Rigas, of Virginia, to be a Member of the Board of Directors of the Export-Import Bank of the United States for the remainder of the term expiring January 20, 2027; and David Slade, of Florida, to be First Vice President of the Export-Import Bank of the United States for a term expiring January 20, 2029; and James Lewis Quinn, of Virginia, to be a Judge of the United States Court of Appeals for Veterans Claims for the term of fifteen years; and Daniel F. Rendleman, of Illinois, to be a Judge of the United States Court of Appeals for Veterans Claims for the term of fifteen years; and David M. Jones, of Virginia, to be a Judge of the United States Court of Appeals for Veterans Claims for the term of fifteen years; and Robert R. Fleck, of Pennsylvania, to be a Judge of the United States Court of Appeals for Veterans Claims for the term of fifteen years; and Maria Lopez, of Florida, to be Chairman of the Board of Veterans' Appeals for a term of six years; and Gary Shatswell, of Washington, to be an Assistant Secretary of Veterans Affairs (Information and Technology); and Michael Tierney, of Pennsylvania, to be an Assistant Secretary of Veterans Affairs (Office of Accountability and Whistleblower Protection); and Robert Stebbins, of New York, to be General Counsel for the Department of the Treasury; and Francis Browne, of the District of Columbia, to be an Under Secretary of the Treasury; and Justin Schwab, of the District of Columbia, to be an Assistant Administrator of the Environmental Protection Agency; and Catherine Eschbach, of Texas, to be General Counsel of the Equal Employment Opportunity Commission for a term of four years; and Michael Doyle, of Pennsylvania, to be a Member of the Occupational Safety and Health Review Commission for a term expiring April 27, 2031; and Leslie Becera, of Virginia, to be an Assistant Secretary of Transportation; and Dino LaVerghetta, of Virginia, to be Ambassador to the State of Kuwait; and Paul Watzlavick, of Texas, to be Ambassador to the Republic of Suriname; and Junaid Munir, of Michigan, to be Ambassador to the Republic of Djibouti; and Kimberly Greenwood, of Tennessee, to be Ambassador to Barbados, and to serve concurrently and without additional compensation as Ambassador to the Federation of Saint Kitts and Nevis, Saint Lucia, Antigua and Barbuda, the Commonwealth of Dominica, Grenada, and Saint Vincent and the Grenadines; and Julia Nesheiwat, of Florida, to be Ambassador-at-Large for the Arctic; and Jessica Long, of Virginia, to be Ambassador to the Islamic Republic of Mauritania; and William Flens, of the District of Columbia, to be Ambassador to the Republic of Chad; and Marc Dillard, of Virginia, to be Ambassador to the Republic of Madagascar, and to serve concurrently and without additional compensation as Ambassador to the Union of the Comoros; and Justin Bytheway, of Utah, to be Ambassador to the Kingdom of Tonga; and Nicholas Checker, of Wisconsin, to be Ambassador to the Republic of Rwanda; and Michael Young, of Utah, to be Ambassador to the Republic of Serbia; and Peter Snyder, of Virginia, to be Ambassador to the Republic of Ecuador; and Nick Oberheiden, of Texas, to be Ambassador to the Arab Republic of Egypt; and Keith Noreika, of Pennsylvania, to be Ambassador to the Republic of Lithuania; and Peter McCoy, of South Carolina, to be Ambassador to Montenegro; and Paul Kalmbach, of Ohio, to be Ambassador to the Republic of Paraguay; and Ronald Johnson, of Massachusetts, to be Ambassador to Bosnia and Herzegovina; and Douglas Holder, of Florida, to be Ambassador to the Republic of Bulgaria; and William Grayson, of California, to be Ambassador to the Republic of Indonesia; and Mark Abreu, of Florida, to be Ambassador to the Republic of El Salvador; and James Richard Jackson, of Texas, to be United States Marshal for the Eastern District of Texas for the term of four years; and Christopher Walter Inabinett, of Alabama, to be United States Marshal for the Middle District of Alabama for the term of four years; and James Christopher Edge, of North Carolina, to be United States Marshal for the Western District of North Carolina for the term of four years; and Reid McAlister Creswell, of South Carolina, to be United States Marshal for the District of South Carolina for the term of four years; and Robert Troester, of Oklahoma, to be United States Attorney for the Western District of Oklahoma for the term of four years; and Gretchen C.F. Shappert, of Virginia, to be United States Attorney for the District of Guam and concurrently United States Attorney for the District of the Northern Mariana Islands for the term of four years; and Samuel King Lee, of Tennessee, to be United States Attorney for the Eastern District of Tennessee for the term of four years; and Stephen Husk, of Virginia, to be a Commissioner of the United States Parole Commission for a term of six years; and Jeffrey Ledbetter, of Virginia, to be Inspector General, Department of Housing and Urban Development; and Gregory Ibach, of Nebraska, to be Under Secretary of Agriculture for Trade and Foreign Agricultural Affairs; and James Russell Middleton, of Virginia, to be a Member of the Farm Credit Administration Board, Farm Credit Administration, for a term expiring October 13, 2030; and John Grunewald II, of Oklahoma, to be a Member of the Farm Credit Administration Board, Farm Credit Administration, for a term expiring May 21, 2032; and Carl Bednarski, of Michigan, to be a Member of the Farm Credit Administration Board, Farm Credit Administration, for a term expiring May 21, 2034; and Carl Bednarski, of Michigan, to be a Member of the Farm Credit Administration Board, Farm Credit Administration, for a term expiring May 21, 2028; and Jeffrey Kaufmann, of Iowa, to be a Member of the Board of Directors of the Federal Agricultural Mortgage Corporation; and Loren E. Sweatt, of Virginia, to be a Member of the National Mediation Board for a term expiring July 1, 2029; and Mary Lazare, of Florida, to be Assistant Secretary for Aging, Department of Health and Human Services; and Timothy Westlake, of Wisconsin, to be Assistant Secretary for Mental Health and Substance Use, Department of Health and Human Services; and Nicole Saphier, of New Jersey, to be Medical Director in the Regular Corps of the Public Health Service, subject to qualifications therefor as provided by law and regulations, and to be Surgeon General of the Public Health Service for a term of four years; and Douglas Ralph, of Kentucky, to be a Member of the National Mediation Board for a term expiring July 1, 2028; and Gerard Klomp, of Utah, to be Deputy Secretary of Health and Human Services; and Andrew A. De Mello, of Virginia, to be a Judge of the United States Tax Court for a term of fifteen years; and James Gadwood, of Maryland, to be Chief Counsel for the Internal Revenue Service and an Assistant General Counsel in the Department of the Treasury; and Ge Bai, of Virginia, to be an Assistant Secretary of Health and Human Services; and Jurgen Ryan Soekhoe, of the District of Columbia, to be United States Marshal for the District of Columbia for the term of four years; and Seth Reister, of Florida, to be United States Marshal for the Northern District of Florida for the term of four years; and Philip Lewis III, of Pennsylvania, to be United States Marshal for the Middle District of Pennsylvania for the term of four years; and William Gerald Hardy, of Alabama, to be United States Marshal for the Northern District of Alabama for the term of four years; and Steven Weinhoeft, of Illinois, to be United States Attorney for the Southern District of Illinois for the term of four years; and Joy Lynne Pittman Thorp, of Oklahoma, to be United States Attorney for the Eastern District of Oklahoma for the term of four years; and Luis Felipe Restrepo, of Pennsylvania, to be a Member of the United States Sentencing Commission for a term expiring October 31, 2031; and Claire McCusker Murray, of Maryland, to be a Member of the United States Sentencing Commission for a term expiring October 31, 2031; and Jason Manion, of Ohio, to be a Member of the United States Sentencing Commission for a term expiring October 31, 2029; and John Peter Cronan, of New York, to be a Member of the United States Sentencing Commission for a term expiring October 31, 2029; and Brian Johnson, of Ohio, to be Director, Bureau of Consumer Financial Protection for a term of five years; and Irving Dennis, of Ohio, to be Chief Financial Officer, Department of Housing and Urban Development; and Sean Kaufman, of Georgia, to be Assistant Secretary for Preparedness and Response, Department of Health and Human Services",
+     "plain": "Motion to Invoke Cloture: En Bloc Nominations Provided for Under the Provisions of S.Res. 979",
+     "draft": true,
+     "what": [
+      "Plain-language summary not written yet. See the official record."
+     ],
+     "steps": {},
+     "cbo": [],
+     "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00328.xml",
+     "votes": [
+      "s1192-328"
+     ]
+    },
+    {
+     "id": "pn1429-5",
+     "ch": "Senate",
+     "num": "PN1429-5",
+     "nom": true,
+     "day": "Fri",
+     "proc": "Nomination",
+     "title": "Joseph Patrick Falvey, of Indiana, to be United States District Judge for the Northern District of Indiana",
+     "plain": "Motion to Invoke Cloture: Joseph Patrick Falvey to be U.S. District Judge for the Northern District of Indiana",
+     "draft": true,
+     "what": [
+      "Plain-language summary not written yet. See the official record."
+     ],
+     "steps": {},
+     "cbo": [],
+     "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00318.xml",
+     "votes": [
+      "s1192-318",
+      "s1192-319"
+     ],
+     "result": "Confirmed",
+     "tally": "49-41, Senate Roll Call 319"
+    },
+    {
+     "id": "pn1429-7",
+     "ch": "Senate",
+     "num": "PN1429-7",
+     "nom": true,
+     "day": "Fri",
+     "proc": "Nomination",
+     "title": "Eric James Hamilton, of Nebraska, to be United States District Judge for the District of Nebraska",
+     "plain": "Motion to Invoke Cloture: Eric James Hamilton to be U.S. District Judge for the District of Nebraska",
+     "draft": true,
+     "what": [
+      "Plain-language summary not written yet. See the official record."
+     ],
+     "steps": {},
+     "cbo": [],
+     "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00320.xml",
+     "votes": [
+      "s1192-320",
+      "s1192-321"
+     ],
+     "result": "Confirmed",
+     "tally": "49-45, Senate Roll Call 321"
+    },
+    {
+     "id": "pn1429-1",
+     "ch": "Senate",
+     "num": "PN1429-1",
+     "nom": true,
+     "day": "Fri",
+     "proc": "Nomination",
+     "title": "Philip Lawrence Aubart, of North Carolina, to be United States District Judge for the Middle District of North Carolina",
+     "plain": "Motion to Invoke Cloture: Philip Lawrence Aubart to be U.S. District Judge for the Middle District of North Carolina",
+     "draft": true,
+     "what": [
+      "Plain-language summary not written yet. See the official record."
+     ],
+     "steps": {},
+     "cbo": [],
+     "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00322.xml",
+     "votes": [
+      "s1192-322",
+      "s1192-323"
+     ],
+     "result": "Confirmed",
+     "tally": "50-39, Senate Roll Call 323"
+    },
+    {
+     "id": "pn1272-6",
+     "ch": "Senate",
+     "num": "PN1272-6",
+     "nom": true,
+     "day": "Fri",
+     "proc": "Nomination",
+     "title": "Bradford J. Kelley, of Louisiana, to be United States District Judge for the Eastern District of Louisiana",
+     "plain": "Motion to Invoke Cloture: Bradford J. Kelley to be U.S. District Judge for the Eastern District of Louisiana",
+     "draft": true,
+     "what": [
+      "Plain-language summary not written yet. See the official record."
+     ],
+     "steps": {},
+     "cbo": [],
+     "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00324.xml",
+     "votes": [
+      "s1192-324",
+      "s1192-325"
+     ],
+     "result": "Confirmed",
+     "tally": "49-44, Senate Roll Call 325"
+    },
+    {
+     "id": "pn1505-3",
+     "ch": "Senate",
+     "num": "PN1505-3",
+     "nom": true,
+     "day": "Fri",
+     "proc": "Nomination",
+     "title": "James P. Sullivan, of Texas, to be United States District Judge for the Western District of Texas",
+     "plain": "Motion to Invoke Cloture: James P. Sullivan to be U.S. District Judge for the Western District of Texas",
+     "draft": true,
+     "what": [
+      "Plain-language summary not written yet. See the official record."
+     ],
+     "steps": {},
+     "cbo": [],
+     "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00326.xml",
+     "votes": [
+      "s1192-326"
+     ]
+    },
+    {
+     "id": "pn1429-8",
+     "ch": "Senate",
+     "num": "PN1429-8",
+     "nom": true,
+     "day": "Fri",
+     "proc": "Nomination",
+     "title": "Brian S. Meyers, of North Carolina, to be United States District Judge for the Eastern District of North Carolina",
+     "plain": "Motion to Invoke Cloture: Brian S. Meyers to be U.S. District Judge for the Eastern District of North Carolina",
+     "draft": true,
+     "what": [
+      "Plain-language summary not written yet. See the official record."
+     ],
+     "steps": {},
+     "cbo": [],
+     "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00327.xml",
+     "votes": [
+      "s1192-327"
+     ]
     }
    ],
    "scheduleSrc": "https://docs.house.gov/billsthisweek/20261214/20261214.xml"
@@ -6118,7 +6275,7 @@
    "num": "Roll Call 311",
    "date": "2026-12-16",
    "time": "3:01 p.m.",
-   "q": "Motion to Invoke Cloture: Samuel D. Adkinsson to be U.S. District Judge for the Eastern District of Tennessee",
+   "q": "Motion to Invoke Cloture: Samuel D. Adkisson to be U.S. District Judge for the Eastern District of Tennessee",
    "type": "Cloture",
    "threshold": "Simple majority (1/2)",
    "result": "Cloture Motion Agreed to",
@@ -6622,6 +6779,258 @@
    "docType": "H.R.",
    "docTitle": "A bill to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.",
    "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00315.xml",
+   "item": "hr11270"
+  },
+  "s1192-328": {
+   "ch": "Senate",
+   "num": "Roll Call 328",
+   "date": "2026-12-18",
+   "time": "10:07 p.m.",
+   "q": "Motion to Invoke Cloture: En Bloc Nominations Provided for Under the Provisions of S.Res. 979",
+   "type": "Cloture",
+   "threshold": "Simple majority (1/2)",
+   "result": "Cloture Motion Agreed to",
+   "tally": [
+    51,
+    44,
+    0,
+    5
+   ],
+   "legis": "PN937-3",
+   "docType": "PN",
+   "docTitle": "Daniel Zimmerman, of North Carolina, to be an Assistant Secretary of Defense; and Arthur Miller, of the District of Columbia, to be an Assistant Secretary of the Navy; and Richard Breckenridge, of New Hampshire, to be an Assistant Secretary of the Navy; and Joseph Weirsky, of Virginia, to be Director of the National Counterterrorism Center, Office of the Director of National Intelligence; and Steven Levine, of Maryland, to be a Member of the Securities and Exchange Commission for a term expiring June 5, 2030; and Kristin N. Johnson, of Michigan, to be a Member of the Securities and Exchange Commission for a term expiring June 5, 2029; and Rebekah Jurata, of California, to be an Assistant Secretary of the Treasury; and Hugo Dante, Jr., of Alabama, to be Director, Office of Financial Research, Department of the Treasury, for a term of six years; and Mark Aesch, of Florida, to be Federal Transit Administrator; and Bernard Michael Desrosiers, of the District of Columbia, to be an Associate Judge of the Superior Court of the District of Columbia for the term of fifteen years; and Eric Sebastian Glover, of the District of Columbia, to be an Associate Judge of the Superior Court of the District of Columbia for the term of fifteen years; and Roman Marian Chaban, of the District of Columbia, to be an Associate Judge of the Superior Court of the District of Columbia for the term of fifteen years; and Fernando Campoamor-Sanchez, of the District of Columbia, to be an Associate Judge of the Superior Court of the District of Columbia for the term of fifteen years; and Robert Steinau, of Maryland, to be Inspector General, National Aeronautics and Space Administration; and Mark Priebe, of Virginia, to be Inspector General, Department of Education; and Maria D'Avanzo, of New York, to be Inspector General, General Services Administration; and Andrew Woodson, of Virginia, to be a Member of the Federal Election Commission for a term expiring April 30, 2031; and Ashley Stow, of Texas, to be a Member of the Federal Election Commission for a term expiring April 30, 2029; and Scott Krueger, of Indiana, to be United States Marshal for the Northern District of Indiana for the term of four years; and Toby Deen, of Colorado, to be an Assistant Secretary of Energy (Hydrocarbons and Geothermal Energy); and Elliott Hulse, of California, to be Chief Executive Officer, Millennium Challenge Corporation; and Scott Bessent, of South Carolina, to be United States Governor of the European Bank for Reconstruction and Development; United States Governor of the Inter-American Development Bank for a term of five years; United States Governor of the International Bank for Reconstruction and Development for a term of five years; and United States Governor of the International Monetary Fund for a term of five years; and Asa Pitt, of the District of Columbia, to be United States Representative to the Organization for the Prohibition of Chemical Weapons, with rank of Ambassador; and Jane Lynch, of North Carolina, to be Ambassador at Large for International Religious Freedom; and Devin Kennington, of California, to be Ambassador to the Federal Republic of Somalia; and Austin Holmes, of Florida, to be Ambassador to the Republic of Haiti; and Matthew Rowland, of the District of Columbia, to be a Commissioner of the Commodity Futures Trading Commission for the remainder of the term expiring April 13, 2028; and Nathan Anonick, of Virginia, to be a Commissioner of the Commodity Futures Trading Commission for a term expiring June 19, 2031; and Jeremy Wiggins, of the District of Columbia, to be an Assistant Secretary of the Treasury; and Matthew Jones, of Virginia, to be an Assistant Secretary of Housing and Urban Development; and Michael Rigas, of Virginia, to be a Member of the Board of Directors of the Export-Import Bank of the United States for a term expiring January 20, 2031; and Michael Rigas, of Virginia, to be a Member of the Board of Directors of the Export-Import Bank of the United States for the remainder of the term expiring January 20, 2027; and David Slade, of Florida, to be First Vice President of the Export-Import Bank of the United States for a term expiring January 20, 2029; and James Lewis Quinn, of Virginia, to be a Judge of the United States Court of Appeals for Veterans Claims for the term of fifteen years; and Daniel F. Rendleman, of Illinois, to be a Judge of the United States Court of Appeals for Veterans Claims for the term of fifteen years; and David M. Jones, of Virginia, to be a Judge of the United States Court of Appeals for Veterans Claims for the term of fifteen years; and Robert R. Fleck, of Pennsylvania, to be a Judge of the United States Court of Appeals for Veterans Claims for the term of fifteen years; and Maria Lopez, of Florida, to be Chairman of the Board of Veterans' Appeals for a term of six years; and Gary Shatswell, of Washington, to be an Assistant Secretary of Veterans Affairs (Information and Technology); and Michael Tierney, of Pennsylvania, to be an Assistant Secretary of Veterans Affairs (Office of Accountability and Whistleblower Protection); and Robert Stebbins, of New York, to be General Counsel for the Department of the Treasury; and Francis Browne, of the District of Columbia, to be an Under Secretary of the Treasury; and Justin Schwab, of the District of Columbia, to be an Assistant Administrator of the Environmental Protection Agency; and Catherine Eschbach, of Texas, to be General Counsel of the Equal Employment Opportunity Commission for a term of four years; and Michael Doyle, of Pennsylvania, to be a Member of the Occupational Safety and Health Review Commission for a term expiring April 27, 2031; and Leslie Becera, of Virginia, to be an Assistant Secretary of Transportation; and Dino LaVerghetta, of Virginia, to be Ambassador to the State of Kuwait; and Paul Watzlavick, of Texas, to be Ambassador to the Republic of Suriname; and Junaid Munir, of Michigan, to be Ambassador to the Republic of Djibouti; and Kimberly Greenwood, of Tennessee, to be Ambassador to Barbados, and to serve concurrently and without additional compensation as Ambassador to the Federation of Saint Kitts and Nevis, Saint Lucia, Antigua and Barbuda, the Commonwealth of Dominica, Grenada, and Saint Vincent and the Grenadines; and Julia Nesheiwat, of Florida, to be Ambassador-at-Large for the Arctic; and Jessica Long, of Virginia, to be Ambassador to the Islamic Republic of Mauritania; and William Flens, of the District of Columbia, to be Ambassador to the Republic of Chad; and Marc Dillard, of Virginia, to be Ambassador to the Republic of Madagascar, and to serve concurrently and without additional compensation as Ambassador to the Union of the Comoros; and Justin Bytheway, of Utah, to be Ambassador to the Kingdom of Tonga; and Nicholas Checker, of Wisconsin, to be Ambassador to the Republic of Rwanda; and Michael Young, of Utah, to be Ambassador to the Republic of Serbia; and Peter Snyder, of Virginia, to be Ambassador to the Republic of Ecuador; and Nick Oberheiden, of Texas, to be Ambassador to the Arab Republic of Egypt; and Keith Noreika, of Pennsylvania, to be Ambassador to the Republic of Lithuania; and Peter McCoy, of South Carolina, to be Ambassador to Montenegro; and Paul Kalmbach, of Ohio, to be Ambassador to the Republic of Paraguay; and Ronald Johnson, of Massachusetts, to be Ambassador to Bosnia and Herzegovina; and Douglas Holder, of Florida, to be Ambassador to the Republic of Bulgaria; and William Grayson, of California, to be Ambassador to the Republic of Indonesia; and Mark Abreu, of Florida, to be Ambassador to the Republic of El Salvador; and James Richard Jackson, of Texas, to be United States Marshal for the Eastern District of Texas for the term of four years; and Christopher Walter Inabinett, of Alabama, to be United States Marshal for the Middle District of Alabama for the term of four years; and James Christopher Edge, of North Carolina, to be United States Marshal for the Western District of North Carolina for the term of four years; and Reid McAlister Creswell, of South Carolina, to be United States Marshal for the District of South Carolina for the term of four years; and Robert Troester, of Oklahoma, to be United States Attorney for the Western District of Oklahoma for the term of four years; and Gretchen C.F. Shappert, of Virginia, to be United States Attorney for the District of Guam and concurrently United States Attorney for the District of the Northern Mariana Islands for the term of four years; and Samuel King Lee, of Tennessee, to be United States Attorney for the Eastern District of Tennessee for the term of four years; and Stephen Husk, of Virginia, to be a Commissioner of the United States Parole Commission for a term of six years; and Jeffrey Ledbetter, of Virginia, to be Inspector General, Department of Housing and Urban Development; and Gregory Ibach, of Nebraska, to be Under Secretary of Agriculture for Trade and Foreign Agricultural Affairs; and James Russell Middleton, of Virginia, to be a Member of the Farm Credit Administration Board, Farm Credit Administration, for a term expiring October 13, 2030; and John Grunewald II, of Oklahoma, to be a Member of the Farm Credit Administration Board, Farm Credit Administration, for a term expiring May 21, 2032; and Carl Bednarski, of Michigan, to be a Member of the Farm Credit Administration Board, Farm Credit Administration, for a term expiring May 21, 2034; and Carl Bednarski, of Michigan, to be a Member of the Farm Credit Administration Board, Farm Credit Administration, for a term expiring May 21, 2028; and Jeffrey Kaufmann, of Iowa, to be a Member of the Board of Directors of the Federal Agricultural Mortgage Corporation; and Loren E. Sweatt, of Virginia, to be a Member of the National Mediation Board for a term expiring July 1, 2029; and Mary Lazare, of Florida, to be Assistant Secretary for Aging, Department of Health and Human Services; and Timothy Westlake, of Wisconsin, to be Assistant Secretary for Mental Health and Substance Use, Department of Health and Human Services; and Nicole Saphier, of New Jersey, to be Medical Director in the Regular Corps of the Public Health Service, subject to qualifications therefor as provided by law and regulations, and to be Surgeon General of the Public Health Service for a term of four years; and Douglas Ralph, of Kentucky, to be a Member of the National Mediation Board for a term expiring July 1, 2028; and Gerard Klomp, of Utah, to be Deputy Secretary of Health and Human Services; and Andrew A. De Mello, of Virginia, to be a Judge of the United States Tax Court for a term of fifteen years; and James Gadwood, of Maryland, to be Chief Counsel for the Internal Revenue Service and an Assistant General Counsel in the Department of the Treasury; and Ge Bai, of Virginia, to be an Assistant Secretary of Health and Human Services; and Jurgen Ryan Soekhoe, of the District of Columbia, to be United States Marshal for the District of Columbia for the term of four years; and Seth Reister, of Florida, to be United States Marshal for the Northern District of Florida for the term of four years; and Philip Lewis III, of Pennsylvania, to be United States Marshal for the Middle District of Pennsylvania for the term of four years; and William Gerald Hardy, of Alabama, to be United States Marshal for the Northern District of Alabama for the term of four years; and Steven Weinhoeft, of Illinois, to be United States Attorney for the Southern District of Illinois for the term of four years; and Joy Lynne Pittman Thorp, of Oklahoma, to be United States Attorney for the Eastern District of Oklahoma for the term of four years; and Luis Felipe Restrepo, of Pennsylvania, to be a Member of the United States Sentencing Commission for a term expiring October 31, 2031; and Claire McCusker Murray, of Maryland, to be a Member of the United States Sentencing Commission for a term expiring October 31, 2031; and Jason Manion, of Ohio, to be a Member of the United States Sentencing Commission for a term expiring October 31, 2029; and John Peter Cronan, of New York, to be a Member of the United States Sentencing Commission for a term expiring October 31, 2029; and Brian Johnson, of Ohio, to be Director, Bureau of Consumer Financial Protection for a term of five years; and Irving Dennis, of Ohio, to be Chief Financial Officer, Department of Housing and Urban Development; and Sean Kaufman, of Georgia, to be Assistant Secretary for Preparedness and Response, Department of Health and Human Services",
+   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00328.xml",
+   "item": "pn937-3"
+  },
+  "s1192-327": {
+   "ch": "Senate",
+   "num": "Roll Call 327",
+   "date": "2026-12-18",
+   "time": "9:51 p.m.",
+   "q": "Motion to Invoke Cloture: Brian S. Meyers to be U.S. District Judge for the Eastern District of North Carolina",
+   "type": "Cloture",
+   "threshold": "Simple majority (1/2)",
+   "result": "Cloture Motion Agreed to",
+   "tally": [
+    51,
+    44,
+    0,
+    5
+   ],
+   "legis": "PN1429-8",
+   "docType": "PN",
+   "docTitle": "Brian S. Meyers, of North Carolina, to be United States District Judge for the Eastern District of North Carolina",
+   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00327.xml",
+   "item": "pn1429-8"
+  },
+  "s1192-326": {
+   "ch": "Senate",
+   "num": "Roll Call 326",
+   "date": "2026-12-18",
+   "time": "9:38 p.m.",
+   "q": "Motion to Invoke Cloture: James P. Sullivan to be U.S. District Judge for the Western District of Texas",
+   "type": "Cloture",
+   "threshold": "Simple majority (1/2)",
+   "result": "Cloture Motion Agreed to",
+   "tally": [
+    51,
+    44,
+    0,
+    5
+   ],
+   "legis": "PN1505-3",
+   "docType": "PN",
+   "docTitle": "James P. Sullivan, of Texas, to be United States District Judge for the Western District of Texas",
+   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00326.xml",
+   "item": "pn1505-3"
+  },
+  "s1192-325": {
+   "ch": "Senate",
+   "num": "Roll Call 325",
+   "date": "2026-12-18",
+   "time": "9:19 p.m.",
+   "q": "Confirmation: Bradford J. Kelley, of Louisiana, to be U.S. District Judge for the Eastern District of Louisiana",
+   "type": "Confirmation",
+   "threshold": "Simple majority (1/2)",
+   "result": "Nomination Confirmed",
+   "tally": [
+    49,
+    44,
+    0,
+    7
+   ],
+   "legis": "PN1272-6",
+   "docType": "PN",
+   "docTitle": "Bradford J. Kelley, of Louisiana, to be United States District Judge for the Eastern District of Louisiana",
+   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00325.xml",
+   "item": "pn1272-6"
+  },
+  "s1192-324": {
+   "ch": "Senate",
+   "num": "Roll Call 324",
+   "date": "2026-12-18",
+   "time": "7:03 p.m.",
+   "q": "Motion to Invoke Cloture: Bradford J. Kelley to be U.S. District Judge for the Eastern District of Louisiana",
+   "type": "Cloture",
+   "threshold": "Simple majority (1/2)",
+   "result": "Cloture Motion Agreed to",
+   "tally": [
+    51,
+    44,
+    0,
+    5
+   ],
+   "legis": "PN1272-6",
+   "docType": "PN",
+   "docTitle": "Bradford J. Kelley, of Louisiana, to be United States District Judge for the Eastern District of Louisiana",
+   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00324.xml",
+   "item": "pn1272-6"
+  },
+  "s1192-323": {
+   "ch": "Senate",
+   "num": "Roll Call 323",
+   "date": "2026-12-18",
+   "time": "6:45 p.m.",
+   "q": "Confirmation: Philip Lawrence Aubart, of North Carolina, to be U.S. District Judge for the Middle District of North Carolina",
+   "type": "Confirmation",
+   "threshold": "Simple majority (1/2)",
+   "result": "Nomination Confirmed",
+   "tally": [
+    50,
+    39,
+    0,
+    11
+   ],
+   "legis": "PN1429-1",
+   "docType": "PN",
+   "docTitle": "Philip Lawrence Aubart, of North Carolina, to be United States District Judge for the Middle District of North Carolina",
+   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00323.xml",
+   "item": "pn1429-1"
+  },
+  "s1192-322": {
+   "ch": "Senate",
+   "num": "Roll Call 322",
+   "date": "2026-12-18",
+   "time": "4:29 p.m.",
+   "q": "Motion to Invoke Cloture: Philip Lawrence Aubart to be U.S. District Judge for the Middle District of North Carolina",
+   "type": "Cloture",
+   "threshold": "Simple majority (1/2)",
+   "result": "Cloture Motion Agreed to",
+   "tally": [
+    51,
+    46,
+    0,
+    3
+   ],
+   "legis": "PN1429-1",
+   "docType": "PN",
+   "docTitle": "Philip Lawrence Aubart, of North Carolina, to be United States District Judge for the Middle District of North Carolina",
+   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00322.xml",
+   "item": "pn1429-1"
+  },
+  "s1192-321": {
+   "ch": "Senate",
+   "num": "Roll Call 321",
+   "date": "2026-12-18",
+   "time": "4:07 p.m.",
+   "q": "Confirmation: Eric James Hamilton, of Nebraska, to be U.S. District Judge for the District of Nebraska",
+   "type": "Confirmation",
+   "threshold": "Simple majority (1/2)",
+   "result": "Nomination Confirmed",
+   "tally": [
+    49,
+    45,
+    0,
+    6
+   ],
+   "legis": "PN1429-7",
+   "docType": "PN",
+   "docTitle": "Eric James Hamilton, of Nebraska, to be United States District Judge for the District of Nebraska",
+   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00321.xml",
+   "item": "pn1429-7"
+  },
+  "s1192-320": {
+   "ch": "Senate",
+   "num": "Roll Call 320",
+   "date": "2026-12-18",
+   "time": "1:50 p.m.",
+   "q": "Motion to Invoke Cloture: Eric James Hamilton to be U.S. District Judge for the District of Nebraska",
+   "type": "Cloture",
+   "threshold": "Simple majority (1/2)",
+   "result": "Cloture Motion Agreed to",
+   "tally": [
+    52,
+    47,
+    0,
+    1
+   ],
+   "legis": "PN1429-7",
+   "docType": "PN",
+   "docTitle": "Eric James Hamilton, of Nebraska, to be United States District Judge for the District of Nebraska",
+   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00320.xml",
+   "item": "pn1429-7"
+  },
+  "s1192-319": {
+   "ch": "Senate",
+   "num": "Roll Call 319",
+   "date": "2026-12-18",
+   "time": "1:23 p.m.",
+   "q": "Confirmation: Joseph Patrick Falvey, of Indiana, to be U.S. District Judge for the Northern District of Indiana",
+   "type": "Confirmation",
+   "threshold": "Simple majority (1/2)",
+   "result": "Nomination Confirmed",
+   "tally": [
+    49,
+    41,
+    0,
+    10
+   ],
+   "legis": "PN1429-5",
+   "docType": "PN",
+   "docTitle": "Joseph Patrick Falvey, of Indiana, to be United States District Judge for the Northern District of Indiana",
+   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00319.xml",
+   "item": "pn1429-5"
+  },
+  "s1192-318": {
+   "ch": "Senate",
+   "num": "Roll Call 318",
+   "date": "2026-12-18",
+   "time": "10:48 a.m.",
+   "q": "Motion to Invoke Cloture: Joseph Patrick Falvey to be U.S. District Judge for the Northern District of Indiana",
+   "type": "Cloture",
+   "threshold": "Simple majority (1/2)",
+   "result": "Cloture Motion Agreed to",
+   "tally": [
+    52,
+    46,
+    0,
+    2
+   ],
+   "legis": "PN1429-5",
+   "docType": "PN",
+   "docTitle": "Joseph Patrick Falvey, of Indiana, to be United States District Judge for the Northern District of Indiana",
+   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00318.xml",
+   "item": "pn1429-5"
+  },
+  "s1192-317": {
+   "ch": "Senate",
+   "num": "Roll Call 317",
+   "date": "2026-12-18",
+   "time": "10:03 a.m.",
+   "q": "H.R. 11270",
+   "type": "Passage",
+   "threshold": "Simple majority (1/2)",
+   "result": "Bill Passed",
+   "tally": [
+    88,
+    9,
+    0,
+    3
+   ],
+   "legis": "H.R. 11270",
+   "docType": "H.R.",
+   "docTitle": "A bill to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.",
+   "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.xml",
    "item": "hr11270"
   }
  },

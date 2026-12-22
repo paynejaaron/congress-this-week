@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-21T08:09-05:00",
- "asOfLabel": "Mon Dec 21, 2026, 8:09 a.m. ET",
+ "asOf": "2026-12-21T23:56-05:00",
+ "asOfLabel": "Mon Dec 21, 2026, 11:56 p.m. ET",
  "congress": "119th Congress, 2nd Session",
  "weeks": {
   "2026-12-14": {
@@ -2529,7 +2529,8 @@
      "draft": true,
      "congress": 119,
      "what": [
-      "Plain-language summary not written yet. Read the full text link."
+      "Discouraging Exploitative Assassination, Tragedy, and Harm Betting in Event Trading Systems Act or the DEATH BETS Act This bill prohibits entities registered with the Commodity Futures Trading Commission from listing or accepting an agreement, contract, transaction, or swap (1) that references terrorism, assassination, war, a U.S.",
+      "Armed Forces military operation, or similar activity; or (2) in which the event for the contract at the time of listing is reasonably expected to resolve principally based on the death of an individual."
      ],
      "steps": {
       "Introduced": "2026-03-10",
@@ -2549,20 +2550,25 @@
       "R": 1,
       "I": 0
      },
-     "official": "DEATH BETS Act"
+     "official": "DEATH BETS Act",
+     "whatFromCRS": true
     },
     {
      "id": "s2440",
      "ch": "House",
      "num": "S. 2440",
-     "day": "TBD",
+     "day": "Mon",
      "proc": "Suspension",
      "title": "A bill to direct the Secretary of Agriculture to convey certain National Forest System land located in Franklin County, Mississippi",
      "plain": "A bill to direct the Secretary of Agriculture to convey certain National Forest System land located in Franklin County, Mississippi",
      "draft": true,
      "congress": 119,
      "what": [
-      "Plain-language summary not written yet. Read the full text link."
+      "This bill directs the Forest Service to convey approximately 310.7 acres of land within the Homochitto National Forest in Franklin County, Mississippi, to the Scenic Rivers Development Alliance, an instrumentality of the State of Mississippi.",
+      "The alliance must use the land for public recreation and fish and wildlife habitat.",
+      "The alliance must pay for the land in cash in an amount equal to the fair market value of the land.",
+      "The alliance must also pay at closing any reasonable appraisal, survey, and closing costs.",
+      "The alliance may not subsequently convey the land to a nonpublic entity, nor subdivide the land into residential lots."
      ],
      "steps": {
       "Introduced": "2025-07-24",
@@ -2589,7 +2595,13 @@
       "R": 0,
       "I": 0
      },
-     "official": "A bill to direct the Secretary of Agriculture to convey certain National Forest System land located in Franklin County, Mississippi, and for other purposes."
+     "official": "A bill to direct the Secretary of Agriculture to convey certain National Forest System land located in Franklin County, Mississippi, and for other purposes.",
+     "whatFromCRS": true,
+     "votes": [
+      "h2026-381"
+     ],
+     "result": "Failed",
+     "tally": "159-173, House Roll Call 381"
     },
     {
      "id": "s1262",
@@ -2731,7 +2743,11 @@
      "draft": true,
      "congress": 119,
      "what": [
-      "Plain-language summary not written yet. Read the full text link."
+      "Weather Research and Forecasting Innovation Reauthorization Act of 2026 This bill reauthorizes, revises, and establishes several programs related to weather forecasting, monitoring, and research.",
+      "The bill reauthorizes through FY2031 programs that are administered by the National Oceanic and Atmospheric Administration (NOAA), including the U.S.",
+      "Weather Research Program and the Integrated Ocean Observing System.",
+      "It also provides statutory authority for NOAA's Verification of the Origins of Rotation in Tornadoes Experiment (known as VORTEX-USA).",
+      "The bill also requires NOAA to establish programs that support weather forecasting technology, including improvements to radar accuracy, weather forecasting in underserved areas, and coastal flooding forecasting."
      ],
      "steps": {
       "Introduced": "2026-02-25",
@@ -2758,7 +2774,8 @@
       "R": 5,
       "I": 0
      },
-     "official": "Weather Research and Forecasting Innovation Reauthorization Act of 2026"
+     "official": "Weather Research and Forecasting Innovation Reauthorization Act of 2026",
+     "whatFromCRS": true
     },
     {
      "id": "s296",
@@ -2896,7 +2913,11 @@
      "draft": true,
      "congress": 119,
      "what": [
-      "Plain-language summary not written yet. Read the full text link."
+      "Katahdin Woods and Waters National Monument Access Act This bill permits the Department of the Interior to acquire specified land to expand the boundaries of the Katahdin Woods and Waters National Monument in Maine.",
+      "Interior may not use eminent domain to acquire such land.",
+      "Interior must allow hunting, fishing, and any other outdoor recreation activity on the newly acquired land provided the activity was in existence before the acquisition.",
+      "Interior must also generally allow the gathering of fiddlehead ferns (Matteuccia struthiopteris) on the land for noncommercial use and consumption, but may impose limits if such gathering could adversely affect the monument’s resources.",
+      "Interior must collaborate with local communities and tribal governments to educate the public about the natural environment and history of land management in the monument, including the shaping of the land by Native communities and practices, timber management, and other activities."
      ],
      "steps": {
       "Introduced": "2025-01-28",
@@ -2916,7 +2937,8 @@
       "R": 0,
       "I": 0
      },
-     "official": "Katahdin Woods and Waters National Monument Access Act"
+     "official": "Katahdin Woods and Waters National Monument Access Act",
+     "whatFromCRS": true
     },
     {
      "id": "s3467",
@@ -2929,7 +2951,11 @@
      "draft": true,
      "congress": 119,
      "what": [
-      "Plain-language summary not written yet. Read the full text link."
+      "Virginia Graeme Baker Pool and Spa Safety Reauthorization Act This bill reauthorizes through FY2030 and expands the Pool Safely Grant Program and related education and awareness activities.",
+      "The grant program assists states and tribes that have enacted certain safety requirements for swimming pools and spas (e.g. barriers to prevent drowning and drain entrapment of small children).",
+      "Specifically, the bill requires the Consumer Product Safety Commission to (1) prioritize awarding grants in areas with a high number of drowning or entrapment incidents, and (2) conduct outreach about the availability of the grants.",
+      "Grant recipients must report to the commission specified information about the use of grant funds.",
+      "The bill also specifies the information that must be included in the commission's annual report on the grant program, such as how many applicants applied for grants and an evaluation of the effectiveness of the program."
      ],
      "steps": {
       "Introduced": "2025-12-11",
@@ -2950,7 +2976,8 @@
       "R": 1,
       "I": 0
      },
-     "official": "Virginia Graeme Baker Pool and Spa Safety Reauthorization Act"
+     "official": "Virginia Graeme Baker Pool and Spa Safety Reauthorization Act",
+     "whatFromCRS": true
     },
     {
      "id": "hres1705",
@@ -2963,7 +2990,7 @@
      "draft": true,
      "congress": 119,
      "what": [
-      "Plain-language summary not written yet. Read the full text link."
+      "This resolution (1) calls on the executive branch and state and local leaders to educate the public on the contributions of the Indian American community and highlight its stories and voices; and (2) honors the contributions of Indian American servicemembers."
      ],
      "steps": {
       "Introduced": "2026-12-16",
@@ -2982,7 +3009,8 @@
       "R": 0,
       "I": 0
      },
-     "official": "Calling on elected officials and civil society leaders to educate the public on the contributions of the Indian-American community."
+     "official": "Calling on elected officials and civil society leaders to educate the public on the contributions of the Indian-American community.",
+     "whatFromCRS": true
     },
     {
      "id": "s71",
@@ -3037,7 +3065,7 @@
      "draft": true,
      "congress": 119,
      "what": [
-      "Plain-language summary not written yet. Read the full text link."
+      "Memorializing Peace Corps Service Act This bill authorizes the use of the Peace Corps name and logo on any death announcement, gravestone, plaque, or other grave marker for a person who served as a Peace Corps volunteer, officer, or employee."
      ],
      "steps": {
       "Introduced": "2026-11-09",
@@ -3057,13 +3085,14 @@
       "R": 1,
       "I": 0
      },
-     "official": "Memorializing Peace Corps Service Act"
+     "official": "Memorializing Peace Corps Service Act",
+     "whatFromCRS": true
     },
     {
      "id": "hr6504-sa",
      "ch": "House",
      "num": "H.R. 6504 (Senate amendment)",
-     "day": "TBD",
+     "day": "Mon",
      "proc": "Suspension",
      "title": "An act to treat amounts received as a result of the Texas Smokehouse Creek Fire and the Texas Windy Deuce Fire as qualified wildfire relief payments",
      "plain": "An act to treat amounts received as a result of the Texas Smokehouse Creek Fire and the Texas Windy Deuce Fire as qualified wildfire relief payments",
@@ -3104,13 +3133,18 @@
       "I": 0
      },
      "official": "An act to treat amounts received as a result of the Texas Smokehouse Creek Fire and the Texas Windy Deuce Fire as qualified wildfire relief payments.",
-     "whatFromCRS": true
+     "whatFromCRS": true,
+     "votes": [
+      "h2026-383"
+     ],
+     "result": "Failed",
+     "tally": "182-150, House Roll Call 383"
     },
     {
      "id": "s6088",
      "ch": "House",
      "num": "S. 6088",
-     "day": "TBD",
+     "day": "Mon",
      "proc": "Suspension",
      "title": "Export Controls Modernization Act",
      "plain": "Export Controls Modernization Act",
@@ -3136,7 +3170,12 @@
       "R": 4,
       "I": 0
      },
-     "official": "Export Controls Modernization Act of 2026"
+     "official": "Export Controls Modernization Act of 2026",
+     "votes": [
+      "h2026-382"
+     ],
+     "result": "Passed",
+     "tally": "331-0, House Roll Call 382"
     }
    ],
    "scheduleSrc": "https://docs.house.gov/billsthisweek/20261221/20261221.xml"
@@ -4075,6 +4114,63 @@
    "docTitle": "A bill to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.",
    "src": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.xml",
    "item": "hr11270"
+  },
+  "h2026-383": {
+   "ch": "House",
+   "num": "Roll Call 383",
+   "date": "2026-12-21",
+   "time": "4:41 p.m.",
+   "q": "On Motion to Suspend the Rules and Concur in the Senate Amendments: H R 6504",
+   "type": "Suspension",
+   "threshold": "Two-thirds (2/3)",
+   "result": "Failed",
+   "tally": [
+    182,
+    150,
+    0,
+    100
+   ],
+   "legis": "H R 6504",
+   "src": "https://clerk.house.gov/evs/2026/roll383.xml",
+   "item": "hr6504-sa"
+  },
+  "h2026-382": {
+   "ch": "House",
+   "num": "Roll Call 382",
+   "date": "2026-12-21",
+   "time": "4:33 p.m.",
+   "q": "On Motion to Suspend the Rules and Pass: S 6088",
+   "type": "Suspension",
+   "threshold": "Two-thirds (2/3)",
+   "result": "Passed",
+   "tally": [
+    331,
+    0,
+    0,
+    101
+   ],
+   "legis": "S 6088",
+   "src": "https://clerk.house.gov/evs/2026/roll382.xml",
+   "item": "s6088"
+  },
+  "h2026-381": {
+   "ch": "House",
+   "num": "Roll Call 381",
+   "date": "2026-12-21",
+   "time": "4:26 p.m.",
+   "q": "On Motion to Suspend the Rules and Pass: S 2440",
+   "type": "Suspension",
+   "threshold": "Two-thirds (2/3)",
+   "result": "Failed",
+   "tally": [
+    159,
+    173,
+    0,
+    100
+   ],
+   "legis": "S 2440",
+   "src": "https://clerk.house.gov/evs/2026/roll381.xml",
+   "item": "s2440"
   }
  },
  "reasons": {},
@@ -4095,7 +4191,7 @@
   "House member lookup by district is not available until a House roll call is loaded."
  ],
  "meta": {
-  "houseLastRoll": 380,
+  "houseLastRoll": 383,
   "houseYear": 2026
  },
  "rosters": {
@@ -7670,22 +7766,5 @@
    ]
   ]
  },
- "log": [
-  "Added House item S. 4035.",
-  "Added House item S. 2440.",
-  "Added House item S. 1262.",
-  "Added House item S. 277.",
-  "Added House item H.R. 8770 (Senate amendment).",
-  "Added House item S. 3923.",
-  "Added House item S. 296.",
-  "Added House item S. 620.",
-  "Added House item S. 1514.",
-  "Added House item S. 282.",
-  "Added House item S. 3467.",
-  "Added House item H.Res. 1705.",
-  "Added House item S. 71.",
-  "Added House item S. 5691.",
-  "Added House item H.R. 6504 (Senate amendment).",
-  "Added House item S. 6088."
- ]
+ "log": []
 }

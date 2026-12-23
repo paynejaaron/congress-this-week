@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-22T23:57-05:00",
- "asOfLabel": "Tue Dec 22, 2026, 11:57 p.m. ET",
+ "asOf": "2026-12-23T08:05-05:00",
+ "asOfLabel": "Wed Dec 23, 2026, 8:05 a.m. ET",
  "congress": "119th Congress, 2nd Session",
  "weeks": {
   "2026-12-14": {
@@ -2718,7 +2718,8 @@
       "Reported": "2026-06-24",
       "Floor vote (first chamber)": "2026-07-13",
       "Second chamber": "2026-12-16",
-      "Conference / ping-pong": "2026-12-21"
+      "Conference / ping-pong": "2026-12-21",
+      "Enrolled": "2026-12-22"
      },
      "cbo": [],
      "motion": "Motion to concur in the Senate amendment",
@@ -2933,7 +2934,8 @@
       "Committee": "2025-01-28",
       "Floor vote (first chamber)": "2025-06-18",
       "Second chamber": "2026-12-21",
-      "Reported": "2026-12-21"
+      "Reported": "2026-12-21",
+      "Conference / ping-pong": "2026-12-22"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/senate-bill/282/text",
@@ -3172,6 +3174,7 @@
      "steps": {
       "Introduced": "2026-12-20",
       "Floor vote (first chamber)": "2026-12-20",
+      "Enrolled": "2026-12-21",
       "Second chamber": "2026-12-21"
      },
      "cbo": [],

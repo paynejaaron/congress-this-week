@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-23T23:58-05:00",
- "asOfLabel": "Wed Dec 23, 2026, 11:58 p.m. ET",
+ "asOf": "2026-12-24T08:03-05:00",
+ "asOfLabel": "Thu Dec 24, 2026, 8:03 a.m. ET",
  "congress": "119th Congress, 2nd Session",
  "weeks": {
   "2026-12-14": {
@@ -2536,7 +2536,8 @@
       "Introduced": "2026-03-10",
       "Committee": "2026-03-10",
       "Floor vote (first chamber)": "2026-11-19",
-      "Second chamber": "2026-12-21"
+      "Second chamber": "2026-12-21",
+      "Enrolled": "2026-12-22"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/senate-bill/4035/text",
@@ -2625,7 +2626,8 @@
       "Committee": "2025-04-02",
       "Reported": "2025-10-27",
       "Floor vote (first chamber)": "2026-12-11",
-      "Second chamber": "2026-12-21"
+      "Second chamber": "2026-12-21",
+      "Enrolled": "2026-12-22"
      },
      "cbo": [
       {
@@ -2671,7 +2673,8 @@
       "Committee": "2025-01-28",
       "Reported": "2025-10-27",
       "Floor vote (first chamber)": "2026-12-15",
-      "Second chamber": "2026-12-21"
+      "Second chamber": "2026-12-21",
+      "Enrolled": "2026-12-22"
      },
      "cbo": [
       {
@@ -2802,7 +2805,8 @@
       "Introduced": "2025-01-29",
       "Committee": "2025-01-29",
       "Floor vote (first chamber)": "2026-12-16",
-      "Second chamber": "2026-12-21"
+      "Second chamber": "2026-12-21",
+      "Enrolled": "2026-12-22"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/senate-bill/296/text",
@@ -2842,7 +2846,8 @@
       "Committee": "2025-02-18",
       "Reported": "2025-09-29",
       "Floor vote (first chamber)": "2025-12-11",
-      "Second chamber": "2026-12-21"
+      "Second chamber": "2026-12-21",
+      "Enrolled": "2026-12-22"
      },
      "cbo": [
       {
@@ -2888,7 +2893,8 @@
       "Committee": "2025-04-29",
       "Reported": "2026-09-22",
       "Floor vote (first chamber)": "2026-09-30",
-      "Second chamber": "2026-12-21"
+      "Second chamber": "2026-12-21",
+      "Enrolled": "2026-12-22"
      },
      "cbo": [
       {
@@ -2935,6 +2941,7 @@
       "Floor vote (first chamber)": "2025-06-18",
       "Second chamber": "2026-12-21",
       "Reported": "2026-12-21",
+      "Enrolled": "2026-12-22",
       "Conference / ping-pong": "2026-12-22"
      },
      "cbo": [],
@@ -2975,7 +2982,8 @@
       "Committee": "2025-12-11",
       "Reported": "2026-12-01",
       "Floor vote (first chamber)": "2026-12-11",
-      "Second chamber": "2026-12-21"
+      "Second chamber": "2026-12-21",
+      "Enrolled": "2026-12-22"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/senate-bill/3467/text",
@@ -3046,7 +3054,8 @@
       "Committee": "2025-01-13",
       "Reported": "2026-04-22",
       "Floor vote (first chamber)": "2026-05-11",
-      "Second chamber": "2026-12-21"
+      "Second chamber": "2026-12-21",
+      "Enrolled": "2026-12-22"
      },
      "cbo": [
       {
@@ -3087,7 +3096,8 @@
       "Introduced": "2026-11-09",
       "Committee": "2026-11-09",
       "Floor vote (first chamber)": "2026-12-08",
-      "Second chamber": "2026-12-21"
+      "Second chamber": "2026-12-21",
+      "Enrolled": "2026-12-22"
      },
      "cbo": [],
      "text": "https://www.congress.gov/bill/119th-congress/senate-bill/5691/text",

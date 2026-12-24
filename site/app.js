@@ -281,8 +281,8 @@ function memberView(id){
   const f=list.filter(b=>!q||norm(b.title+' '+b.pa).includes(q)||(qs&&squash(billLabel(b)).includes(qs)));
   const lim=ui.lim[ui.mtab]||50,c=congNum();
   h+=`<div class="controls" style="grid-template-columns:minmax(0,1fr)"><label for="vq">Search ${ui.mtab} bills<input id="vq" type="search" autocomplete="off" placeholder="Bill number, title words, or policy area" value="${esc(ui.vq)}"></label></div>
-  <p class="fine">${f.length} ${ui.mtab} bill${f.length===1?'':'s'} and resolutions in this Congress, newest first. Titles are official titles. Bill lists updated ${esc(fmt(L.updated))}.</p>
-  <ul class="hl">${f.slice(0,lim).map(b=>{const k=b.t+b.n,inw=tw[k];return `<li><a href="${inw?'#item-'+esc(inw):esc(billURL(b,c))}"><span class="t">${esc(b.title||billLabel(b))}</span><span class="m"><b>${esc(billLabel(b))}</b>${inw?'<span class="dot-sep">|</span><span class="chip house">On the floor this week</span>':''}<span class="dot-sep">|</span>Introduced ${esc(fmt(b.intro))}${b.pa?`<span class="dot-sep">|</span>${esc(b.pa)}`:''}${b.la?`<br>Latest: ${esc(fmt(b.lad))}: ${esc(b.la)}`:''}</span></a></li>`}).join('')}</ul>${more(ui.mtab,Math.min(lim,f.length),f.length)}`;
+  <p class="fine">${f.length} ${ui.mtab} bill${f.length===1?'':'s'} and resolutions in this Congress, newest first${ui.mtab==='cosponsored'?' by the date this member signed on as a cosponsor':''}. Titles are official titles. Bill lists updated ${esc(fmt(L.updated))}.</p>
+  <ul class="hl">${f.slice(0,lim).map(b=>{const k=b.t+b.n,inw=tw[k];return `<li><a href="${inw?'#item-'+esc(inw):esc(billURL(b,c))}"><span class="t">${esc(b.title||billLabel(b))}</span><span class="m"><b>${esc(billLabel(b))}</b>${inw?'<span class="dot-sep">|</span><span class="chip house">On the floor this week</span>':''}<span class="dot-sep">|</span>${ui.mtab==='cosponsored'?'Cosponsored':'Introduced'} ${esc(fmt(b.intro))}${b.pa?`<span class="dot-sep">|</span>${esc(b.pa)}`:''}${b.la?`<br>Latest: ${esc(fmt(b.lad))}: ${esc(b.la)}`:''}</span></a></li>`}).join('')}</ul>${more(ui.mtab,Math.min(lim,f.length),f.length)}`;
   return h;
 }
 

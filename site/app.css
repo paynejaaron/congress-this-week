@@ -28,6 +28,9 @@ h1{font-size:clamp(30px,4.2vw,44px)}h2{font-size:24px}h3{font-size:19px}
 .util{background:var(--navy);color:#fff;font-size:13px}
 .util .in{display:flex;align-items:center;gap:14px;min-height:36px;flex-wrap:wrap}
 .util a{color:#fff;text-decoration:none;font-weight:600}.util a:hover{text-decoration:underline}
+.util .ds,.util .dm{display:none}
+@media(max-width:920px){.util .ustamp,.util .sep{display:none}}
+@media(max-width:400px){.util .ds{display:none!important}.util .dm{display:inline}}
 .util .sep{opacity:.4}.util .ustamp{opacity:.85}.util .grow{flex:1}
 .themepick{position:relative}
 .themebtn{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;gap:6px;min-height:28px;padding:2px 8px;border-radius:4px;color:#fff;font:600 13px var(--sans)}
@@ -261,7 +264,7 @@ footer .fw{font:800 18px var(--cond);font-stretch:78%;color:var(--red)}footer .f
  .scrim.on{display:block;position:fixed;inset:0;background:rgb(0 0 0/.4);z-index:45}
 }
 @media(max-width:760px){
- .util .ustamp,.util .sep,.themebtn .tv{display:none}
+ .util .ustamp,.util .sep,.themebtn .tv,.util .dl{display:none}.util .ds{display:inline}
  .themebtn span:not(.tv){font-size:0}.themebtn span:not(.tv)::after{content:'Theme';font-size:13px}
  .util .in{gap:10px}
  .mast .in{display:grid;grid-template-columns:38px 38px minmax(0,1fr) auto auto auto;gap:6px 4px;padding-top:8px;padding-bottom:8px;min-height:0;align-items:center}
@@ -285,7 +288,7 @@ footer .fw{font:800 18px var(--cond);font-stretch:78%;color:var(--red)}footer .f
  .hl .t{font-size:18px}
 }
 @media(max-width:440px){#tbInstall{display:none!important}}
-@media(max-width:380px){.wordmark{font-size:18px}.tb{width:34px}.util #utilDate{font-size:12px}}
+@media(max-width:380px){.wordmark{font-size:18px}.tb{width:34px}.util #utilDate{font-size:12px}.util{font-size:12px}.util .in{gap:8px}}
 @media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 10px;padding-inline-start:calc(8em + 10px);text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;font-weight:700;color:var(--mute)}.stack td:empty{display:none}}
 @media(max-width:340px){.mast .in{padding-left:8px;padding-right:8px}.wordmark{font-size:16px;margin-left:0}.wm-red{padding:6px 6px 5px}.wm-ink{padding:6px 0 5px 5px}}
 

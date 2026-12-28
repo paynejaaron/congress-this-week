@@ -14,7 +14,7 @@ const isoD=dt=>dt.toISOString().slice(0,10);
 const sr='position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)';
 
 /* ---------- state derived from data + today's date (Eastern Time) ---------- */
-let dow,monday,friday,dates,wk,W,isCurrent,items,byId,weekVotes;
+let dow,monday,friday,dates,wk,W,isCurrent,items,byId,weekVotes,anyItem;
 function compute(){
   const p=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
   const g=t=>+p.find(x=>x.type===t).value;
@@ -26,6 +26,8 @@ function compute(){
   wk=D.weeks[key]?key:loaded.filter(k=>k<=key).pop()||loaded[loaded.length-1];
   W=D.weeks[wk];isCurrent=wk===key;items=W.items;
   byId=Object.fromEntries(items.map(i=>[i.id,i]));
+  anyItem={};for(const k of loaded)for(const i of D.weeks[k].items||[])if(!byId[i.id])anyItem[i.id]={i,wk:k};
+  for(const i of items)anyItem[i.id]={i,wk};
   const s=isCurrent?key:wk,e=new Date(Date.UTC(+s.slice(0,4),+s.slice(5,7)-1,+s.slice(8,10)+6));
   weekVotes=Object.entries(D.votes).filter(([k,v])=>v.date>=s&&v.date<=isoD(e)).sort((a,b)=>(b[1].date+b[1].time).localeCompare(a[1].date+a[1].time));
 }
@@ -46,7 +48,8 @@ const vrow=(k)=>{const v=D.votes[k];return v?`<li><a href="#vote-${esc(k)}"><spa
 const vlink=k=>vrow(k);
 
 /* ---------- views ---------- */
-const rangeTxt=()=>`${MONTHS[monday.getUTCMonth()]} ${monday.getUTCDate()} – ${MONTHS[friday.getUTCMonth()]} ${friday.getUTCDate()}, ${friday.getUTCFullYear()}`;
+const rangeTxt=()=>`${MONTHS[monday.getUTCMonth()]} ${monday.getUTCDate()}${monday.getUTCFullYear()!==friday.getUTCFullYear()?', '+monday.getUTCFullYear():''} – ${MONTHS[friday.getUTCMonth()]} ${friday.getUTCDate()}, ${friday.getUTCFullYear()}`;
+const wkRange=k=>{const a=new Date(k+'T00:00:00Z'),b=new Date(a);b.setUTCDate(b.getUTCDate()+4);return `${MONTHS[a.getUTCMonth()]} ${a.getUTCDate()}${a.getUTCFullYear()!==b.getUTCFullYear()?', '+a.getUTCFullYear():''} – ${MONTHS[b.getUTCMonth()]} ${b.getUTCDate()}, ${b.getUTCFullYear()}`};
 function row(i){
   const meta=[`<b>${esc(i.num.replace(' (Senate amendment)',''))}</b>`,esc(i.ch),st(status(i)),esc(procLabel(i)),'Needs '+esc(thr(i).toLowerCase())];
   if(i.time)meta.push(esc(i.time));
@@ -67,7 +70,12 @@ function weekView(){
   const dayTabs=`<button type="button" data-day="all" aria-pressed="${ui.day===null}">All week</button>`+dates.map((dt,k)=>`<button type="button" data-day="${k}" aria-pressed="${ui.day===k}"${isCurrent&&k===dow?' class="today"':''}>${DAYN[k]} ${dt.getUTCDate()}${isCurrent&&k===dow?' · Today':''}</button>`).join('');
   let h=stale()+`<div class="front"><h1><span class="r">This Week:</span> ${esc(rangeTxt())}</h1><p>What the House and Senate vote on, in plain English. ${esc(D.congress)}.</p></div>
   <div class="filters"><div class="ftabs" role="group" aria-label="Filter by day">${dayTabs}</div><span class="fsep" aria-hidden="true"></span><div class="ftabs" role="group" aria-label="Filter by chamber">${['All','House','Senate'].map(c=>`<button type="button" data-ch="${c}" aria-pressed="${ui.ch===c}">${c==='All'?'Both chambers':c}</button>`).join('')}</div></div>`;
-  if(!f.length)h+=`<div class="empty">Nothing matches these filters.</div>`;
+  if(!items.length){
+    h+=`<div class="empty">No House or Senate floor items are posted for this week yet.</div>`;
+    const pk=Object.keys(D.weeks).sort().filter(k=>k<wk).pop(),pw=pk&&D.weeks[pk];
+    if(pw&&pw.items&&pw.items.length)h+=`<section class="sect"><h2>Last week: ${esc(wkRange(pk))} <small>${pw.items.length} item${pw.items.length>1?'s':''}</small></h2><ul class="hl">${pw.items.map(row).join('')}</ul></section>`;
+  }
+  else if(!f.length)h+=`<div class="empty">Nothing matches these filters.</div>`;
   h+=groups.map(([t,g,sub])=>`<section class="sect"><h2>${esc(t)} <small>${g.length} item${g.length>1?'s':''}${sub?' · '+esc(sub):''}</small></h2><ul class="hl">${g.map(row).join('')}</ul></section>`).join('');
   if(W.houseNote||W.senateNote)h+=`<section class="sect"><h2>Floor hours</h2><div class="prose">${W.houseNote?`<p><b>House.</b> ${esc(W.houseNote)} <a href="${esc(W.houseSrc)}">Source</a></p>`:''}${W.senateNote?`<p><b>Senate.</b> ${esc(W.senateNote)} <a href="${esc(W.senateSrc)}">Source</a></p>`:''}</div></section>`;
   return h;
@@ -109,17 +117,18 @@ function nextStep(i){
 }
 
 function itemView(id){
-  const i=byId[id];if(!i)return `<div class="empty">Item not found. <a href="#week">Back to this week</a></div>`;
-  const k=items.indexOf(i),prev=items[k-1],next=items[k+1];
+  const hit=anyItem[id];if(!hit)return `<div class="empty">Item not found. <a href="#week">Back to this week</a></div>`;
+  const i=hit.i,old=!byId[id],list=old?D.weeks[hit.wk].items:items;
+  const k=list.indexOf(i),prev=list[k-1],next=list[k+1];
   const vs=[...(i.votes||[]),...(i.prior||[])].filter(v=>D.votes[v]);
-  let h=`<nav class="crumb" aria-label="Breadcrumb"><a href="#week">This week</a> / ${esc(i.num)} <span class="fine">(${k+1} of ${items.length})</span></nav>
+  let h=`<nav class="crumb" aria-label="Breadcrumb"><a href="#week">${old?'Week of '+esc(fmt(hit.wk)):'This week'}</a> / ${esc(i.num)} <span class="fine">(${k+1} of ${list.length})</span></nav>${old?`<div class="notice" role="status"><b>Earlier week.</b> This item was on the floor schedule for ${esc(wkRange(hit.wk))}. It is not on this week's schedule. Status is as of that week.</div>`:''}
   <div class="ihead"><div class="row" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">${chip(i.ch)}${st(status(i))}<span class="chip">${esc(i.nom?'Nomination':i.proc==='Suspension'?'Fast track (suspension)':procLabel(i))}</span><span class="chip">Needs ${esc(thr(i).toLowerCase())}</span>${i.draft?'<span class="chip draft">Plain-English version pending</span>':''}</div>
   <h1>${esc(i.plain)}</h1><p class="sub">${esc(i.num)} · ${esc(i.title)}</p></div>`;
   if(i.warn)h+=`<div class="notice"><b>Not verified.</b> ${esc(i.warn)}</div>`;
   h+=`<div class="layout"><div>`;
   h+=`<section class="panel"><h2>What it does</h2><ol class="what">${(i.what||[]).map(s=>`<li>${esc(s)}</li>`).join('')}</ol><p class="fine" style="margin:0">${i.whatFromCRS?'Official Congressional Research Service summary text. Not yet rewritten in plain English.':'Editorial summary, not legal text. Based on the Congressional Research Service summary where one exists.'}${i.lawSrc?` Current-law source: <a href="${esc(i.lawSrc)}">28 U.S.C. 1332</a>.`:''}</p></section>`;
   h+=`<section class="panel"><h2>Where it stands</h2>${tracker(i)}</section>`;
-  h+=`<section class="panel"><h2>What happens next</h2>${nextStep(i)}</section>`;
+  h+=`<section class="panel"><h2>What happens next</h2>${old?'<p>This item is not on this week\'s floor schedule. Check Congress.gov for its latest action.</p>':nextStep(i)}</section>`;
   if(i.official)h+=`<section class="panel"><h2>Official title, in plain English</h2><div class="compare"><div><h4>Official wording</h4><p class="legal" style="margin:0">${esc(i.official)}</p></div><div><h4>Plain English (editorial)</h4><p style="margin:0">${esc(i.plain)}</p></div></div></section>`;
   if(i.sides)h+=`<section class="panel"><h2>The main arguments</h2><p class="fine">One documented statement from each side, equal length.</p><div class="sides">${[['Supports','for'],['Opposes','against']].map(([l,s])=>`<div><h4>${l}: ${esc(i.sides[s].who)}</h4><p style="margin:0">${esc(i.sides[s].text)}</p><blockquote>“${esc(i.sides[s].q)}”</blockquote><a class="fine" href="${esc(i.sides[s].src)}">${esc(i.sides[s].srcLabel)}</a></div>`).join('')}</div></section>`;
   else if(i.sidesNote)h+=`<section class="panel"><h2>The main arguments</h2><p style="margin:0">${esc(i.sidesNote)}</p></section>`;
@@ -164,7 +173,7 @@ function voteView(k){
   if(!M[k])return `<div class="empty">The member list for this vote is not loaded.</div>`;
   const pl=partyLine(k);const tot={Y:0,N:0,P:0,NV:0};for(const p in pl.c)for(const x in tot)tot[x]+=pl.c[p][x];
   const ok=tot.Y===v.tally[0]&&tot.N===v.tally[1]&&tot.P===v.tally[2]&&tot.NV===v.tally[3];
-  const it=v.item&&byId[v.item];
+  const it=v.item&&anyItem[v.item]&&anyItem[v.item].i;
   let h=`<nav class="crumb" aria-label="Breadcrumb"><a href="#votes">Votes</a> / ${esc(v.ch)} ${esc(v.num)}</nav>`;
   if(!weekVotes.some(e=>e[0]===k))h+=`<div class="notice">This vote took place before this week. It appears because the item is on this week's schedule.</div>`;
   h+=`<div class="ihead"><div class="vhead"><div><div style="display:flex;gap:8px;flex-wrap:wrap">${chip(v.ch)}${st(v.result)}<span class="chip">${esc(v.type)}</span><span class="chip">Needs ${esc(String(v.threshold).toLowerCase())}</span></div><h1>${esc(v.q)}</h1><p class="sub">${esc(v.ch)} ${esc(v.num)} · ${esc(fmt(v.date))}, ${esc(v.time)} ET · <a href="${esc(v.src)}">Official record</a>${it?` · <a href="#item-${esc(it.id)}">About this item</a>`:''}</p></div><div class="big" aria-label="${v.tally[0]} Yea, ${v.tally[1]} Nay">${v.tally[0]}<span style="color:var(--mute)">–</span>${v.tally[1]}</div></div></div>`;
@@ -333,7 +342,7 @@ function track(){const h=location.hash||'#week';if(hist.stack[hist.pos-1]===h)hi
 const routes={week:weekView,members:()=>membersView(),laws:lawsView,votes:votesView,glossary:glossaryView,sources:sourcesView,about:()=>`<div class="front"><h1><span class="r">About</span></h1><p>How this site works.</p></div><div class="prose">${aboutView()}</div>`};
 function render(keepFocus){
   const h=(location.hash||'#week').slice(1);let html,nav='week',title;
-  if(h.startsWith('item-')){html=itemView(h.slice(5));const i=byId[h.slice(5)];title=i?i.num:'Item'}
+  if(h.startsWith('item-')){html=itemView(h.slice(5));const i=anyItem[h.slice(5)];title=i?i.i.num:'Item'}
   else if(h==='members-house'||h==='members-senate'){html=membersView(h==='members-house'?'House':'Senate');nav='members';title='Members'}
   else if(h.startsWith('member-')){if(ui.curMember!==h){ui.curMember=h;ui.mtab='votes';ui.vfil='all';ui.vq='';ui.lim={}}html=memberView(h.slice(7));nav='members';const mm=REC.members?.members.find(x=>x.id===h.slice(7));title=mm?mm.name:'Member'}
   else if(h.startsWith('vote-')){html=voteView(h.slice(5));nav='votes';const v=D.votes[h.slice(5)];title=v?`${v.ch} ${v.num}`:'Vote'}
@@ -526,7 +535,7 @@ document.addEventListener('click',e=>{if(!themeMenu.hidden&&!e.target.closest('#
 matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change',applyTheme);
 setInterval(applyTheme,60000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)applyTheme()});
 applyTheme();
-$('utilDate').textContent=new Intl.DateTimeFormat('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric'}).format(new Date());
+{const n=new Date(),f=o=>new Intl.DateTimeFormat('en-US',o).format(n);$('utilDate').innerHTML=`<span class="dl">${f({weekday:'long',month:'long',day:'numeric',year:'numeric'})}</span><span class="ds">${f({weekday:'short',month:'short',day:'numeric',year:'numeric'})}</span><span class="dm">${f({month:'short',day:'numeric',year:'numeric'})}</span>`}
 
 window.addEventListener('hashchange',()=>{track();render()});
 track();render();

@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-29T00:54-05:00",
- "asOfLabel": "Tue Dec 29, 2026, 12:54 a.m. ET",
+ "asOf": "2026-12-29T08:03-05:00",
+ "asOfLabel": "Tue Dec 29, 2026, 8:03 a.m. ET",
  "congress": "119th Congress, 2nd Session",
  "weeks": {
   "2026-12-21": {
@@ -4356,6 +4356,7 @@
   ]
  },
  "log": [
-  "House schedule for 20261228 not posted."
+  "House schedule for 20261228 not posted.",
+  "Vote fetch failed: HTTP Error 500: Internal Server Error"
  ]
 }

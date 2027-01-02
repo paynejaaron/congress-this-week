@@ -1,6 +1,6 @@
 {
- "asOf": "2027-01-01T14:48-05:00",
- "asOfLabel": "Fri Jan 1, 2027, 2:48 p.m. ET",
+ "asOf": "2027-01-02T06:24-05:00",
+ "asOfLabel": "Sat Jan 2, 2027, 6:24 a.m. ET",
  "congress": "120th Congress, 1st Session",
  "weeks": {
   "2026-12-21": {
@@ -706,7 +706,294 @@
    "senateNote": "",
    "houseSrc": "https://www.majorityleader.gov/schedule/weekly-schedule.htm",
    "senateSrc": "https://www.dailypress.senate.gov/",
-   "items": [],
+   "items": [
+    {
+     "id": "hr1",
+     "ch": "House",
+     "num": "H.R. 1",
+     "day": "TBD",
+     "proc": "Rule",
+     "title": "Protecting Healthcare and Lowering Costs Act of 2027",
+     "plain": "Protecting Healthcare and Lowering Costs Act of 2027",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "This act reduces taxes, reduces or increases spending for various federal programs, increases the statutory debt limit, and otherwise addresses agencies and programs throughout the federal government.",
+      "It is known as a reconciliation bill and includes legislation submitted by several congressional committees pursuant to provisions in the FY2025 congressional budget resolution (H Con.",
+      "Res. 14) that directed the committees to submit legislation to the House or Senate Budget Committee that will increase or decrease the deficit and increase the statutory debt limit by specified amounts.",
+      "(Reconciliation bills are considered by Congress using expedited legislative procedures that prevent a filibuster and restrict amendments in the Senate.) TITLE I--COMMITTEE ON AGRICULTURE, NUTRITION, AND FORESTRY This title addresses a wide range of Department of Agriculture (USDA) programs, including by changing the Supplemental Nutrition Assistance Program (SNAP) and extending programs authorized by the Agriculture Improvement Act of 2018 (commonly known as the 2018 farm bill).",
+      "Subtitle A--Nutrition (Sec. 10101) This section prohibits USDA from increasing the cost of the Thrifty Food Plan (TFP) based on a reevaluation of the contents of the TFP (i.e., the market basket of goods)."
+     ],
+     "steps": {
+      "Introduced": "2025-05-20",
+      "Rule (House)": "2025-05-21",
+      "Floor vote (first chamber)": "2025-05-22",
+      "Second chamber": "2025-06-28",
+      "Enrolled": "2025-07-03",
+      "Conference / ping-pong": "2025-07-03",
+      "Public law": "2025-07-04",
+      "President": "2025-07-04"
+     },
+     "cbo": [
+      {
+       "t": "Estimated Budgetary Effects of H.R. 1, the One Big Beautiful Bill Act",
+       "d": "2025-06-04",
+       "u": "https://www.cbo.gov/publication/61461"
+      },
+      {
+       "t": "H.R. 1, One Big Beautiful Bill Act (Dynamic Estimate)",
+       "d": "2025-06-17",
+       "u": "https://www.cbo.gov/publication/61486"
+      },
+      {
+       "t": "Information About the Budgetary Effects of an Amendment in the Nature of a Substitute to H.R. 1, the One Big Beautiful Bill Act, as posted on the website of the Senate Committee on the Budget on June 27, 2025",
+       "d": "2025-06-28",
+       "u": "https://www.cbo.gov/publication/61536"
+      },
+      {
+       "t": "Estimated Budgetary Effects of an Amendment in the Nature of a Substitute to H.R. 1, the One Big Beautiful Bill Act, Relative to the Budget Enforcement Baseline for Consideration in the Senate",
+       "d": "2025-06-29",
+       "u": "https://www.cbo.gov/publication/61533"
+      },
+      {
+       "t": "Estimated Budgetary Effects of an Amendment in the Nature of a Substitute to H.R. 1, the One Big Beautiful Bill Act, Relative to CBO&#039;s January 2025 Baseline",
+       "d": "2025-06-29",
+       "u": "https://www.cbo.gov/publication/61534"
+      },
+      {
+       "t": "Estimated Budgetary Effects of Title VII, Finance, Within an Amendment in the Nature of a Substitute to H.R. 1",
+       "d": "2025-06-29",
+       "u": "https://www.cbo.gov/publication/61535"
+      },
+      {
+       "t": "Information Concerning the Budgetary Effects of H.R. 1, as Passed by the Senate on July 1, 2025",
+       "d": "2025-07-02",
+       "u": "https://www.cbo.gov/publication/61537"
+      },
+      {
+       "t": "Estimated Budgetary Effects of Public Law 119-21, to Provide for Reconciliation Pursuant to Title II of H. Con. Res. 14, Relative to the Budget Enforcement Baseline for Consideration in the Senate",
+       "d": "2025-07-21",
+       "u": "https://www.cbo.gov/publication/61569"
+      },
+      {
+       "t": "Estimated Budgetary Effects of Public Law 119-21, to Provide for Reconciliation Pursuant to Title II of H. Con. Res. 14, Relative to CBO’s January 2025 Baseline",
+       "d": "2025-07-21",
+       "u": "https://www.cbo.gov/publication/61570"
+      }
+     ],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/1/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1.xml",
+     "sp": [
+      "Jodey Arrington",
+      "R",
+      "TX-19"
+     ],
+     "co": {
+      "D": 0,
+      "R": 0,
+      "I": 0
+     },
+     "official": "An act to provide for reconciliation pursuant to title II of H. Con. Res. 14.",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr10",
+     "ch": "House",
+     "num": "H.R. 10",
+     "day": "TBD",
+     "proc": "Rule",
+     "title": "Richard L. Trumka Protecting the Right to Organize Act of 2027",
+     "plain": "Richard L. Trumka Protecting the Right to Organize Act of 2027",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Plain-language summary not written yet. Read the full text link."
+     ],
+     "steps": {
+      "Introduced": "2025-01-03"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/10/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10.xml",
+     "sp": [
+      "Mike Johnson",
+      "R",
+      "LA-4"
+     ],
+     "co": {
+      "D": 0,
+      "R": 0,
+      "I": 0
+     },
+     "official": "Reserved for the Speaker."
+    },
+    {
+     "id": "hr7",
+     "ch": "House",
+     "num": "H.R. 7",
+     "day": "TBD",
+     "proc": "Rule",
+     "title": "American Family Act",
+     "plain": "American Family Act",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "No Taxpayer Funding for Abortion and Abortion Insurance Full Disclosure Act of 2025 This bill modifies provisions relating to federal funding for, and health insurance coverage of, abortions.",
+      "Specifically, the bill prohibits the use of federal funds for abortions or for health coverage that includes abortions.",
+      "Such restrictions extend to the use of funds in the budget of the District of Columbia.",
+      "Additionally, abortions may not be provided in a federal health care facility or by a federal employee.",
+      "Historically, language has been included in annual appropriations bills for the Department of Health and Human Services (HHS) that prohibits the use of federal funds for abortions—such language is commonly referred to as the Hyde Amendment."
+     ],
+     "steps": {
+      "Introduced": "2025-01-22",
+      "Committee": "2025-01-22"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/7/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7.xml",
+     "sp": [
+      "Christopher Smith",
+      "R",
+      "NJ-4"
+     ],
+     "co": {
+      "D": 0,
+      "R": 137,
+      "I": 0
+     },
+     "official": "No Taxpayer Funding for Abortion and Abortion Insurance Full Disclosure Act of 2025",
+     "whatFromCRS": true
+    },
+    {
+     "id": "hr2",
+     "ch": "House",
+     "num": "H.R. 2",
+     "day": "TBD",
+     "proc": "Rule",
+     "title": "Women's Health Protection Act of 2027",
+     "plain": "Women's Health Protection Act of 2027",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Plain-language summary not written yet. Read the full text link."
+     ],
+     "steps": {
+      "Introduced": "2025-01-03"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/2/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2.xml",
+     "sp": [
+      "Mike Johnson",
+      "R",
+      "LA-4"
+     ],
+     "co": {
+      "D": 0,
+      "R": 0,
+      "I": 0
+     },
+     "official": "Reserved for the Speaker."
+    },
+    {
+     "id": "hr6",
+     "ch": "House",
+     "num": "H.R. 6",
+     "day": "TBD",
+     "proc": "Rule",
+     "title": "American Dream and Promise Act of 2027",
+     "plain": "American Dream and Promise Act of 2027",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Plain-language summary not written yet. Read the full text link."
+     ],
+     "steps": {
+      "Introduced": "2025-01-03"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/6/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6.xml",
+     "sp": [
+      "Mike Johnson",
+      "R",
+      "LA-4"
+     ],
+     "co": {
+      "D": 0,
+      "R": 0,
+      "I": 0
+     },
+     "official": "Reserved for the Speaker."
+    },
+    {
+     "id": "hr8",
+     "ch": "House",
+     "num": "H.R. 8",
+     "day": "TBD",
+     "proc": "Rule",
+     "title": "Universal Background Checks Act",
+     "plain": "Universal Background Checks Act",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "Plain-language summary not written yet. Read the full text link."
+     ],
+     "steps": {
+      "Introduced": "2025-01-03"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-bill/8/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8.xml",
+     "sp": [
+      "Mike Johnson",
+      "R",
+      "LA-4"
+     ],
+     "co": {
+      "D": 0,
+      "R": 0,
+      "I": 0
+     },
+     "official": "Reserved for the Speaker."
+    },
+    {
+     "id": "hres5",
+     "ch": "House",
+     "num": "H.Res. 5",
+     "day": "TBD",
+     "proc": "Rule",
+     "title": "Adopting the Rules of the House of Representatives for the One Hundred Twentieth Congress, and for other purposes.",
+     "plain": "Adopting the Rules of the House of Representatives for the One Hundred Twentieth Congress, and for other purposes.",
+     "draft": true,
+     "congress": 119,
+     "what": [
+      "This resolution establishes rules for the House of Representatives for the 119th Congress.",
+      "The resolution adopts the rules from the 118th Congress with specified changes, including providing that a resolution vacating the Office of Speaker is only privileged (takes precedence over all matters other than motions to adjourn) if it is offered by a sponsor of the majority party joined by eight cosponsors from the majority party; providing that the Speaker may only entertain a motion to suspend the rules on Mondays, Tuesdays, and Wednesdays; prohibiting waiver (by rule or by order) of the germaneness rule (which requires amendments to be of the same subject matter as the measure under consideration); and prohibiting consideration of measures that exceed a specified long-term budget impact according to the Congressional Budget Office.",
+      "Additional changes include authorizing the use of electronic voting within a committee; authorizing remote appearances by non-executive branch witnesses and their counsel in committee proceedings; eliminating the House Office of Diversity and Inclusion; eliminating certain collective bargaining rights for employees of the House of Representatives; reauthorizing the House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party; reauthorizing the Tom Lantos Human Rights Commission; and reauthorizing the House Democracy Assistance Commission (an entity that advises democratic parliaments in other countries) and renaming it the House Democracy Partnership.",
+      "The resolution provides for the consideration of H.R. 21, H.R. 22, H.R. 23, H.R. 26, H.R. 27, H.R. 28, H.R. 29, H.R. 30, H.R. 31, H.R. 32, H.R. 33, and H.R. 35."
+     ],
+     "steps": {
+      "Introduced": "2025-01-03",
+      "Floor vote (first chamber)": "2025-01-03"
+     },
+     "cbo": [],
+     "text": "https://www.congress.gov/bill/119th-congress/house-resolution/5/text",
+     "src": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres5.xml",
+     "sp": [
+      "Michelle Fischbach",
+      "R",
+      "MN-7"
+     ],
+     "co": {
+      "D": 0,
+      "R": 0,
+      "I": 0
+     },
+     "official": "Adopting the Rules of the House of Representatives for the One Hundred Nineteenth Congress, and for other purposes.",
+     "whatFromCRS": true
+    }
+   ],
    "scheduleSrc": "https://docs.house.gov/billsthisweek/20261228/20261228.xml"
   }
  },
@@ -4356,7 +4643,13 @@
   ]
  },
  "log": [
-  "House schedule for 20261228 not posted.",
+  "Added House item H.R. 1.",
+  "Added House item H.R. 10.",
+  "Added House item H.R. 7.",
+  "Added House item H.R. 2.",
+  "Added House item H.R. 6.",
+  "Added House item H.R. 8.",
+  "Added House item H.Res. 5.",
   "Vote fetch failed: HTTP Error 500: Internal Server Error"
  ]
 }
